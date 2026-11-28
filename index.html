@@ -91,7 +91,7 @@ button{cursor:pointer}button:hover:not(:disabled){border-color:#cbd5e1}button:di
 .moves time{font-size:13px;color:var(--mute);white-space:nowrap;padding-top:2px}
 .deb.flash{animation:fl 1.6s ease-out}@keyframes fl{from{box-shadow:0 0 0 4px var(--accent-soft)}to{box-shadow:0 0 0 0 transparent}}
 /* About */
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;align-items:start}
+.about{display:grid;grid-template-columns:minmax(0,1fr);max-width:820px;gap:24px;align-items:start}
 .about>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px)}
 .about p,.about li{max-width:65ch;color:#334155}
 .about li{margin-bottom:6px}
@@ -150,10 +150,6 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color
         <p>AI Builders Daily is a daily attempt to make sense of what AI researchers and builders are shipping and talking about: labs, agent builders, infrastructure companies, payments and fintech companies, and the people whose writing shapes the field.</p>
         <h3 class="blockh" style="margin-top:22px">Read with care</h3>
         <p>This is AI-written and can get things wrong. When it matters, read the original. Claims flagged as unverified are reported as claims, not facts. People who post mostly on X are followed through their blogs and newsletters, or when others link their posts.</p>
-      </div>
-      <div>
-        <h3 class="blockh">Sources tracked</h3>
-        <div class="groups" id="srcs"></div>
       </div>
     </div>
   </section>
@@ -245,7 +241,6 @@ route();
     $('#upd').textContent='Last updated '+(idx.updated?new Date(idx.updated).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'}):'');
     renderDebates();
     if(idx.editions.length)await loadEdition(idx.editions[0].date);
-    get('data/sources.json').then(renderSources).catch(()=>{});
   }catch(err){$('#b-lead').innerHTML='<p class="empty">Couldn’t load today’s edition. Try reloading.</p>'}
 })();
 }
