@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Builders Daily</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, modern, professional — a product-grade news briefing.
+   IDEA: a clean editorial dashboard: one header, tabbed sections, cards with sources.
+   PICTURE: the lead briefing set large beside a column of top stories.
+   COLOUR and TYPE: always light; white and soft grey ground, near-black ink, one blue accent; Geist throughout.
+   LAYOUT: 1200px container, sticky tab bar, cards that stack under 760px. */
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light;--bg:#f7f8fa;--card:#ffffff;--ink:#0f172a;--mute:#64748b;--line:#e5e7eb;--accent:#2563eb;--accent-soft:#eff4ff;--chip:#f1f5f9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,"Inter",system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,16px)}
+.ui{font-family:inherit}
+header.mast{background:var(--card);border-bottom:1px solid var(--line);padding:22px 0 18px}
+.mast .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:36px;height:36px;border-radius:10px;background:var(--ink);display:grid;place-items:center;flex:none}
+.logo i{width:14px;height:14px;border-radius:4px;background:var(--accent);display:block;box-shadow:8px 8px 0 -3px #fff}
+.mast h1{font-weight:700;font-size:22px;line-height:1.1;margin:0;letter-spacing:-.01em}
+.mast h1 b{color:var(--accent);font-weight:700}
+.tagline{font-size:14px;color:var(--mute);margin:2px 0 0}
+.dateline{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--mute)}
+.dateline span+span::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:#cbd5e1;margin:0 10px 2px 0;vertical-align:middle}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+nav a{flex:none;display:inline-flex;align-items:center;padding:0 16px;min-height:40px;font-weight:600;font-size:15px;color:var(--mute);border-radius:999px}
+nav a:hover{color:var(--ink);background:var(--chip)}
+nav a[aria-current=page]{background:var(--ink);color:#fff}
+main{padding:32px 0 64px}
+section[hidden]{display:none}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:20px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select,input[type=search],button{font:500 15px/1 inherit;font-family:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px}
+input[type=search]{min-width:240px;font-size:16px}
+button{cursor:pointer}button:hover:not(:disabled){border-color:#cbd5e1}button:disabled{opacity:.4;cursor:default}
+.chip{border-radius:999px;font-size:14px;min-height:38px}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.kicker{font-weight:600;font-size:13px;color:var(--accent)}
+.meta{font-size:13px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px}
+/* Briefing */
+.front{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px;align-items:start}
+.lead{padding:clamp(22px,3vw,40px)}
+.lead h2{font-size:clamp(30px,3.8vw,44px);line-height:1.1;letter-spacing:-.02em;margin:10px 0 18px;text-wrap:balance}
+.lead p{margin:0 0 16px;max-width:64ch;font-size:17px;line-height:1.65;color:#334155}
+.lead p strong{color:var(--ink);font-weight:600}
+.side{padding:22px 24px}
+.side h3,.blockh{font-size:13px;font-weight:600;color:var(--mute);margin:0 0 10px}
+.story{padding:12px 0;border-bottom:1px solid var(--line)}
+.story:last-child{border-bottom:0}
+.story a{font-weight:600;font-size:16px;line-height:1.35;display:block;margin-top:2px}
+.dlist{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:999px;font-weight:500;font-size:13px;background:var(--chip);color:#334155}
+.tag:hover{background:var(--accent-soft);color:var(--accent)}
+.note{margin-top:20px;font-size:13px;color:var(--mute)}
+/* Feed */
+#items{display:grid;gap:14px}
+.item{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;padding:22px 24px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.item h3{font-size:20px;line-height:1.3;letter-spacing:-.01em;margin:6px 0 8px;text-wrap:balance}
+.item p{margin:0 0 12px;color:#334155;font-size:15px}
+.why{background:var(--accent-soft);padding:16px 18px;border-radius:12px;align-self:start}
+.why b{display:block;font-weight:600;font-size:13px;color:var(--accent);margin-bottom:6px}
+.why p{font-size:15px;margin:0;color:var(--ink)}
+.src{font-weight:600;font-size:14px}
+.src a{color:var(--accent)}
+.empty{padding:40px 0;color:var(--mute)}
+/* Debates */
+.debates{display:grid;gap:16px}
+.deb{padding:clamp(20px,3vw,32px);background:var(--card);border:1px solid var(--line);border-radius:16px;scroll-margin-top:80px}
+.deb h3{font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:6px 0 6px}
+.deb .q{font-size:17px;color:#334155;margin:0 0 14px;max-width:70ch}
+.status{font-size:14px;margin:0 0 18px;padding:10px 14px;background:var(--chip);border-radius:10px;display:inline-block}
+.status span{color:var(--accent);font-weight:600}
+.camps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-bottom:20px}
+.camp{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.camp h4{font-size:15px;font-weight:600;margin:0 0 6px}
+.camp p{font-size:14px;color:#334155;margin:0 0 8px}
+.camp a{display:block;font-size:14px;color:var(--accent);margin-top:4px}
+.moves{list-style:none;margin:0;padding:0}
+.moves li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.moves time{font-size:13px;color:var(--mute);white-space:nowrap;padding-top:2px}
+.deb.flash{animation:fl 1.6s ease-out}@keyframes fl{from{box-shadow:0 0 0 4px var(--accent-soft)}to{box-shadow:0 0 0 0 transparent}}
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;align-items:start}
+.about>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px)}
+.about p,.about li{max-width:65ch;color:#334155}
+.about li{margin-bottom:6px}
+.groups{columns:2 260px;column-gap:24px}
+.group{break-inside:avoid;margin-bottom:20px}
+.group ul{list-style:none;padding:0;margin:0}
+.group li{padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color:var(--mute)}
+@media(max-width:760px){.front,.item,.about{grid-template-columns:minmax(0,1fr);gap:16px}.moves li{grid-template-columns:minmax(0,1fr);gap:2px}input[type=search]{min-width:0;width:100%}}
+@media(prefers-reduced-motion:reduce){.deb.flash{animation:none}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="brand"><span class="logo" aria-hidden="true"><i></i></span><div><h1>AI Builders <b>Daily</b></h1><p class="tagline">What AI researchers and builders are shipping and arguing about</p></div></div>
+  <div class="dateline"><span id="dl-date">Loading…</span><span id="dl-ed"></span></div>
+</div></header>
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#briefing" data-v="briefing">Briefing</a>
+  <a href="#feed" data-v="feed">Feed</a>
+  <a href="#debates" data-v="debates">Big debates</a>
+  <a href="#about" data-v="about">About</a>
+</div></nav>
+<main class="wrap">
+  <section id="v-briefing">
+    <div class="bar"><div class="ctrl ui"><label for="ed-b" class="meta">Edition</label><select id="ed-b"></select></div><span class="meta" id="b-window"></span></div>
+    <div class="front">
+      <article class="lead card" id="b-lead"><p class="empty">Loading today's edition…</p></article>
+      <aside class="side card">
+        <h3>Top stories</h3><div id="b-top"></div>
+        <h3 style="margin-top:24px">Debates that moved</h3><div class="dlist" id="b-deb"></div>
+      </aside>
+    </div>
+    <p class="note">The briefing is an AI-written summary of the day's Feed. Every claim traces back to a linked source in the Feed.</p>
+  </section>
+  <section id="v-feed" hidden>
+    <div class="bar">
+      <div class="ctrl ui">
+        <button id="prev" aria-label="Previous edition">← Older</button>
+        <select id="ed-f" aria-label="Edition date"></select>
+        <button id="next" aria-label="Newer edition">Newer →</button>
+      </div>
+      <input type="search" id="q" placeholder="Search this edition" aria-label="Search this edition">
+    </div>
+    <div class="ctrl ui" id="cats" style="margin-bottom:18px"></div>
+    <div id="items"></div>
+  </section>
+  <section id="v-debates" hidden>
+    <div class="bar"><p style="margin:0;max-width:70ch">The live arguments among people building with AI. Each card shows the camps, who speaks for them, and the latest moves, newest first. Cards update as new items in the Feed touch them.</p></div>
+    <div class="debates" id="debs"></div>
+  </section>
+  <section id="v-about" hidden>
+    <div class="about">
+      <div>
+        <h2 style="font-size:36px;line-height:1.1;margin:0 0 14px">About this paper</h2>
+        <p>AI Builders Daily is a daily attempt to make sense of what AI researchers and builders are shipping and arguing about: labs, agent builders, infrastructure companies, payments and fintech companies, and the people whose writing shapes the field.</p>
+        <h3 class="blockh" style="margin-top:22px">Read with care</h3>
+        <p>This is AI-written and can get things wrong. When it matters, read the original. Claims flagged as unverified are reported as claims, not facts. People who post mostly on X are followed through their blogs and newsletters, or when others link their posts.</p>
+      </div>
+      <div>
+        <h3 class="blockh">Sources tracked</h3>
+        <div class="groups" id="srcs"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="wrap ui"><span id="upd"></span> · Every item links to its original source.</footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(String(u||''))?esc(u):'#';
+const CATS={all:'All',labs:'AI labs',builders:'Builders & infra',payments:'Payments & fintech',people:'People',research:'Research'};
+const fmt=d=>{try{return new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}catch(e){return d}};
+const fmtLong=d=>{try{return new Date(d+'T00:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}catch(e){return d}};
+const get=p=>fetch(p,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(p);return r.json()});
+let idx={editions:[]},debates=[],cache={},cur=null,cat='all';
+const debName=id=>(debates.find(d=>d.id===id)||{}).title||id;
+
+function route(){
+  const v=(location.hash||'#briefing').slice(1);
+  const view=['briefing','feed','debates','about'].includes(v)?v:'briefing';
+  for(const s of document.querySelectorAll('main>section'))s.hidden=s.id!=='v-'+view;
+  for(const a of document.querySelectorAll('nav a'))a.toggleAttribute('aria-current',a.dataset.v===view),a.dataset.v===view&&a.setAttribute('aria-current','page');
+}
+function tagHtml(ids){return (ids||[]).map(id=>`<a class="tag" href="#debates" data-deb="${esc(id)}">${esc(debName(id))}</a>`).join('')}
+
+async function loadEdition(date){
+  if(!cache[date])cache[date]=await get('data/editions/'+date+'.json');
+  cur=cache[date];
+  $('#ed-b').value=date;$('#ed-f').value=date;
+  const i=idx.editions.findIndex(e=>e.date===date);
+  $('#next').disabled=i<=0;$('#prev').disabled=i>=idx.editions.length-1;
+  $('#dl-date').textContent=fmtLong(cur.date);
+  $('#dl-ed').textContent='Edition No. '+cur.number;
+  renderBriefing();renderFeed();
+}
+function renderBriefing(){
+  const b=cur.briefing||{};
+  $('#b-window').textContent=cur.window||'';
+  $('#b-lead').innerHTML=`<span class="kicker">Today's briefing</span><h2>${esc(b.headline)}</h2>${(b.paras||[]).map(p=>typeof p==='string'?`<p>${esc(p)}</p>`:`<p><strong>${esc(p.k)}</strong> ${esc(p.t)}</p>`).join('')}`;
+  const byId=Object.fromEntries(cur.items.map(x=>[x.id,x]));
+  $('#b-top').innerHTML=(b.top||[]).map(id=>byId[id]).filter(Boolean).map(x=>`<div class="story"><div class="meta">${esc(x.source)} · ${esc(fmt(x.date))}</div><a href="#feed" data-item="${esc(x.id)}">${esc(x.title)}</a></div>`).join('');
+  const moved=[...new Set(cur.items.flatMap(x=>x.debates||[]))];
+  $('#b-deb').innerHTML=tagHtml(moved);
+}
+function renderFeed(){
+  const q=$('#q').value.trim().toLowerCase();
+  const list=cur.items.filter(x=>(cat==='all'||x.cat===cat)&&(!q||[x.title,x.summary,x.why,x.source].join(' ').toLowerCase().includes(q))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  $('#cats').innerHTML=Object.entries(CATS).map(([k,v])=>{const n=k==='all'?cur.items.length:cur.items.filter(x=>x.cat===k).length;return n?`<button class="chip" data-cat="${k}" aria-pressed="${k===cat}">${esc(v)} · ${n}</button>`:''}).join('');
+  $('#items').innerHTML=list.length?list.map(x=>`<article class="item" id="it-${esc(x.id)}">
+    <div><div class="meta"><span class="kicker">${esc(CATS[x.cat]||x.cat)}</span> · ${esc(fmt(x.date))}</div>
+    <h3><a href="${safeUrl(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></h3>
+    <p>${esc(x.summary)}</p>
+    <div class="src"><a href="${safeUrl(x.url)}" target="_blank" rel="noopener">Read the original: ${esc(x.source)} ↗</a></div>
+    <div class="dlist">${tagHtml(x.debates)}</div></div>
+    <aside class="why"><b>Why it matters</b><p>${esc(x.why)}</p></aside></article>`).join(''):`<p class="empty">No items match.</p>`;
+}
+function renderDebates(){
+  $('#debs').innerHTML=debates.map(d=>`<article class="deb" id="deb-${esc(d.id)}">
+    <span class="kicker">Debate</span><h3>${esc(d.title)}</h3><p class="q">${esc(d.question)}</p>
+    <p class="status ui"><span>Where it stands:</span> ${esc(d.status)}</p>
+    <div class="camps">${(d.camps||[]).map(c=>`<div class="camp"><h4>${esc(c.name)}</h4><p>${esc(c.position)}</p>${(c.people||[]).map(p=>`<a href="${safeUrl(p.url)}" target="_blank" rel="noopener">${esc(p.name)} ↗</a>`).join('')}</div>`).join('')}</div>
+    <h4 class="blockh">Latest moves</h4>
+    <ul class="moves">${(d.moves||[]).slice().sort((a,b)=>b.date.localeCompare(a.date)).map(m=>`<li><time>${esc(fmt(m.date))}</time><a href="${safeUrl(m.url)}" target="_blank" rel="noopener">${esc(m.text)}</a></li>`).join('')}</ul></article>`).join('');
+}
+function renderSources(s){
+  $('#srcs').innerHTML=s.map(g=>`<div class="group"><h4 class="kicker" style="margin:0 0 4px">${esc(g.group)}</h4><ul>${g.items.map(i=>`<li><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a></li>`).join('')}</ul></div>`).join('');
+}
+document.addEventListener('click',e=>{
+  const d=e.target.closest('[data-deb]');
+  if(d){e.preventDefault();location.hash='debates';requestAnimationFrame(()=>{const el=document.getElementById('deb-'+d.dataset.deb);if(el){el.scrollIntoView({behavior:'smooth'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}});return}
+  const it=e.target.closest('[data-item]');
+  if(it){e.preventDefault();cat='all';$('#q').value='';renderFeed();location.hash='feed';requestAnimationFrame(()=>{const el=document.getElementById('it-'+it.dataset.item);el&&el.scrollIntoView({behavior:'smooth'})});return}
+  const c=e.target.closest('[data-cat]');
+  if(c){cat=c.dataset.cat;renderFeed()}
+});
+$('#q').addEventListener('input',renderFeed);
+$('#ed-b').addEventListener('change',e=>loadEdition(e.target.value));
+$('#ed-f').addEventListener('change',e=>loadEdition(e.target.value));
+$('#prev').addEventListener('click',()=>{const i=idx.editions.findIndex(e=>e.date===cur.date);if(idx.editions[i+1])loadEdition(idx.editions[i+1].date)});
+$('#next').addEventListener('click',()=>{const i=idx.editions.findIndex(e=>e.date===cur.date);if(i>0)loadEdition(idx.editions[i-1].date)});
+window.addEventListener('hashchange',route);
+route();
+(async()=>{
+  try{
+    [idx,debates]=await Promise.all([get('data/index.json'),get('data/debates.json')]);
+    idx.editions.sort((a,b)=>b.date.localeCompare(a.date));
+    const opts=idx.editions.map(e=>`<option value="${esc(e.date)}">${esc(fmt(e.date))} · No. ${esc(e.number)}</option>`).join('');
+    $('#ed-b').innerHTML=opts;$('#ed-f').innerHTML=opts;
+    $('#upd').textContent='Last updated '+(idx.updated?new Date(idx.updated).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'}):'');
+    renderDebates();
+    if(idx.editions.length)await loadEdition(idx.editions[0].date);
+    get('data/sources.json').then(renderSources).catch(()=>{});
+  }catch(err){$('#b-lead').innerHTML='<p class="empty">Couldn’t load today’s edition. Try reloading.</p>'}
+})();
+}
+</script>
+</body>
+</html>
