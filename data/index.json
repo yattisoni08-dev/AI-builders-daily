@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-28T22:51:03+05:30",
+  "updated": "2026-11-29T06:13:56+05:30",
   "editions": [
+    {
+      "date": "2026-11-29",
+      "number": 2,
+      "headline": "Agents are showing up in shops and inboxes, and the rules for them are being written right now",
+      "count": 11
+    },
     {
       "date": "2026-11-28",
       "number": 1,

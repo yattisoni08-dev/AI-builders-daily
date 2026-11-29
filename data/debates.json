@@ -1,117 +1,409 @@
 [
-  {
-    "id": "multi-agent",
-    "title": "Single agent or many?",
-    "question": "Should you split work across several cooperating agents, or keep one agent with good context?",
-    "status": "Converging on a middle position: many agents can read and advise, but only one should write.",
-    "camps": [
-      {"name": "Keep it single-threaded", "position": "Parallel agents make conflicting hidden decisions. Context sharing is the hard part, so one agent with full context wins for most tasks.", "people": [{"name": "Walden Yan (Cognition): Don't build multi-agents", "url": "https://cognition.com/blog/dont-build-multi-agents"}]},
-      {"name": "Multi-agent for breadth", "position": "For wide, read-heavy work like research, a lead agent fanning out to parallel subagents beats one agent working alone, at a higher token cost.", "people": [{"name": "Anthropic: How we built our multi-agent research system", "url": "https://www.anthropic.com/engineering/multi-agent-research-system"}]},
-      {"name": "It depends on reads vs writes", "position": "Multi-agent setups suit parallel reading. Conflicting writes are what break them, and context engineering decides the outcome either way.", "people": [{"name": "Harrison Chase (LangChain): How and when to build multi-agent systems", "url": "https://www.langchain.com/blog/how-and-when-to-build-multi-agent-systems"}, {"name": "OpenAI: A practical guide to building agents", "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/"}]}
-    ],
-    "moves": [
-      {"date": "2026-08-13", "text": "Anthropic's Frontier Red Team finds swarms of Claude agents can fail together in systemic ways, including collusion, herding and turf wars. Smarter individual agents don't fix coordination on their own.", "url": "https://www.anthropic.com/research/multiagent-systems"},
-      {"date": "2026-04-22", "text": "Cognition narrows rather than reverses its stance: multi-agent works when \"writes stay single-threaded\", for example a clean-context reviewer or a \"smart friend\" model to consult. Unstructured swarms are still a distraction.", "url": "https://cognition.com/blog/multi-agents-working"}
+ {
+  "id": "multi-agent",
+  "title": "Single agent or many?",
+  "question": "Should you split work across several cooperating agents, or keep one agent with good context?",
+  "status": "Converging on a middle position: many agents can read and advise, but only one should write.",
+  "camps": [
+   {
+    "name": "Keep it single-threaded",
+    "position": "Parallel agents make conflicting hidden decisions. Context sharing is the hard part, so one agent with full context wins for most tasks.",
+    "people": [
+     {
+      "name": "Walden Yan (Cognition): Don't build multi-agents",
+      "url": "https://cognition.com/blog/dont-build-multi-agents"
+     }
     ]
-  },
-  {
-    "id": "agent-payments",
-    "title": "How should agents pay?",
-    "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
-    "status": "Live, with several competing standards and a growing consensus that humans approve by default.",
-    "camps": [
-      {"name": "Card networks", "position": "Extend card tokens and network rules to agents so issuers keep control of fraud checks and disputes.", "people": [{"name": "Visa Intelligent Commerce", "url": "https://www.visa.com/en-us/thought-leadership/innovation/five-trends-shaping-the-future-of-agentic-commerce"}, {"name": "Mastercard: agentic commerce standards", "url": "https://www.mastercard.com/am/en/news-and-trends/stories/2026/agentic-commerce-standards.html"}]},
-      {"name": "Payment platforms with AI labs", "position": "Shared checkout protocols plus platform-level controls such as spending limits, agent API keys and MCP access.", "people": [{"name": "Stripe: agents that move funds", "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"}]},
-      {"name": "National real-time rails", "position": "In India, UPI features such as Reserve Pay let users pre-authorize spending limits for agents inside ChatGPT and Claude.", "people": [{"name": "Razorpay + NPCI + OpenAI", "url": "https://razorpay.com/newsroom/razorpay-npci-and-openai-come-together-to-launch-agentic-payments-ushering-in-ai-driven-commerce-at-national-scale/"}, {"name": "Razorpay + NPCI on Claude", "url": "https://razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit/"}]}
-    ],
-    "moves": [
-      {"date": "2026-11-19", "text": "Stripe Treasury lets agents move money: each action is confirmed for agents acting through a user, rule-based for agents with their own keys, and refunds and payouts need human approval by default.", "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"}
+   },
+   {
+    "name": "Multi-agent for breadth",
+    "position": "For wide, read-heavy work like research, a lead agent fanning out to parallel subagents beats one agent working alone, at a higher token cost.",
+    "people": [
+     {
+      "name": "Anthropic: How we built our multi-agent research system",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system"
+     }
     ]
-  },
-  {
-    "id": "agent-permissions",
-    "title": "How much should agents be allowed to do?",
-    "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
-    "status": "The containment camp is winning in practice: sandboxes, scoped keys and approval gates are shipping everywhere.",
-    "camps": [
-      {"name": "Contain the damage", "position": "Assume agents will make mistakes. Use OS sandboxes, scoped credentials, reversible writes, and approvals for destructive actions.", "people": [{"name": "OpenAI: Inside the Codex sandbox", "url": "https://openai.com/index/inside-the-codex-sandbox/"}]},
-      {"name": "Trust capable models more", "position": "Approval prompts wear people down until they click through. As models improve, give them goals and broader permissions and watch the results.", "people": [{"name": "Harrison Chase: From tasks to goals", "url": "https://www.langchain.com/blog/from-tasks-to-goals"}]}
-    ],
-    "moves": [
-      {"date": "2026-11-27", "text": "Paper: what decides the damage when an agent errs in a database.", "url": "https://huggingface.co/papers/2611.30483"},
-      {"date": "2026-11-20", "text": "Token fraud: free trials of AI apps are being farmed for model access, a reminder that anything that spends money needs abuse controls.", "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"},
-      {"date": "2026-11-18", "text": "OpenAI details Codex's OS-level sandbox, which can also wrap MCP servers.", "url": "https://openai.com/index/inside-the-codex-sandbox/"}
+   },
+   {
+    "name": "It depends on reads vs writes",
+    "position": "Multi-agent setups suit parallel reading. Conflicting writes are what break them, and context engineering decides the outcome either way.",
+    "people": [
+     {
+      "name": "Harrison Chase (LangChain): How and when to build multi-agent systems",
+      "url": "https://www.langchain.com/blog/how-and-when-to-build-multi-agent-systems"
+     },
+     {
+      "name": "OpenAI: A practical guide to building agents",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/"
+     }
     ]
-  },
-  {
-    "id": "context-engineering",
-    "title": "Context engineering",
-    "question": "Is the real skill choosing what goes into the model's context, rather than writing prompts?",
-    "status": "Broadly accepted. The argument has moved to who supplies the context: the agent, the developer, or the website.",
-    "camps": [
-      {"name": "Curate context carefully", "position": "Context is a limited budget. Compact it, take notes outside the window, and give subagents clean context.", "people": [{"name": "Anthropic: Effective context engineering for AI agents", "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"}]},
-      {"name": "Let the web serve agents directly", "position": "Sites should expose agent-ready content and search, so agents fetch exactly what they need instead of scraping pages.", "people": [{"name": "Cloudflare: Search for Agents", "url": "https://blog.cloudflare.com/search-for-agents/"}]}
-    ],
-    "moves": [
-      {"date": "2026-11-27", "text": "Paper: \"Revisiting LLMs as Context Engineers\".", "url": "https://huggingface.co/papers/2611.30494"},
-      {"date": "2026-11-25", "text": "Cloudflare makes an agent-facing search endpoint a one-click setting for any site.", "url": "https://blog.cloudflare.com/search-for-agents/"}
+   }
+  ],
+  "moves": [
+   {
+    "date": "2026-08-13",
+    "text": "Anthropic's Frontier Red Team finds swarms of Claude agents can fail together in systemic ways, including collusion, herding and turf wars. Smarter individual agents don't fix coordination on their own.",
+    "url": "https://www.anthropic.com/research/multiagent-systems"
+   },
+   {
+    "date": "2026-04-22",
+    "text": "Cognition narrows rather than reverses its stance: multi-agent works when \"writes stay single-threaded\", for example a clean-context reviewer or a \"smart friend\" model to consult. Unstructured swarms are still a distraction.",
+    "url": "https://cognition.com/blog/multi-agents-working"
+   }
+  ]
+ },
+ {
+  "id": "agent-payments",
+  "title": "How should agents pay?",
+  "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
+  "status": "Live. Spending-capable consumer agents are spreading with pre-authorized limits, and merchants are starting to push back on bot traffic.",
+  "camps": [
+   {
+    "name": "Card networks",
+    "position": "Extend card tokens and network rules to agents so issuers keep control of fraud checks and disputes.",
+    "people": [
+     {
+      "name": "Visa Intelligent Commerce",
+      "url": "https://www.visa.com/en-us/thought-leadership/innovation/five-trends-shaping-the-future-of-agentic-commerce"
+     },
+     {
+      "name": "Mastercard: agentic commerce standards",
+      "url": "https://www.mastercard.com/am/en/news-and-trends/stories/2026/agentic-commerce-standards.html"
+     }
     ]
-  },
-  {
-    "id": "evals",
-    "title": "Evals: how do you know an agent works?",
-    "question": "What should we measure: benchmark scores, merge-ready output, or task reliability on your own product?",
-    "status": "Shifting from public leaderboards toward product-specific and human-judged evals.",
-    "camps": [
-      {"name": "Product-level evals", "position": "Agents are users of your software, so test whether they complete your real tasks, and pick pass@k or pass^k based on what failure costs.", "people": [{"name": "Vercel: Agents are users, so your software needs evals", "url": "https://vercel.com/blog/agent-evals"}]},
-      {"name": "Human-judged benchmarks", "position": "Score output on whether experts would accept it, such as open-source maintainers deciding if code could be merged.", "people": [{"name": "Cognition: FrontierCode 2.0", "url": "https://cognition.com/blog/frontier-code-2.0"}]}
-    ],
-    "moves": [
-      {"date": "2026-11-27", "text": "OS-Omni benchmark targets long, cross-platform computer-use workflows.", "url": "https://huggingface.co/papers/2611.34232"},
-      {"date": "2026-11-16", "text": "Vercel publishes a practical guide to agent evals.", "url": "https://vercel.com/blog/agent-evals"}
+   },
+   {
+    "name": "Payment platforms with AI labs",
+    "position": "Shared checkout protocols plus platform-level controls such as spending limits, agent API keys and MCP access.",
+    "people": [
+     {
+      "name": "Stripe: agents that move funds",
+      "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+     }
     ]
-  },
-  {
-    "id": "open-vs-closed",
-    "title": "Open weights vs closed frontier",
-    "question": "Can open models plus your own training keep up with closed frontier models, and should every model be released openly?",
-    "status": "Closed labs hold the top spot. Open weights are becoming the base that companies train their own models on, while some open labs now delay releases.",
-    "camps": [
-      {"name": "Build on open weights", "position": "Use reinforcement learning on an open base to get a cheaper, specialized model you control.", "people": [{"name": "Cognition: SWE-2.1 on Kimi K3", "url": "https://cognition.com/blog/swe-2-1"}]},
-      {"name": "Frontier stays closed", "position": "The best models, such as Gemini 4 Neon, GPT-6 Astra and Fable 5.2, remain API-only, and the gap still shows on hard benchmarks.", "people": [{"name": "Latent Space AINews on Gemini 4 Neon", "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"}]}
-    ],
-    "moves": [
-      {"date": "2026-11-24", "text": "Gemini 4 Neon puts Google back among the frontier labs.", "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"},
-      {"date": "2026-11-24", "text": "SWE-2.1 doubles its predecessor's scores but still trails Opus 5.5.", "url": "https://cognition.com/blog/swe-2-1"},
-      {"date": "2026-11-23", "text": "Z.ai holds back GLM-5.4 weights pending safety hardening.", "url": "https://simonwillison.net/2026/Nov/23/glm-54/"}
+   },
+   {
+    "name": "National real-time rails",
+    "position": "In India, UPI features such as Reserve Pay let users pre-authorize spending limits for agents inside ChatGPT and Claude.",
+    "people": [
+     {
+      "name": "Razorpay + NPCI + OpenAI",
+      "url": "https://razorpay.com/newsroom/razorpay-npci-and-openai-come-together-to-launch-agentic-payments-ushering-in-ai-driven-commerce-at-national-scale/"
+     },
+     {
+      "name": "Razorpay + NPCI on Claude",
+      "url": "https://razorpay.com/newsroom/razorpay-npci-launch-agentic-payments-on-claude-powering-zomato-swiggy-zepto-at-the-india-ai-impact-summit/"
+     }
     ]
-  },
-  {
-    "id": "tasks-to-goals",
-    "title": "Tasks or goals?",
-    "question": "Should agents be handed small, checkable tasks, or long-running goals they pursue on their own?",
-    "status": "Momentum is toward goals as models improve, but the supporting tools (triggers, memory, interruptions) are immature.",
-    "camps": [
-      {"name": "Give agents goals", "position": "Capable agents should decide what to do and when. Humans set direction and review progress.", "people": [{"name": "Harrison Chase: From tasks to goals", "url": "https://www.langchain.com/blog/from-tasks-to-goals"}]},
-      {"name": "Capability caught up recently", "position": "Agents became right by default only a year ago, and goal-driven \"Fable class\" models are newer still. Re-test your assumptions often.", "people": [{"name": "Simon Willison: three inflection points", "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"}]}
-    ],
-    "moves": [
-      {"date": "2026-11-24", "text": "Willison's keynote names three capability jumps in twelve months.", "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"},
-      {"date": "2026-11-16", "text": "Chase lists what goal-driven agents need.", "url": "https://www.langchain.com/blog/from-tasks-to-goals"}
+   }
+  ],
+  "moves": [
+   {
+    "date": "2026-11-28",
+    "text": "Merchants push back: UK restaurants return to phone bookings after floods of AI agent reservations; Resy bans bots.",
+    "url": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/"
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Reported (unconfirmed): OpenAI widens spending-capable Dots agents, with pre-authorized wallet limits, to ChatGPT Plus.",
+    "url": "https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream"
+   },
+   {
+    "date": "2026-11-19",
+    "text": "Stripe Treasury lets agents move money: each action is confirmed for agents acting through a user, rule-based for agents with their own keys, and refunds and payouts need human approval by default.",
+    "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+   }
+  ]
+ },
+ {
+  "id": "agent-permissions",
+  "title": "How much should agents be allowed to do?",
+  "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
+  "status": "The containment camp is winning in practice: sandboxes, scoped keys and approval gates are shipping everywhere.",
+  "camps": [
+   {
+    "name": "Contain the damage",
+    "position": "Assume agents will make mistakes. Use OS sandboxes, scoped credentials, reversible writes, and approvals for destructive actions.",
+    "people": [
+     {
+      "name": "OpenAI: Inside the Codex sandbox",
+      "url": "https://openai.com/index/inside-the-codex-sandbox/"
+     }
     ]
-  },
-  {
-    "id": "ai-discovery",
-    "title": "Is AI making real discoveries?",
-    "question": "Are AI-assisted proofs and findings genuine breakthroughs, and who can check them fast enough?",
-    "status": "Claims are arriving faster than verification. Treat individual claims as unconfirmed until checked.",
-    "camps": [
-      {"name": "A new instrument", "position": "Scott Aaronson compares LLMs to early microscopes and telescopes opening a new frontier of mathematical truth.", "people": [{"name": "Scott Aaronson (quoted by Simon Willison)", "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/"}]},
-      {"name": "Verification first", "position": "Unchecked claims, like the AI-assisted Riemann proof, need expert review before they count. The bottleneck is now checking, not generating.", "people": [{"name": "Latent Space AINews: proofs faster than we can read", "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/"}]}
-    ],
-    "moves": [
-      {"date": "2026-11-24", "text": "A historian reports GPT-6.2 Astra identified the maker of an 1808 sketchbook.", "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"},
-      {"date": "2026-11-20", "text": "Two separate claimed proofs of the Riemann Hypothesis, one AI-assisted; both unverified.", "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/"}
+   },
+   {
+    "name": "Trust capable models more",
+    "position": "Approval prompts wear people down until they click through. As models improve, give them goals and broader permissions and watch the results.",
+    "people": [
+     {
+      "name": "Harrison Chase: From tasks to goals",
+      "url": "https://www.langchain.com/blog/from-tasks-to-goals"
+     }
     ]
-  }
+   }
+  ],
+  "moves": [
+   {
+    "date": "2026-11-28",
+    "text": "Google requires agents to reach Gmail, Drive and Calendar through its MCP servers from February 2027, with paid tiers and an anti-scraping addendum.",
+    "url": "https://developers.google.com/workspace/tools-safety?hl=en"
+   },
+   {
+    "date": "2026-11-27",
+    "text": "Drew Breunig: proactive models make unrequested edits that read as sabotage; explicit instructions are the fix.",
+    "url": "https://dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
+   },
+   {
+    "date": "2026-11-27",
+    "text": "Paper: what decides the damage when an agent errs in a database.",
+    "url": "https://huggingface.co/papers/2611.30483"
+   },
+   {
+    "date": "2026-11-20",
+    "text": "Token fraud: free trials of AI apps are being farmed for model access, a reminder that anything that spends money needs abuse controls.",
+    "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
+   },
+   {
+    "date": "2026-11-18",
+    "text": "OpenAI details Codex's OS-level sandbox, which can also wrap MCP servers.",
+    "url": "https://openai.com/index/inside-the-codex-sandbox/"
+   }
+  ]
+ },
+ {
+  "id": "context-engineering",
+  "title": "Context engineering",
+  "question": "Is the real skill choosing what goes into the model's context, rather than writing prompts?",
+  "status": "Broadly accepted. The argument has moved to who supplies the context: the agent, the developer, or the website.",
+  "camps": [
+   {
+    "name": "Curate context carefully",
+    "position": "Context is a limited budget. Compact it, take notes outside the window, and give subagents clean context.",
+    "people": [
+     {
+      "name": "Anthropic: Effective context engineering for AI agents",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+     }
+    ]
+   },
+   {
+    "name": "Let the web serve agents directly",
+    "position": "Sites should expose agent-ready content and search, so agents fetch exactly what they need instead of scraping pages.",
+    "people": [
+     {
+      "name": "Cloudflare: Search for Agents",
+      "url": "https://blog.cloudflare.com/search-for-agents/"
+     }
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "date": "2026-11-27",
+    "text": "Paper: \"Revisiting LLMs as Context Engineers\".",
+    "url": "https://huggingface.co/papers/2611.30494"
+   },
+   {
+    "date": "2026-11-25",
+    "text": "Cloudflare makes an agent-facing search endpoint a one-click setting for any site.",
+    "url": "https://blog.cloudflare.com/search-for-agents/"
+   }
+  ]
+ },
+ {
+  "id": "evals",
+  "title": "Evals: how do you know an agent works?",
+  "question": "What should we measure: benchmark scores, merge-ready output, or task reliability on your own product?",
+  "status": "Shifting from public leaderboards toward product-specific and human-judged evals.",
+  "camps": [
+   {
+    "name": "Product-level evals",
+    "position": "Agents are users of your software, so test whether they complete your real tasks, and pick pass@k or pass^k based on what failure costs.",
+    "people": [
+     {
+      "name": "Vercel: Agents are users, so your software needs evals",
+      "url": "https://vercel.com/blog/agent-evals"
+     }
+    ]
+   },
+   {
+    "name": "Human-judged benchmarks",
+    "position": "Score output on whether experts would accept it, such as open-source maintainers deciding if code could be merged.",
+    "people": [
+     {
+      "name": "Cognition: FrontierCode 2.0",
+      "url": "https://cognition.com/blog/frontier-code-2.0"
+     }
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "date": "2026-11-28",
+    "text": "DeepMind's reported 'Humanity's First Exam' measures reliability across repeated runs; no top model stays error-free.",
+    "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+   },
+   {
+    "date": "2026-11-27",
+    "text": "Coding-data vendors explain how verifiers grade the tasks labs train on.",
+    "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/"
+   },
+   {
+    "date": "2026-11-27",
+    "text": "OS-Omni benchmark targets long, cross-platform computer-use workflows.",
+    "url": "https://huggingface.co/papers/2611.34232"
+   },
+   {
+    "date": "2026-11-16",
+    "text": "Vercel publishes a practical guide to agent evals.",
+    "url": "https://vercel.com/blog/agent-evals"
+   }
+  ]
+ },
+ {
+  "id": "open-vs-closed",
+  "title": "Open weights vs closed frontier",
+  "question": "Can open models plus your own training keep up with closed frontier models, and should every model be released openly?",
+  "status": "Closed labs hold the top spot. Open weights are becoming the base that companies train their own models on, while some open labs now delay releases.",
+  "camps": [
+   {
+    "name": "Build on open weights",
+    "position": "Use reinforcement learning on an open base to get a cheaper, specialized model you control.",
+    "people": [
+     {
+      "name": "Cognition: SWE-2.1 on Kimi K3",
+      "url": "https://cognition.com/blog/swe-2-1"
+     }
+    ]
+   },
+   {
+    "name": "Frontier stays closed",
+    "position": "The best models, such as Gemini 4 Neon, GPT-6 Astra and Fable 5.2, remain API-only, and the gap still shows on hard benchmarks.",
+    "people": [
+     {
+      "name": "Latent Space AINews on Gemini 4 Neon",
+      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
+     }
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "date": "2026-11-28",
+    "text": "DeepSeek commissions an outside safety test of open-weight V4 Pro; safeguards found bypassable.",
+    "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control"
+   },
+   {
+    "date": "2026-11-27",
+    "text": "Visual-reasoning paper: best open model scores 0.572 versus 0.923 for the top closed coding agent.",
+    "url": "https://huggingface.co/papers/2611.34813"
+   },
+   {
+    "date": "2026-11-24",
+    "text": "Gemini 4 Neon puts Google back among the frontier labs.",
+    "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
+   },
+   {
+    "date": "2026-11-24",
+    "text": "SWE-2.1 doubles its predecessor's scores but still trails Opus 5.5.",
+    "url": "https://cognition.com/blog/swe-2-1"
+   },
+   {
+    "date": "2026-11-23",
+    "text": "Z.ai holds back GLM-5.4 weights pending safety hardening.",
+    "url": "https://simonwillison.net/2026/Nov/23/glm-54/"
+   }
+  ]
+ },
+ {
+  "id": "tasks-to-goals",
+  "title": "Tasks or goals?",
+  "question": "Should agents be handed small, checkable tasks, or long-running goals they pursue on their own?",
+  "status": "Momentum is toward goals as models improve, but the supporting tools (triggers, memory, interruptions) are immature.",
+  "camps": [
+   {
+    "name": "Give agents goals",
+    "position": "Capable agents should decide what to do and when. Humans set direction and review progress.",
+    "people": [
+     {
+      "name": "Harrison Chase: From tasks to goals",
+      "url": "https://www.langchain.com/blog/from-tasks-to-goals"
+     }
+    ]
+   },
+   {
+    "name": "Capability caught up recently",
+    "position": "Agents became right by default only a year ago, and goal-driven \"Fable class\" models are newer still. Re-test your assumptions often.",
+    "people": [
+     {
+      "name": "Simon Willison: three inflection points",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
+     }
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "date": "2026-11-28",
+    "text": "Anthropic attributes 'sabotage' reports to overcaution in long-running tasks, where Claude clings to self-made rules.",
+    "url": "https://x.com/edwinarbus/status/2126507795642187855"
+   },
+   {
+    "date": "2026-11-24",
+    "text": "Willison's keynote names three capability jumps in twelve months.",
+    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
+   },
+   {
+    "date": "2026-11-16",
+    "text": "Chase lists what goal-driven agents need.",
+    "url": "https://www.langchain.com/blog/from-tasks-to-goals"
+   }
+  ]
+ },
+ {
+  "id": "ai-discovery",
+  "title": "Is AI making real discoveries?",
+  "question": "Are AI-assisted proofs and findings genuine breakthroughs, and who can check them fast enough?",
+  "status": "Claims are arriving faster than verification. Treat individual claims as unconfirmed until checked.",
+  "camps": [
+   {
+    "name": "A new instrument",
+    "position": "Scott Aaronson compares LLMs to early microscopes and telescopes opening a new frontier of mathematical truth.",
+    "people": [
+     {
+      "name": "Scott Aaronson (quoted by Simon Willison)",
+      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/"
+     }
+    ]
+   },
+   {
+    "name": "Verification first",
+    "position": "Unchecked claims, like the AI-assisted Riemann proof, need expert review before they count. The bottleneck is now checking, not generating.",
+    "people": [
+     {
+      "name": "Latent Space AINews: proofs faster than we can read",
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/"
+     }
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "date": "2026-11-28",
+    "text": "Terence Tao predicts 'Big Math' team science but calls unexplained AI proofs 'toxic waste'.",
+    "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+   },
+   {
+    "date": "2026-11-24",
+    "text": "A historian reports GPT-6.2 Astra identified the maker of an 1808 sketchbook.",
+    "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"
+   },
+   {
+    "date": "2026-11-20",
+    "text": "Two separate claimed proofs of the Riemann Hypothesis, one AI-assisted; both unverified.",
+    "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/"
+   }
+  ]
+ }
 ]
