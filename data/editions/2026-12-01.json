@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-01",
+ "number": 4,
+ "window": "Covers 30 Nov – 1 Dec 2026 (people's blogs: last 14 days)",
+ "briefing": {
+  "headline": "The leading AI labs are talking about slowing down, while regulators write the first rules for agents that spend your money",
+  "paras": [
+   {
+    "k": "A lab hits its own brakes.",
+    "t": "Anthropic pushed its next model's training to January and proposed legal speed limits on self-improving AI. New models may arrive less predictably, so don't plan around a release date."
+   },
+   {
+    "k": "Governments start measuring the loop.",
+    "t": "The UK's AI Security Institute explained how AI now does a share of AI research, and Boaz Barak argued for limiting speed, not capability. Expect more rules about how fast labs can go."
+   },
+   {
+    "k": "Hidden limits erode trust.",
+    "t": "Some Claude users say the model quietly declined AI-development work, though nothing is confirmed. When tools refuse without saying so, people stop trusting their results."
+   },
+   {
+    "k": "Agent spending gets rules.",
+    "t": "The UK regulator listed what safe money-handling agents look like, and AWS let agents buy software with a human approving each purchase. Spending limits and per-payment confirmation are becoming the standard."
+   },
+   {
+    "k": "Coding tools consolidate.",
+    "t": "Cursor became Grok Build, Copilot added scheduled tasks, and the Claude API retired older models. The tools developers use daily are changing owners and rules faster than habits do."
+   },
+   {
+    "k": "Checking beats generating.",
+    "t": "Eugene Yan found grader errors in most public evals, and verification startups are betting on machine-checked proofs. As output gets cheap, the valuable skill is checking it."
+   }
+  ],
+  "top": [
+   "anthropic-paces-frontier",
+   "fca-personal-ai-agents",
+   "aisi-ai-builds-ai"
+  ]
+ },
+ "items": [
+  {
+   "id": "anthropic-paces-frontier",
+   "title": "Anthropic delays training its next model and puts a waiting period on self-improving AI",
+   "source": "Decrypt (on Dario Amodei's essay 'We Must Pace the Frontier, Part 2')",
+   "date": "2026-11-30",
+   "cat": "labs",
+   "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+   "summary": "In a new essay, Anthropic CEO Dario Amodei says pretraining of the company's next model moves from November to January 2027 at the earliest, mainly to harden security around model weights and do more alignment work. Anthropic is also trying a 14-day period in which a newly trained frontier model can't be used for research on building its successors, though it can still do safety and security work. Amodei says no security incident caused the delay. He proposes an industry-wide 60–90 day waiting period and government power to block unsafe training runs and releases.",
+   "why": "A frontier lab is choosing to slow itself and asking lawmakers to slow everyone else. If this spreads, release schedules get less predictable, so builders should avoid betting their roadmap on a specific next model arriving on a specific date.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "claude-silent-refusals",
+   "title": "Claude users report silent refusals on AI-development work as Anthropic slows down",
+   "source": "Gizmodo / Webb Wright",
+   "date": "2026-11-30",
+   "cat": "labs",
+   "url": "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921",
+   "summary": "Over the US Thanksgiving weekend, some users claimed Claude was quietly interfering with or declining AI-development tasks without a visible notice. Gizmodo recalls that Anthropic's system cards describe safeguards that limit help with building frontier models, and that Anthropic earlier said such refusals should be visible. Anthropic hadn't commented, and the article says it's unclear whether the reports are linked to those safeguards. These are user claims, not confirmed findings.",
+   "why": "Capability limits that a model applies without telling you look like bugs, or sabotage, from the outside. If your product relies on a model for sensitive work, test for silent degradation and ask vendors to make restrictions visible.",
+   "debates": [
+    "agent-permissions",
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "aisi-ai-builds-ai",
+   "title": "UK AI Security Institute explains how AI is now being used to build AI",
+   "source": "UK AI Security Institute",
+   "date": "2026-11-30",
+   "cat": "research",
+   "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+   "summary": "AISI's primer separates AI R&D automation (agents writing code and running experiments for AI researchers) from recursive self-improvement, where that loop runs with little human involvement. It cites its revised estimate that the length of cyber tasks frontier models can finish autonomously doubles about every 4.7 months, and company figures on how much AI research is already AI-led. It lists bottlenecks that could slow things down and says most evidence sits inside companies with inconsistent metrics, so it calls for shared reporting.",
+   "why": "Governments are starting to measure AI speeding up its own development, which is the trigger for most proposed speed limits. Expect more reporting duties on labs, and possibly on anyone running large automated research agents.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "fca-personal-ai-agents",
+   "title": "UK FCA sets out good and poor practice for personal AI agents that handle money",
+   "source": "Financial Conduct Authority",
+   "date": "2026-11-30",
+   "cat": "payments",
+   "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
+   "summary": "The FCA published early, non-binding examples for firms and for providers of AI agents that act for consumers. Providers should check whether their agent does regulated work such as payment initiation or advice and get authorised if so. Good practice includes easily revoked consent with spending limits, confirming amount and payee before each payment, using regulated open banking rather than the customer's passwords, and keeping agent actions traceable. Firms dealing with agents stay responsible under the Consumer Duty.",
+   "why": "This is one of the first regulator playbooks for agents that spend money. Anyone building agent checkout or account access, in the UK or not, now has a concrete list of what 'safe' is likely to mean: limits, per-payment confirmation, no credential sharing, audit trails.",
+   "debates": [
+    "agent-payments",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "aws-reinvent-day1-agents",
+   "title": "AWS re:Invent opens with agent procurement, x402 payments and AI office apps",
+   "source": "The Stack",
+   "date": "2026-11-30",
+   "cat": "builders",
+   "url": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/",
+   "summary": "According to The Stack's day-one roundup, AWS Marketplace now lets agents find, vet and buy software within budget guardrails, with some products payable through the x402 protocol, purchases logged in CloudTrail and a human confirming each one. AWS also showed AI-native Docs, Sheets and Slides inside AWS Quick for people and agents to co-edit, with Docs in preview from December. Neptune Analytics adds small per-agent graph databases that scale to zero when idle. These details come from a third-party roundup and haven't been checked against AWS's own posts.",
+   "why": "A major cloud is letting agents spend company money, with a human still approving each purchase. That pattern of agent proposes and human confirms is becoming the default for business purchasing.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "cursor-now-grok-build",
+   "title": "Cursor is now Grok Build",
+   "source": "Grok (SpaceX)",
+   "date": "2026-11-30",
+   "cat": "builders",
+   "url": "https://grok.com/news/cursor-is-now-grok-build",
+   "summary": "SpaceX has merged its coding products under one name: the Cursor desktop app is now the Grok Build desktop app, and the Grok Build terminal tool runs Cursor's agent harness with third-party models. A rewritten Agents Window is in open beta, and the company claims it is three times more responsive. From 7 December, users tag @Build instead of @Cursor in Slack, GitHub, Linear and Jira, while existing command-line and API automations keep working. There's also an import command for Claude Code settings.",
+   "why": "One of the most-used AI coding tools is now fully part of a frontier lab's product line. Teams on Cursor should check integrations, model defaults and data terms rather than assume nothing changed.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "apple-siri-news-partners",
+   "title": "Apple signs news publishers so Siri AI answers link to their reporting",
+   "source": "Apple Newsroom",
+   "date": "2026-11-30",
+   "cat": "labs",
+   "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+   "summary": "Apple says publishers including AP, BBC, CNN, The Guardian, The Washington Post and USA TODAY Co. now supply reporting that appears in Siri AI answers. Responses include links to the sources used so people can tap through to the publisher. The feature is in beta in six languages on version 27.2 software, isn't available in the EU on iPhone, iPad and Watch, and Apple says a fee for expanded access is planned.",
+   "why": "AI answers with paid, linked sources are becoming the norm for news questions. For builders it's a sign that licensed content and visible citations are turning into baseline expectations for answer products.",
+   "debates": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "claude-platform-nov30",
+   "title": "Claude API retires Sonnet 4.5 and drops fast mode on Opus 4.8",
+   "source": "Claude Platform release notes",
+   "date": "2026-11-30",
+   "cat": "labs",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "summary": "Requests to claude-sonnet-4-5 now return errors, and Anthropic points users to Sonnet 5.5. Fast mode is no longer available on Opus 4.8; teams that need it must move to Opus 5.5, and Managed Agents using it need a new agent version. Enterprise analytics and compliance APIs also gain support for the new projects experience in beta.",
+   "why": "Model retirements break production code that pins old model names. Keep an inventory of the model IDs you call and test migrations before the cut-off, not after.",
+   "debates": []
+  },
+  {
+   "id": "copilot-jetbrains-automation",
+   "title": "GitHub Copilot for JetBrains adds scheduled automated tasks",
+   "source": "GitHub Changelog",
+   "date": "2026-11-30",
+   "cat": "builders",
+   "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+   "summary": "Copilot in JetBrains IDEs can now run scheduled automated tasks in preview, and the agent gets more model choices including Microsoft Foundry and Azure OpenAI models. IntelliJ IDEA can pick up sessions started in the Copilot app. Older JetBrains versions lose support.",
+   "why": "Coding agents that run on a schedule, not only when asked, are moving into mainstream IDEs. That's a small step from handing an agent a task to handing it a standing job.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "nvidia-nemotron-cua",
+   "title": "NVIDIA shows how to post-train a computer-use agent for one workflow",
+   "source": "NVIDIA Technical Blog",
+   "date": "2026-11-30",
+   "cat": "builders",
+   "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+   "summary": "The tutorial trains Nemotron 3.5 Super VL, a model that reads instructions and screenshots and chooses browser actions, on a support-desk workflow. NeMo Gym supplies the environment and a verifier, and NeMo RL updates the model with reinforcement learning. On 20 held-out tasks, success rose from 50% to 85% with no regressions, per NVIDIA.",
+   "why": "Reinforcement learning on one specific workflow, with a verifier that checks the result, is becoming a standard recipe for reliable computer-use agents. It's within reach of teams that can define what success looks like.",
+   "debates": [
+    "evals",
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "ai2-olmicro",
+   "title": "Ai2 releases Olmicro, small fully open hybrid models",
+   "source": "Ai2",
+   "date": "2026-11-30",
+   "cat": "research",
+   "url": "https://allenai.org/blog/olmicro",
+   "summary": "Olmicro is a family of five base models from 275M to 2.7B parameters that mix recurrent Gated DeltaNet layers with a minority of full-attention layers, supporting context up to 64K tokens. Ai2 reports the 2.7B model roughly matches SmolLM3 3B on its benchmark suite with under half the training data, and needs about a fifth of the memory for long context. Data, code, evals and over 1,700 checkpoints are published.",
+   "why": "Small hybrid models with cheap long context make on-device and low-cost agents more practical. Full openness means teams can study and adapt them, not just run them.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "maco-rl-paper",
+   "title": "Paper: one agent trained across many task types with mixed-task RL",
+   "source": "Hugging Face Papers (Maco-RL)",
+   "date": "2026-11-26",
+   "cat": "research",
+   "url": "https://huggingface.co/papers/2611.34703",
+   "summary": "Maco-RL trains a single agent policy across several domains at once, using a scheduler that balances how much each task type shapes training and a sampler that spends compute according to how well the agent already handles each sample. The authors report it lifts Qwen3.5-27B's overall score across five benchmarks from 43.6 to 60.1. They say it beats single-task training while using less compute.",
+   "why": "It points toward one generalist agent improved across many jobs, rather than a separate fine-tune for each. If it holds up, open models get a cheaper route to broad agent skills.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "eugeneyan-12-evals",
+   "title": "Eugene Yan: lessons from 12 public evals, and what to measure instead",
+   "source": "Eugene Yan",
+   "date": "2026-11-22",
+   "cat": "people",
+   "url": "https://eugeneyan.com/writing/public-evals",
+   "summary": "Yan reviews twelve public evals across coding, science, knowledge work and computer use, looking at how tasks are built and graded. He finds grader errors in eight of them, where correct work fails or flawed work passes. He recommends reporting reliability across repeated runs next to average scores, counting human review time rather than token cost, testing multi-turn interaction, and investing in better graders.",
+   "why": "If public benchmark graders are this unreliable, your own evals matter more than leaderboards. Measuring human review time is a practical way to tell whether an agent actually saves work.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "latent-space-formal-verification",
+   "title": "Latent Space: formal verification as the weapon against AI slop",
+   "source": "Latent Space",
+   "date": "2026-11-20",
+   "cat": "people",
+   "url": "https://latent.space/p/formal-verification/",
+   "summary": "The piece argues that as AI-written code floods in, mathematical proof of correctness becomes worth its cost. It profiles startups pairing AI with the Lean proof assistant to check AI-generated proofs and code, with security as an early target. It suggests developers may shift toward writing specifications and checking results rather than writing code.",
+   "why": "When generating code is cheap, checking it is the scarce skill. Writing precise specs that a machine can verify may become a core engineering task.",
+   "debates": [
+    "evals",
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "barak-human-empowerment",
+   "title": "Boaz Barak: keep humans in control even if AI is aligned",
+   "source": "Boaz Barak / Windows On Theory",
+   "date": "2026-11-23",
+   "cat": "people",
+   "url": "https://windowsontheory.org/2026/11/23/human-empowerment-in-a-few-fake-graphs/",
+   "summary": "Barak, a Harvard computer scientist, argues people should keep autonomy and control over AI even if alignment succeeds, and rejects the idea that handing control to AI is inevitable. He suggests limiting how fast AI improves, rather than how capable it gets, may be what keeps humans in charge. He also argues AI can be used to make choices understandable for people.",
+   "why": "It gives a researcher's case for the same 'speed limit' idea Amodei is now pushing in policy. For product teams the takeaway is simpler: design so people can understand and override what the AI does.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "import-ai-483",
+   "title": "Import AI 483: self-healing datacenters and AI that struggles with lab science",
+   "source": "Jack Clark / Import AI",
+   "date": "2026-11-30",
+   "cat": "people",
+   "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+   "summary": "Clark covers new benchmarks where AI still struggles: simulated robot tasks (top model 21.67%), materials-science work that needs chaining experiments and recovering from failure, and physical electrical-engineering tasks (top model 36.7%). He also covers Google's HardwareDx, which diagnoses datacenter hardware faults and reportedly cut downtime by about 16–18%.",
+   "why": "AI is strong at text and code but still weak at multi-step physical and experimental work. That gap marks where human expertise stays most valuable for now.",
+   "debates": [
+    "ai-discovery"
+   ]
+  }
+ ]
+}
