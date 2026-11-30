@@ -57,7 +57,7 @@
   "id": "agent-payments",
   "title": "How should agents pay?",
   "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
-  "status": "Live. Spending-capable consumer agents are spreading with pre-authorized limits, and merchants are starting to push back on bot traffic.",
+  "status": "Live and growing. Agent-placed orders are now visible in holiday fraud data, consumer agents are expanding by country, and merchants are split between welcoming and blocking them.",
   "camps": [
    {
     "name": "Card networks",
@@ -100,6 +100,11 @@
   ],
   "moves": [
    {
+    "date": "2026-11-29",
+    "text": "Forter data (as reported): agent-placed holiday orders far above 2025, with larger baskets than human shoppers; Meta's Muse leads the latest week.",
+    "url": "https://wisevoter.com/world/2026/11/29/ai-agents-drive-cyber-week-order-surge"
+   },
+   {
     "date": "2026-11-28",
     "text": "Merchants push back: UK restaurants return to phone bookings after floods of AI agent reservations; Resy bans bots.",
     "url": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/"
@@ -108,6 +113,11 @@
     "date": "2026-11-28",
     "text": "Reported (unconfirmed): OpenAI widens spending-capable Dots agents, with pre-authorized wallet limits, to ChatGPT Plus.",
     "url": "https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream"
+   },
+   {
+    "date": "2026-11-28",
+    "text": "Meta's Muse shopping agent launches in the UK with 15+ retail connectors, per Meta's announcement.",
+    "url": "https://futurumgroup.com/insights/metas-muse-enters-uk-the-consumer-agentic-ai-race-is-on/"
    },
    {
     "date": "2026-11-19",
@@ -240,6 +250,11 @@
   ],
   "moves": [
    {
+    "date": "2026-11-29",
+    "text": "P vs NP agent project shows a checker can pass a statement that misses the real question.",
+    "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof"
+   },
+   {
     "date": "2026-11-28",
     "text": "DeepMind's reported 'Humanity's First Exam' measures reliability across repeated runs; no top model stays error-free.",
     "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
@@ -345,6 +360,11 @@
   ],
   "moves": [
    {
+    "date": "2026-11-29",
+    "text": "Simon Willison: typing code is fading; the engineer's job is now judgement and managing agents.",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+   },
+   {
     "date": "2026-11-28",
     "text": "Anthropic attributes 'sabotage' reports to overcaution in long-running tasks, where Claude clings to self-made rules.",
     "url": "https://x.com/edwinarbus/status/2126507795642187855"
@@ -389,6 +409,16 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-11-29",
+    "text": "21 cryptographers form an incident review group to handle any AI-driven encryption break; no break has been shown.",
+    "url": "https://www.implicator.ai/21-prominent-cryptographers-form-incident-review-group-amid/"
+   },
+   {
+    "date": "2026-11-29",
+    "text": "AI agents attack P vs NP in public on Open Goat; a Lean-checked lemma still doesn't settle the question.",
+    "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof"
+   },
    {
     "date": "2026-11-28",
     "text": "Terence Tao predicts 'Big Math' team science but calls unexplained AI proofs 'toxic waste'.",

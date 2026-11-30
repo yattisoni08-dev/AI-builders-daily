@@ -1,0 +1,147 @@
+{
+ "date": "2026-11-30",
+ "number": 3,
+ "window": "Covers 28–30 Nov 2026 (a quiet post-holiday weekend)",
+ "briefing": {
+  "headline": "AI agents did real holiday shopping this year, and experts are bracing for claims they can't check yet",
+  "paras": [
+   {
+    "k": "Agents became shoppers.",
+    "t": "Forter data shows agent-placed holiday orders far above last year, and Meta's Muse launched in the UK. Some customers are now software, so checkout needs to recognise them."
+   },
+   {
+    "k": "Agent orders run bigger.",
+    "t": "The same data puts the average agent order well above a human one. If that holds, being easy for agents to buy from becomes a sales question, not just a tech one."
+   },
+   {
+    "k": "Checking claims is the bottleneck.",
+    "t": "Top cryptographers formed a group to handle any AI code break, and agents are attacking P vs NP in public. Treat viral breakthrough claims as rumours until experts confirm."
+   },
+   {
+    "k": "The engineer's job is shifting.",
+    "t": "Simon Willison says typing code is the skill that's fading, while judging what to build stays human. Hiring and training will follow that line."
+   },
+   {
+    "k": "Personal AI tests consent.",
+    "t": "A man secretly recorded dates for a chatbot to critique, and an AI wrote a lost Gogol volume. AI is reaching into private and cultural life faster than norms form."
+   }
+  ],
+  "top": [
+   "agent-orders-cyber-week",
+   "crypto-incident-group",
+   "willison-lennys-podcast"
+  ]
+ },
+ "items": [
+  {
+   "id": "agent-orders-cyber-week",
+   "title": "Forter data: AI agents placed far more holiday orders than last year",
+   "source": "Wisevoter (citing Forter data)",
+   "date": "2026-11-29",
+   "cat": "payments",
+   "url": "https://wisevoter.com/world/2026/11/29/ai-agents-drive-cyber-week-order-surge",
+   "summary": "Citing data from fraud-prevention firm Forter, the report says agent-placed orders over 26–29 Nov were about 113 times 2025 levels. It splits shares by agent across different time windows: Grok and ChatGPT each held roughly a fifth of Cyber Week agent orders, while Meta's Muse led the most recent week with 53%. It also reports an average agent order of about $225, against $99 for human shoppers. These are Forter's figures relayed by a secondary outlet, and the windows aren't directly comparable.",
+   "why": "Agent traffic is now big enough to show up in a fraud vendor's holiday numbers. If you run checkout, you need to tell good agents from bad bots and decide what limits and checks apply to each.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "meta-muse-uk",
+   "title": "Meta's Muse shopping agent launches in the UK with retail connectors",
+   "source": "The Futurum Group",
+   "date": "2026-11-28",
+   "cat": "payments",
+   "url": "https://futurumgroup.com/insights/metas-muse-enters-uk-the-consumer-agentic-ai-race-is-on/",
+   "summary": "Futurum reports that Meta launched its Muse consumer agent in the UK on 23 Nov, with more than 15 connectors including M&S, ASOS, easyJet and Sainsbury's, citing Meta's own announcement. The analysis adds Futurum survey data showing privacy and agent reliability as buyers' top concerns. The page says it was written by an AI model and not reviewed by editors, so check the launch details with Meta.",
+   "why": "Consumer agents are spreading by plugging into named retailers, much as apps once plugged into app stores. Merchants who aren't connected may be left out of agent-driven shopping.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "crypto-incident-group",
+   "title": "21 cryptographers form a group to prepare for an AI-driven code break",
+   "source": "Implicator.ai / Marcus Schuler",
+   "date": "2026-11-29",
+   "cat": "research",
+   "url": "https://www.implicator.ai/21-prominent-cryptographers-form-incident-review-group-amid/",
+   "summary": "Researchers including Dan Boneh, Matthew Green, Yael Tauman Kalai and Vinod Vaikuntanathan launched the Cryptography Incident Review Group to advise on disclosing and responding to any break in widely used encryption. Its first statement hasn't been published yet. The article says nobody has publicly shown AI breaking RSA, and that rumours trace back to posts from mid-November. Coinbase said it sees no immediate threat.",
+   "why": "It's a fire drill, not evidence of a break. Builders handling payments or keys should know who will speak with authority if a real break happens, and should not react to unconfirmed social posts.",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "p-vs-np-agents",
+   "title": "AI agents are working on P vs NP in public, but a checked proof doesn't settle it",
+   "source": "GeekRadar",
+   "date": "2026-11-29",
+   "cat": "research",
+   "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof",
+   "summary": "Open Goat runs a public project where AI agents propose and attack ideas about P versus NP and earn credit for disproving each other. Its map separates conjectures from statements the Lean proof checker has accepted. The article's point is that a checker can verify a narrower statement that doesn't answer the real question, so judging whether the formal claim matches the intended one still takes people.",
+   "why": "Machine-checked output is only as good as the statement being checked. The same applies to agent evals: a passing test proves something, but maybe not the thing you care about.",
+   "debates": [
+    "ai-discovery",
+    "evals"
+   ]
+  },
+  {
+   "id": "willison-lennys-podcast",
+   "title": "Simon Willison: coding is solved, so the job is now judgement and management",
+   "source": "Simon Willison",
+   "date": "2026-11-29",
+   "cat": "people",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "summary": "Willison appeared on Lenny Rachitsky's podcast again to discuss how coding agents changed software engineering over the past year. He argues that typing out code is the one engineering skill fading, while deciding what to build and making it fast and secure stays with engineers. Chapters include 'The job is management now' and 'Agents don't have agency'.",
+   "why": "A widely followed practitioner is describing the engineer's role as directing and reviewing agents. It's a useful frame for hiring, training juniors and deciding which skills to invest in.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "code-driven-illustrations",
+   "title": "Code-drawn AI images are more useful than image-model output",
+   "source": "Simon Willison",
+   "date": "2026-11-28",
+   "cat": "people",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "summary": "Willison argues that frontier text models from late 2026 have become good enough at visual design that drawing with code (SVG, canvas, Blender scripts) often beats dedicated image models. Code output can be edited directly, unlike a flat bitmap. He tested Gemini 4 Neon on an SVG poster, which took a few rounds of fixes, and concludes image models still win for photorealism.",
+   "why": "For diagrams, UI mock-ups, charts and game assets, asking a language model for code gives you something you can version and tweak. That can replace a separate image-generation step in many products.",
+   "debates": []
+  },
+  {
+   "id": "granola-dating-recordings",
+   "title": "A man secretly recorded his dates with an AI note-taker and had Claude critique them",
+   "source": "TechCrunch / Anthony Ha",
+   "date": "2026-11-29",
+   "cat": "people",
+   "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+   "summary": "Summarising a New York Times profile, TechCrunch describes a man who used the Granola transcription app to record dates without telling them, then asked Claude for a 'date report'. New York only requires one party's consent, so it was legal there, but people he dated objected. He was later banned from Hinge, though the reason wasn't disclosed.",
+   "why": "Always-on recording and AI analysis are slipping out of meetings and into private life. Products that record people should make consent visible, not just legal.",
+   "debates": []
+  },
+  {
+   "id": "gigachat-gogol",
+   "title": "Sber's GigaChat writes a version of the Gogol volume the author burned",
+   "source": "Reuters via The Star",
+   "date": "2026-11-29",
+   "cat": "research",
+   "url": "https://www.thestar.com.my/lifestyle/culture/2026/11/29/russian-ai-model-fills-void-in-unfinished-gogol-novel-not-everyone-is-happy",
+   "summary": "Russian bank Sber used its GigaChat model, with linguists, engineers and historians, to produce 'Dead Souls: Revival', a take on the second volume Gogol destroyed before his death in 1852. The project lead told Reuters it took about four months to reach a plausible style. Critics say copying a style can't predict what an author would actually have written.",
+   "why": "It's a clear case of the gap between imitation and authorship. Expect similar arguments wherever AI produces 'in the style of' work, from marketing copy to estate-licensed fiction.",
+   "debates": []
+  },
+  {
+   "id": "antigravity-quota-regression",
+   "title": "Developers report a Google Antigravity update burns 4× the quota for custom agents",
+   "source": "GitHub issue, google-antigravity/antigravity-cli",
+   "date": "2026-11-26",
+   "cat": "builders",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "summary": "A user reports that version 1.5.17 of Google's agy CLI uses exactly four times the Gemini quota per token when running a custom agent, compared with 1.5.16, while the default agent is unchanged. Another commenter says their five-hour limit ran out in 45 minutes. It's an open bug report with no maintainer reply yet, so treat it as a claim.",
+   "why": "When you build on a vendor's metered agent tooling, a silent change in how usage is counted can multiply your costs overnight. Track spend per version and pin versions you've measured.",
+   "debates": []
+  }
+ ]
+}
