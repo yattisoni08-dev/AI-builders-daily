@@ -166,6 +166,11 @@
   "moves": [
    {
     "date": "2026-11-30",
+    "text": "Former CJI Chandrachud: AI must not decide bail; five tests for court AI starting with human control.",
+    "url": "https://www.medianama.com/2026/11/223-dy-chandrachud-ai-bail-five-tests-courts/"
+   },
+   {
+    "date": "2026-11-30",
     "text": "Users claim Claude silently declined AI-development tasks; unconfirmed, but shows the cost of invisible limits.",
     "url": "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921"
    },
@@ -513,6 +518,10 @@
      {
       "name": "Boaz Barak: Human empowerment in a few fake graphs",
       "url": "https://windowsontheory.org/2026/11/23/human-empowerment-in-a-few-fake-graphs/"
+     },
+     {
+      "name": "OpenAI: People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
      }
     ]
    },

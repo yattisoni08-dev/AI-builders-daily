@@ -246,6 +246,19 @@
    "debates": [
     "ai-discovery"
    ]
+  },
+  {
+   "id": "chandrachud-ai-bail",
+   "title": "Former Chief Justice of India: AI must not decide bail, and five tests for courts using it",
+   "source": "MediaNama",
+   "date": "2026-11-30",
+   "cat": "people",
+   "url": "https://www.medianama.com/2026/11/223-dy-chandrachud-ai-bail-five-tests-courts/",
+   "summary": "Former CJI DY Chandrachud said courts should not use AI risk scores to decide bail or let AI replace judges' decisions. He proposed five tests for court AI tools: human control, no probability-based decisions about liberty, transparency, accessibility and data security. He sees AI as useful for routine work such as transcription and translation, and warned about fake AI-generated citations.",
+   "why": "It's a clear line from a senior Indian jurist: AI can assist with paperwork but not decide outcomes that affect people's freedom. The same 'assist, don't decide' rule is spreading to other high-stakes uses, including lending and fraud decisions.",
+   "debates": [
+    "agent-permissions"
+   ]
   }
  ]
 }
