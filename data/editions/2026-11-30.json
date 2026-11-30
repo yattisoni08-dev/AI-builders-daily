@@ -142,6 +142,19 @@
    "summary": "A user reports that version 1.5.17 of Google's agy CLI uses exactly four times the Gemini quota per token when running a custom agent, compared with 1.5.16, while the default agent is unchanged. Another commenter says their five-hour limit ran out in 45 minutes. It's an open bug report with no maintainer reply yet, so treat it as a claim.",
    "why": "When you build on a vendor's metered agent tooling, a silent change in how usage is counted can multiply your costs overnight. Track spend per version and pin versions you've measured.",
    "debates": []
+  },
+  {
+   "id": "rieseberg-be-more-ambitious",
+   "title": "Older read: How to be more ambitious with AI models",
+   "source": "Felix Rieseberg",
+   "date": "2026-10-13",
+   "cat": "people",
+   "url": "https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/",
+   "summary": "An older essay (13 Oct) worth catching up on. Rieseberg, who leads engineering on Claude's apps at Anthropic, argues most people aim too low with models. He splits ambition into altitude (ask for the outcome, not the task), depth (work like a field-leading expert, with raw data and outside checks) and range (borrow from other fields, e.g. a 'crew' of roles). He also warns against letting a model grade its own work.",
+   "why": "It's a practical checklist for getting more out of the same tools. Asking for outcomes and adding outside validation are habits any team can adopt today.",
+   "debates": [
+    "tasks-to-goals"
+   ]
   }
  ]
 }
