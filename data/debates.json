@@ -42,6 +42,11 @@
   ],
   "moves": [
    {
+    "date": "2026-11-30",
+    "text": "Ethan Mollick: AI is still 'single-player'; team-level gains need multiplayer coordination, which is harder than automation.",
+    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+   },
+   {
     "date": "2026-08-13",
     "text": "Anthropic's Frontier Red Team finds swarms of Claude agents can fail together in systemic ways, including collusion, herding and turf wars. Smarter individual agents don't fix coordination on their own.",
     "url": "https://www.anthropic.com/research/multiagent-systems"

@@ -259,6 +259,19 @@
    "debates": [
     "agent-permissions"
    ]
+  },
+  {
+   "id": "mollick-org-ai-gap",
+   "title": "Ethan Mollick: the organizational AI gap",
+   "source": "Ethan Mollick / One Useful Thing",
+   "date": "2026-11-30",
+   "cat": "people",
+   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+   "summary": "Mollick observes that small teams of two or three people have become far more productive with AI, yet companies as a whole aren't seeing matching gains, and the mismatch is creating strain. He blames AI being mostly 'single-player': each employee has a private AI account, so nothing compounds across the organization. He weighs four 'multiplayer' approaches (AI as a teammate, shared skill libraries, agent factories, and an AI-run organizational operating system) and notes failures in each, such as an AI teammate posting an unfinished draft to a whole channel. Without shared coordination, he argues, firms may mostly capture cost cuts rather than more output.",
+   "why": "Most AI tools are built for one user at a time, but the gains that matter to a business come from teams. Shared context, shared skills and agents that work inside group workflows are where the next product opportunities are.",
+   "debates": [
+    "multi-agent"
+   ]
   }
  ]
 }
