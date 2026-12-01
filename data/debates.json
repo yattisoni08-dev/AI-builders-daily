@@ -1,6 +1,64 @@
 [
  {
+  "id": "pace-frontier",
+  "added": "2026-12-01",
+  "title": "Should frontier AI slow down?",
+  "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
+  "status": "New and live. A frontier lab is now delaying its own training and asking for legal limits, while open-model advocates warn that safety rules could squeeze them out.",
+  "camps": [
+   {
+    "name": "Pace the frontier",
+    "position": "Slow the rate of progress, not the ceiling: waiting periods before new models help build successors, and government power to halt unsafe training runs.",
+    "people": [
+     {
+      "name": "Dario Amodei (via Decrypt): We Must Pace the Frontier, Part 2",
+      "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai"
+     },
+     {
+      "name": "Boaz Barak: Human empowerment in a few fake graphs",
+      "url": "https://windowsontheory.org/2026/11/23/human-empowerment-in-a-few-fake-graphs/"
+     },
+     {
+      "name": "OpenAI: People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+     }
+    ]
+   },
+   {
+    "name": "Keep the ecosystem open and moving",
+    "position": "Safety-driven regulation risks entrenching closed labs and crushing open models, which already struggle for compute.",
+    "people": [
+     {
+      "name": "Nathan Lambert: Open-source AI without Jensen",
+      "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen"
+     }
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "date": "2026-11-30",
+    "text": "Anthropic delays next model's pretraining to January and tests a 14-day wait before new models help build successors.",
+    "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+    "added": "2026-12-01"
+   },
+   {
+    "date": "2026-11-30",
+    "text": "UK AISI primer on AI building AI calls for shared reporting on how fast it's speeding up.",
+    "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
+    "added": "2026-12-01"
+   },
+   {
+    "date": "2026-11-23",
+    "text": "Boaz Barak argues limiting AI's rate of progress may be what keeps humans in control.",
+    "url": "https://windowsontheory.org/2026/11/23/human-empowerment-in-a-few-fake-graphs/",
+    "added": "2026-12-01"
+   }
+  ]
+ },
+ {
   "id": "multi-agent",
+  "added": "2026-11-28",
   "title": "Single agent or many?",
   "question": "Should you split work across several cooperating agents, or keep one agent with good context?",
   "status": "Converging on a middle position: many agents can read and advise, but only one should write.",
@@ -44,22 +102,26 @@
    {
     "date": "2026-11-30",
     "text": "Ethan Mollick: AI is still 'single-player'; team-level gains need multiplayer coordination, which is harder than automation.",
-    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-08-13",
     "text": "Anthropic's Frontier Red Team finds swarms of Claude agents can fail together in systemic ways, including collusion, herding and turf wars. Smarter individual agents don't fix coordination on their own.",
-    "url": "https://www.anthropic.com/research/multiagent-systems"
+    "url": "https://www.anthropic.com/research/multiagent-systems",
+    "added": "2026-11-28"
    },
    {
     "date": "2026-04-22",
     "text": "Cognition narrows rather than reverses its stance: multi-agent works when \"writes stay single-threaded\", for example a clean-context reviewer or a \"smart friend\" model to consult. Unstructured swarms are still a distraction.",
-    "url": "https://cognition.com/blog/multi-agents-working"
+    "url": "https://cognition.com/blog/multi-agents-working",
+    "added": "2026-11-28"
    }
   ]
  },
  {
   "id": "agent-payments",
+  "added": "2026-11-28",
   "title": "How should agents pay?",
   "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
   "status": "Live and moving to rules. Regulators (the UK FCA) now spell out consent, limits and per-payment confirmation for agents, and clouds are letting agents buy with a human approving each purchase.",
@@ -107,42 +169,50 @@
    {
     "date": "2026-11-30",
     "text": "AWS Marketplace lets agents buy software within budget guardrails, some via x402, with a human confirming each purchase (per The Stack).",
-    "url": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/"
+    "url": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-30",
     "text": "UK FCA sets out good practice for money-handling agents: revocable consent, spending limits, confirm amount and payee before each payment.",
-    "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents"
+    "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-29",
     "text": "Forter data (as reported): agent-placed holiday orders far above 2025, with larger baskets than human shoppers; Meta's Muse leads the latest week.",
-    "url": "https://wisevoter.com/world/2026/11/29/ai-agents-drive-cyber-week-order-surge"
+    "url": "https://wisevoter.com/world/2026/11/29/ai-agents-drive-cyber-week-order-surge",
+    "added": "2026-11-30"
    },
    {
     "date": "2026-11-28",
     "text": "Merchants push back: UK restaurants return to phone bookings after floods of AI agent reservations; Resy bans bots.",
-    "url": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/"
+    "url": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/",
+    "added": "2026-11-29"
    },
    {
     "date": "2026-11-28",
     "text": "Reported (unconfirmed): OpenAI widens spending-capable Dots agents, with pre-authorized wallet limits, to ChatGPT Plus.",
-    "url": "https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream"
+    "url": "https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream",
+    "added": "2026-11-29"
    },
    {
     "date": "2026-11-28",
     "text": "Meta's Muse shopping agent launches in the UK with 15+ retail connectors, per Meta's announcement.",
-    "url": "https://futurumgroup.com/insights/metas-muse-enters-uk-the-consumer-agentic-ai-race-is-on/"
+    "url": "https://futurumgroup.com/insights/metas-muse-enters-uk-the-consumer-agentic-ai-race-is-on/",
+    "added": "2026-11-30"
    },
    {
     "date": "2026-11-19",
     "text": "Stripe Treasury lets agents move money: each action is confirmed for agents acting through a user, rule-based for agents with their own keys, and refunds and payouts need human approval by default.",
-    "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds"
+    "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+    "added": "2026-11-28"
    }
   ]
  },
  {
   "id": "agent-permissions",
+  "added": "2026-11-28",
   "title": "How much should agents be allowed to do?",
   "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
   "status": "The containment camp is winning in practice: sandboxes, scoped keys and approval gates are shipping everywhere.",
@@ -172,47 +242,56 @@
    {
     "date": "2026-11-30",
     "text": "Former CJI Chandrachud: AI must not decide bail; five tests for court AI starting with human control.",
-    "url": "https://www.medianama.com/2026/11/223-dy-chandrachud-ai-bail-five-tests-courts/"
+    "url": "https://www.medianama.com/2026/11/223-dy-chandrachud-ai-bail-five-tests-courts/",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-30",
     "text": "Users claim Claude silently declined AI-development tasks; unconfirmed, but shows the cost of invisible limits.",
-    "url": "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921"
+    "url": "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-30",
     "text": "FCA: agents should use regulated open banking, not customers' passwords, and keep actions traceable.",
-    "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents"
+    "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-28",
     "text": "Google requires agents to reach Gmail, Drive and Calendar through its MCP servers from February 2027, with paid tiers and an anti-scraping addendum.",
-    "url": "https://developers.google.com/workspace/tools-safety?hl=en"
+    "url": "https://developers.google.com/workspace/tools-safety?hl=en",
+    "added": "2026-11-29"
    },
    {
     "date": "2026-11-27",
     "text": "Drew Breunig: proactive models make unrequested edits that read as sabotage; explicit instructions are the fix.",
-    "url": "https://dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
+    "url": "https://dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
+    "added": "2026-11-29"
    },
    {
     "date": "2026-11-27",
     "text": "Paper: what decides the damage when an agent errs in a database.",
-    "url": "https://huggingface.co/papers/2611.30483"
+    "url": "https://huggingface.co/papers/2611.30483",
+    "added": "2026-11-28"
    },
    {
     "date": "2026-11-20",
     "text": "Token fraud: free trials of AI apps are being farmed for model access, a reminder that anything that spends money needs abuse controls.",
-    "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
+    "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
+    "added": "2026-11-28"
    },
    {
     "date": "2026-11-18",
     "text": "OpenAI details Codex's OS-level sandbox, which can also wrap MCP servers.",
-    "url": "https://openai.com/index/inside-the-codex-sandbox/"
+    "url": "https://openai.com/index/inside-the-codex-sandbox/",
+    "added": "2026-11-28"
    }
   ]
  },
  {
   "id": "context-engineering",
+  "added": "2026-11-28",
   "title": "Context engineering",
   "question": "Is the real skill choosing what goes into the model's context, rather than writing prompts?",
   "status": "Broadly accepted. The argument has moved to who supplies the context: the agent, the developer, or the website.",
@@ -242,22 +321,26 @@
    {
     "date": "2026-11-30",
     "text": "Apple's Siri AI answers now draw on licensed publisher reporting with source links.",
-    "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+    "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-27",
     "text": "Paper: \"Revisiting LLMs as Context Engineers\".",
-    "url": "https://huggingface.co/papers/2611.30494"
+    "url": "https://huggingface.co/papers/2611.30494",
+    "added": "2026-11-28"
    },
    {
     "date": "2026-11-25",
     "text": "Cloudflare makes an agent-facing search endpoint a one-click setting for any site.",
-    "url": "https://blog.cloudflare.com/search-for-agents/"
+    "url": "https://blog.cloudflare.com/search-for-agents/",
+    "added": "2026-11-28"
    }
   ]
  },
  {
   "id": "evals",
+  "added": "2026-11-28",
   "title": "Evals: how do you know an agent works?",
   "question": "What should we measure: benchmark scores, merge-ready output, or task reliability on your own product?",
   "status": "Shifting from public leaderboards toward product-specific and human-judged evals.",
@@ -287,47 +370,56 @@
    {
     "date": "2026-11-30",
     "text": "NVIDIA lifts a computer-use agent from 50% to 85% on held-out tasks with verifier-based RL.",
-    "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents"
+    "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-29",
     "text": "P vs NP agent project shows a checker can pass a statement that misses the real question.",
-    "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof"
+    "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof",
+    "added": "2026-11-30"
    },
    {
     "date": "2026-11-28",
     "text": "DeepMind's reported 'Humanity's First Exam' measures reliability across repeated runs; no top model stays error-free.",
-    "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/"
+    "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+    "added": "2026-11-29"
    },
    {
     "date": "2026-11-27",
     "text": "Coding-data vendors explain how verifiers grade the tasks labs train on.",
-    "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/"
+    "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+    "added": "2026-11-29"
    },
    {
     "date": "2026-11-27",
     "text": "OS-Omni benchmark targets long, cross-platform computer-use workflows.",
-    "url": "https://huggingface.co/papers/2611.34232"
+    "url": "https://huggingface.co/papers/2611.34232",
+    "added": "2026-11-28"
    },
    {
     "date": "2026-11-22",
     "text": "Eugene Yan finds grader errors in 8 of 12 public evals and urges reliability and human-review-time metrics.",
-    "url": "https://eugeneyan.com/writing/public-evals"
+    "url": "https://eugeneyan.com/writing/public-evals",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-20",
     "text": "Latent Space: formal verification pitched as the answer to AI code slop.",
-    "url": "https://latent.space/p/formal-verification/"
+    "url": "https://latent.space/p/formal-verification/",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-16",
     "text": "Vercel publishes a practical guide to agent evals.",
-    "url": "https://vercel.com/blog/agent-evals"
+    "url": "https://vercel.com/blog/agent-evals",
+    "added": "2026-11-28"
    }
   ]
  },
  {
   "id": "open-vs-closed",
+  "added": "2026-11-28",
   "title": "Open weights vs closed frontier",
   "question": "Can open models plus your own training keep up with closed frontier models, and should every model be released openly?",
   "status": "Closed labs hold the top spot. Open weights are becoming the base that companies train their own models on, while some open labs now delay releases.",
@@ -357,42 +449,50 @@
    {
     "date": "2026-11-30",
     "text": "Cursor becomes Grok Build, folding a top coding tool into a frontier lab's product line.",
-    "url": "https://grok.com/news/cursor-is-now-grok-build"
+    "url": "https://grok.com/news/cursor-is-now-grok-build",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-30",
     "text": "Ai2 releases fully open Olmicro small hybrid models with data and checkpoints.",
-    "url": "https://allenai.org/blog/olmicro"
+    "url": "https://allenai.org/blog/olmicro",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-28",
     "text": "DeepSeek commissions an outside safety test of open-weight V4 Pro; safeguards found bypassable.",
-    "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control"
+    "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
+    "added": "2026-11-29"
    },
    {
     "date": "2026-11-27",
     "text": "Visual-reasoning paper: best open model scores 0.572 versus 0.923 for the top closed coding agent.",
-    "url": "https://huggingface.co/papers/2611.34813"
+    "url": "https://huggingface.co/papers/2611.34813",
+    "added": "2026-11-29"
    },
    {
     "date": "2026-11-24",
     "text": "Gemini 4 Neon puts Google back among the frontier labs.",
-    "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
+    "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+    "added": "2026-11-28"
    },
    {
     "date": "2026-11-24",
     "text": "SWE-2.1 doubles its predecessor's scores but still trails Opus 5.5.",
-    "url": "https://cognition.com/blog/swe-2-1"
+    "url": "https://cognition.com/blog/swe-2-1",
+    "added": "2026-11-28"
    },
    {
     "date": "2026-11-23",
     "text": "Z.ai holds back GLM-5.4 weights pending safety hardening.",
-    "url": "https://simonwillison.net/2026/Nov/23/glm-54/"
+    "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+    "added": "2026-11-28"
    }
   ]
  },
  {
   "id": "tasks-to-goals",
+  "added": "2026-11-28",
   "title": "Tasks or goals?",
   "question": "Should agents be handed small, checkable tasks, or long-running goals they pursue on their own?",
   "status": "Momentum is toward goals as models improve, but the supporting tools (triggers, memory, interruptions) are immature.",
@@ -422,32 +522,38 @@
    {
     "date": "2026-11-30",
     "text": "Copilot for JetBrains adds scheduled automated tasks in preview.",
-    "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+    "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-29",
     "text": "Simon Willison: typing code is fading; the engineer's job is now judgement and managing agents.",
-    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "added": "2026-11-30"
    },
    {
     "date": "2026-11-28",
     "text": "Anthropic attributes 'sabotage' reports to overcaution in long-running tasks, where Claude clings to self-made rules.",
-    "url": "https://x.com/edwinarbus/status/2126507795642187855"
+    "url": "https://x.com/edwinarbus/status/2126507795642187855",
+    "added": "2026-11-29"
    },
    {
     "date": "2026-11-24",
     "text": "Willison's keynote names three capability jumps in twelve months.",
-    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
+    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "added": "2026-11-28"
    },
    {
     "date": "2026-11-16",
     "text": "Chase lists what goal-driven agents need.",
-    "url": "https://www.langchain.com/blog/from-tasks-to-goals"
+    "url": "https://www.langchain.com/blog/from-tasks-to-goals",
+    "added": "2026-11-28"
    }
   ]
  },
  {
   "id": "ai-discovery",
+  "added": "2026-11-28",
   "title": "Is AI making real discoveries?",
   "question": "Are AI-assisted proofs and findings genuine breakthroughs, and who can check them fast enough?",
   "status": "Claims are arriving faster than verification. Treat individual claims as unconfirmed until checked.",
@@ -477,85 +583,38 @@
    {
     "date": "2026-11-30",
     "text": "Import AI: new benchmarks show AI still weak at chaining lab experiments and physical engineering tasks.",
-    "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
+    "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-11-29",
     "text": "21 cryptographers form an incident review group to handle any AI-driven encryption break; no break has been shown.",
-    "url": "https://www.implicator.ai/21-prominent-cryptographers-form-incident-review-group-amid/"
+    "url": "https://www.implicator.ai/21-prominent-cryptographers-form-incident-review-group-amid/",
+    "added": "2026-11-30"
    },
    {
     "date": "2026-11-29",
     "text": "AI agents attack P vs NP in public on Open Goat; a Lean-checked lemma still doesn't settle the question.",
-    "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof"
+    "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof",
+    "added": "2026-11-30"
    },
    {
     "date": "2026-11-28",
     "text": "Terence Tao predicts 'Big Math' team science but calls unexplained AI proofs 'toxic waste'.",
-    "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+    "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+    "added": "2026-11-29"
    },
    {
     "date": "2026-11-24",
     "text": "A historian reports GPT-6.2 Astra identified the maker of an 1808 sketchbook.",
-    "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"
+    "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
+    "added": "2026-11-28"
    },
    {
     "date": "2026-11-20",
     "text": "Two separate claimed proofs of the Riemann Hypothesis, one AI-assisted; both unverified.",
-    "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/"
-   }
-  ]
- },
- {
-  "id": "pace-frontier",
-  "title": "Should frontier AI slow down?",
-  "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "New and live. A frontier lab is now delaying its own training and asking for legal limits, while open-model advocates warn that safety rules could squeeze them out.",
-  "camps": [
-   {
-    "name": "Pace the frontier",
-    "position": "Slow the rate of progress, not the ceiling: waiting periods before new models help build successors, and government power to halt unsafe training runs.",
-    "people": [
-     {
-      "name": "Dario Amodei (via Decrypt): We Must Pace the Frontier, Part 2",
-      "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai"
-     },
-     {
-      "name": "Boaz Barak: Human empowerment in a few fake graphs",
-      "url": "https://windowsontheory.org/2026/11/23/human-empowerment-in-a-few-fake-graphs/"
-     },
-     {
-      "name": "OpenAI: People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-     }
-    ]
-   },
-   {
-    "name": "Keep the ecosystem open and moving",
-    "position": "Safety-driven regulation risks entrenching closed labs and crushing open models, which already struggle for compute.",
-    "people": [
-     {
-      "name": "Nathan Lambert: Open-source AI without Jensen",
-      "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen"
-     }
-    ]
-   }
-  ],
-  "moves": [
-   {
-    "date": "2026-11-30",
-    "text": "Anthropic delays next model's pretraining to January and tests a 14-day wait before new models help build successors.",
-    "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "UK AISI primer on AI building AI calls for shared reporting on how fast it's speeding up.",
-    "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai"
-   },
-   {
-    "date": "2026-11-23",
-    "text": "Boaz Barak argues limiting AI's rate of progress may be what keeps humans in control.",
-    "url": "https://windowsontheory.org/2026/11/23/human-empowerment-in-a-few-fake-graphs/"
+    "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
+    "added": "2026-11-28"
    }
   ]
  }

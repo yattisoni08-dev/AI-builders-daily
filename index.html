@@ -89,6 +89,13 @@ button{cursor:pointer}button:hover:not(:disabled){border-color:#cbd5e1}button:di
 .moves{list-style:none;margin:0;padding:0}
 .moves li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
 .moves time{font-size:13px;color:var(--mute);white-space:nowrap;padding-top:2px}
+.dhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.badge{display:inline-flex;align-items:center;min-height:24px;padding:0 10px;border-radius:999px;background:var(--accent);color:#fff;font-size:12px;font-weight:600}
+.badge.upd{background:var(--accent-soft);color:var(--accent)}
+.deb.is-new{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.deb.is-upd{border-left:4px solid var(--accent)}
+.moves li.fresh{background:var(--accent-soft);border-top-color:transparent;border-radius:8px;padding-left:10px;padding-right:10px}
+.newtag{display:inline-block;font-size:11px;font-weight:700;color:var(--accent);letter-spacing:.04em;margin-right:6px}
 .deb.flash{animation:fl 1.6s ease-out}@keyframes fl{from{box-shadow:0 0 0 4px var(--accent-soft)}to{box-shadow:0 0 0 0 transparent}}
 /* About */
 .about{display:grid;grid-template-columns:minmax(0,1fr);max-width:820px;gap:24px;align-items:start}
@@ -140,7 +147,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:13px;color
     <div id="items"></div>
   </section>
   <section id="v-debates" hidden>
-    <div class="bar"><p style="margin:0;max-width:70ch">The live arguments among people building with AI. Each card shows the camps, who speaks for them, and the latest moves, newest first. Cards update as new items in the Feed touch them.</p></div>
+    <div class="bar"><p style="margin:0;max-width:70ch">The live arguments among people building with AI, newest debates first. Each card shows the camps, who speaks for them, and the latest moves. A badge marks debates that are new or got new points in the latest edition, and those new points are highlighted at the top of the card.</p></div>
     <div class="debates" id="debs"></div>
   </section>
   <section id="v-about" hidden>
@@ -207,12 +214,21 @@ function renderFeed(){
     <aside class="why"><b>Why it matters</b><p>${esc(x.why)}</p></aside></article>`).join(''):`<p class="empty">No items match.</p>`;
 }
 function renderDebates(){
-  $('#debs').innerHTML=debates.map(d=>`<article class="deb" id="deb-${esc(d.id)}">
-    <span class="kicker">Debate</span><h3>${esc(d.title)}</h3><p class="q">${esc(d.question)}</p>
+  const latest=(idx.editions[0]||{}).date||'';
+  const isFresh=x=>!!latest&&x.added===latest;
+  const list=debates.map((d,i)=>({d,i})).sort((a,b)=>String(b.d.added||'').localeCompare(String(a.d.added||''))||a.i-b.i).map(x=>x.d);
+  $('#debs').innerHTML=list.map(d=>{
+    const nNew=(d.moves||[]).filter(isFresh).length;
+    const isNew=isFresh(d);
+    const badge=isNew?'<span class="badge">New debate</span>':nNew?`<span class="badge upd">${nNew} new point${nNew>1?'s':''}</span>`:'';
+    const moves=(d.moves||[]).slice().sort((a,b)=>(isFresh(b)-isFresh(a))||String(b.date).localeCompare(String(a.date)));
+    return `<article class="deb${isNew?' is-new':nNew?' is-upd':''}" id="deb-${esc(d.id)}">
+    <div class="dhead"><span class="kicker">Debate</span>${badge}${d.added?`<span class="meta">Tracked since ${esc(fmt(d.added))}</span>`:''}</div><h3>${esc(d.title)}</h3><p class="q">${esc(d.question)}</p>
     <p class="status ui"><span>Where it stands:</span> ${esc(d.status)}</p>
     <div class="camps">${(d.camps||[]).map(c=>`<div class="camp"><h4>${esc(c.name)}</h4><p>${esc(c.position)}</p>${(c.people||[]).map(p=>`<a href="${safeUrl(p.url)}" target="_blank" rel="noopener">${esc(p.name)} ↗</a>`).join('')}</div>`).join('')}</div>
     <h4 class="blockh">Latest moves</h4>
-    <ul class="moves">${(d.moves||[]).slice().sort((a,b)=>b.date.localeCompare(a.date)).map(m=>`<li><time>${esc(fmt(m.date))}</time><a href="${safeUrl(m.url)}" target="_blank" rel="noopener">${esc(m.text)}</a></li>`).join('')}</ul></article>`).join('');
+    <ul class="moves">${moves.map(m=>`<li${isFresh(m)?' class="fresh"':''}><time>${esc(fmt(m.date))}</time><div>${isFresh(m)?'<span class="newtag">NEW</span>':''}<a href="${safeUrl(m.url)}" target="_blank" rel="noopener">${esc(m.text)}</a></div></li>`).join('')}</ul></article>`;
+  }).join('');
 }
 function renderSources(s){
   $('#srcs').innerHTML=s.map(g=>`<div class="group"><h4 class="kicker" style="margin:0 0 4px">${esc(g.group)}</h4><ul>${g.items.map(i=>`<li><a href="${safeUrl(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a></li>`).join('')}</ul></div>`).join('');
