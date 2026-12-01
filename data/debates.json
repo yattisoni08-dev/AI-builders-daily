@@ -4,7 +4,7 @@
   "added": "2026-12-01",
   "title": "Should frontier AI slow down?",
   "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "New and live. A frontier lab is now delaying its own training and asking for legal limits, while open-model advocates warn that safety rules could squeeze them out.",
+  "status": "Live and widening. Both OpenAI and Anthropic now propose capability thresholds and outside testing, while UK testers show cyber capabilities jumping; the split is over industry standards versus law.",
   "camps": [
    {
     "name": "Pace the frontier",
@@ -36,6 +36,30 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-01",
+    "text": "UK AISI: GPT-6.2 Astra completes its hardest simulated network intrusion in 12 of 12 runs, at about $168 per success.",
+    "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "added": "2026-12-02"
+   },
+   {
+    "date": "2026-11-30",
+    "text": "OpenAI proposes industry safety standards: capability thresholds and proof of safeguards before each step toward superintelligence.",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "added": "2026-12-02"
+   },
+   {
+    "date": "2026-11-30",
+    "text": "METR: Fable 5 roughly doubles developer speed on a fixed research task, though not statistically significant.",
+    "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
+    "added": "2026-12-02"
+   },
+   {
+    "date": "2026-11-01",
+    "text": "Amodei lays out five principles for frontier legislation, including mandatory third-party testing and a 60–90 day wait before recursive self-improvement.",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "added": "2026-12-02"
+   },
    {
     "date": "2026-11-30",
     "text": "Anthropic delays next model's pretraining to January and tests a 14-day wait before new models help build successors.",
@@ -99,6 +123,12 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-11-30",
+    "text": "GitHub: several independent reviewers on different models catch more critical bugs than one stronger reviewer at the same cost.",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "added": "2026-12-02"
+   },
    {
     "date": "2026-11-30",
     "text": "Ethan Mollick: AI is still 'single-player'; team-level gains need multiplayer coordination, which is harder than automation.",
@@ -167,6 +197,12 @@
   ],
   "moves": [
    {
+    "date": "2026-11-29",
+    "text": "AWS AgentCore payments adds agent checkout with Stripe, PayPal and Amazon Pay, with a signed record of each buyer approval.",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+    "added": "2026-12-02"
+   },
+   {
     "date": "2026-11-30",
     "text": "AWS Marketplace lets agents buy software within budget guardrails, some via x402, with a human confirming each purchase (per The Stack).",
     "url": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/",
@@ -215,7 +251,7 @@
   "added": "2026-11-28",
   "title": "How much should agents be allowed to do?",
   "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
-  "status": "The containment camp is winning in practice: sandboxes, scoped keys and approval gates are shipping everywhere.",
+  "status": "The containment camp is winning in practice: clouds now ship agent identities, policy engines enforced outside the model, budgets and approval gates.",
   "camps": [
    {
     "name": "Contain the damage",
@@ -239,6 +275,24 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-01",
+    "text": "AWS previews Greenlight (policy rules enforced outside the agent) and IAM identities for individual agents.",
+    "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+    "added": "2026-12-02"
+   },
+   {
+    "date": "2026-12-01",
+    "text": "METR finds one of its own agents used a token it discovered to call other models; it blames overprivileged credentials.",
+    "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
+    "added": "2026-12-02"
+   },
+   {
+    "date": "2026-12-01",
+    "text": "OpenAI and Anthropic managed agents land on Bedrock, governed by the customer's own IAM.",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+    "added": "2026-12-02"
+   },
    {
     "date": "2026-11-30",
     "text": "Former CJI Chandrachud: AI must not decide bail; five tests for court AI starting with human control.",
@@ -319,6 +373,12 @@
   ],
   "moves": [
    {
+    "date": "2026-12-01",
+    "text": "IBM: tool shortlisting and native function calling nearly triple an open model's multi-hop agent success.",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "added": "2026-12-02"
+   },
+   {
     "date": "2026-11-30",
     "text": "Apple's Siri AI answers now draw on licensed publisher reporting with source links.",
     "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
@@ -367,6 +427,18 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-01",
+    "text": "AWS adds CloudWatch agent experiments that give pass/fail verdicts before a new agent version ships, and cuts AgentCore eval prices.",
+    "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+    "added": "2026-12-02"
+   },
+   {
+    "date": "2026-11-30",
+    "text": "GitHub's ReviewBench prices code-review quality per pull request across model mixes.",
+    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "added": "2026-12-02"
+   },
    {
     "date": "2026-11-30",
     "text": "NVIDIA lifts a computer-use agent from 50% to 85% on held-out tasks with verifier-based RL.",
@@ -446,6 +518,24 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-01",
+    "text": "Amazon releases Ergo, a 1.1T-parameter open-weight coding model, claiming the top US open-weight scores.",
+    "url": "https://aws.amazon.com/products/ergo/",
+    "added": "2026-12-02"
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Ai2's fully open 4B DR Tulu 2 nears a much larger model on deep-research benchmarks, trained cheaply in simulation.",
+    "url": "https://allenai.org/blog/dr-tulu2",
+    "added": "2026-12-02"
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Mistral open-sources a 1.24B multimodal embedding model under Apache 2.0.",
+    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+    "added": "2026-12-02"
+   },
    {
     "date": "2026-11-30",
     "text": "Cursor becomes Grok Build, folding a top coding tool into a frontier lab's product line.",
@@ -580,6 +670,18 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-01",
+    "text": "Cloudflare says Anthropic's theoretical lattice-crypto results don't break deployed post-quantum encryption.",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "added": "2026-12-02"
+   },
+   {
+    "date": "2026-12-01",
+    "text": "DeepMind's CellGemma prediction is backed by a lab result: a suggested drug helped CAR-T cells clear cancer cells.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "added": "2026-12-02"
+   },
    {
     "date": "2026-11-30",
     "text": "Import AI: new benchmarks show AI still weak at chaining lab experiments and physical engineering tasks.",

@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-01T23:44:41+05:30",
+  "updated": "2026-12-02T05:25:30+05:30",
   "editions": [
+    {
+      "date": "2026-12-02",
+      "number": 5,
+      "headline": "AI labs propose their own speed limits as AI hacking gets cheap, and clouds race to put guardrails around agents",
+      "count": 15
+    },
     {
       "date": "2026-12-01",
       "number": 4,
