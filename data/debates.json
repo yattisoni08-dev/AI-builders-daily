@@ -146,6 +146,18 @@
     "text": "Cognition narrows rather than reverses its stance: multi-agent works when \"writes stay single-threaded\", for example a clean-context reviewer or a \"smart friend\" model to consult. Unstructured swarms are still a distraction.",
     "url": "https://cognition.com/blog/multi-agents-working",
     "added": "2026-11-28"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "PayU plans with a stronger model and implements with a smaller one, with a human answering the planner's open decisions.",
+    "url": "https://payu.in/blog/the-ticket-that-wrote-its-own-design-doc/"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Ramp's harness supports subagents, and separate agents write adversarial tests and review code.",
+    "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
    }
   ]
  },
@@ -154,7 +166,7 @@
   "added": "2026-11-28",
   "title": "How should agents pay?",
   "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
-  "status": "Live and moving to rules. Regulators (the UK FCA) now spell out consent, limits and per-payment confirmation for agents, and clouds are letting agents buy with a human approving each purchase.",
+  "status": "Live and scaling. Consumer agent wallets (OpenAI) and storefront tools (Shopify) are live with per-purchase approval, but agents still make up a small share of sales.",
   "camps": [
    {
     "name": "Card networks",
@@ -243,6 +255,24 @@
     "text": "Stripe Treasury lets agents move money: each action is confirmed for agents acting through a user, rule-based for agents with their own keys, and refunds and payouts need human approval by default.",
     "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
     "added": "2026-11-28"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-03",
+    "text": "OpenAI's ChatGPT Wallet lets Dots buy for users with card details hidden from both agent and merchant, and a tap to approve each purchase.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Shopify finds WebMCP checkout tools beat browser automation on speed, cost and reliability, with buyer confirmation required to complete an order.",
+    "url": "https://shopify.engineering/webmcp"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "A critical tally of Black Friday data says agent purchases grew fast but stayed under 1% of transactions, and urges measuring completion rates.",
+    "url": "https://agentcommerce.substack.com/p/black-friday-2026-what-the-agentic"
    }
   ]
  },
@@ -336,10 +366,16 @@
     "added": "2026-11-28"
    },
    {
-    "date": "2026-11-18",
-    "text": "OpenAI details Codex's OS-level sandbox, which can also wrap MCP servers.",
-    "url": "https://openai.com/index/inside-the-codex-sandbox/",
-    "added": "2026-11-28"
+    "date": "2026-12-02",
+    "added": "2026-12-03",
+    "text": "Dots need approval to sign in with saved passwords, to buy, or to send email.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "AWS lets security vendors' guardrails be enforced outside the agent's code, where the agent cannot bypass them.",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/"
    }
   ]
  },
@@ -395,6 +431,18 @@
     "text": "Cloudflare makes an agent-facing search endpoint a one-click setting for any site.",
     "url": "https://blog.cloudflare.com/search-for-agents/",
     "added": "2026-11-28"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Shopify: agents misused add_to_cart until it was replaced with idempotent tools returning full cart state; better tools beat better prompts.",
+    "url": "https://shopify.engineering/webmcp"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Microsoft's Freehand paper: with strong models, a minimal harness that lets the model manage its own memory beats first-party harnesses at lower cost.",
+    "url": "https://huggingface.co/papers/2612.02442"
    }
   ]
  },
@@ -476,16 +524,28 @@
     "added": "2026-12-01"
    },
    {
-    "date": "2026-11-20",
-    "text": "Latent Space: formal verification pitched as the answer to AI code slop.",
-    "url": "https://latent.space/p/formal-verification/",
-    "added": "2026-12-01"
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Proposes 'outcome completion rate' as the metric for shopping agents instead of order counts.",
+    "url": "https://agentcommerce.substack.com/p/black-friday-2026-what-the-agentic"
    },
    {
-    "date": "2026-11-16",
-    "text": "Vercel publishes a practical guide to agent evals.",
-    "url": "https://vercel.com/blog/agent-evals",
-    "added": "2026-11-28"
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Ramp leans on about 3,500 fast end-to-end tests plus testing and review agents to keep agent-written code safe.",
+    "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Google DeepMind ships a citation checker that verifies references exist and support the claims made.",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Artificial Analysis launches a Safety Index that tests both refusal of harmful requests and over-refusal of harmless ones.",
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
    }
   ]
  },
@@ -577,6 +637,18 @@
     "text": "Z.ai holds back GLM-5.4 weights pending safety hardening.",
     "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
     "added": "2026-11-28"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-03",
+    "text": "Closed frontier models can now run in customers' own data centres, removing a key reason to choose self-hosted open weights.",
+    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Under adversarial pressure open-weights models' refusal rates fell almost 10 points on average while proprietary models held steady.",
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
    }
   ]
  },
@@ -638,6 +710,12 @@
     "text": "Chase lists what goal-driven agents need.",
     "url": "https://www.langchain.com/blog/from-tasks-to-goals",
     "added": "2026-11-28"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "PayU's plan gate makes the agent list the decisions it would otherwise make alone before it starts work.",
+    "url": "https://payu.in/blog/the-ticket-that-wrote-its-own-design-doc/"
    }
   ]
  },
@@ -646,7 +724,7 @@
   "added": "2026-11-28",
   "title": "Is AI making real discoveries?",
   "question": "Are AI-assisted proofs and findings genuine breakthroughs, and who can check them fast enough?",
-  "status": "Claims are arriving faster than verification. Treat individual claims as unconfirmed until checked.",
+  "status": "Moving from claims to consequences: US security agencies now say AI-found math affects some cryptography, while most individual claims still await verification.",
   "camps": [
    {
     "name": "A new instrument",
@@ -717,6 +795,18 @@
     "text": "Two separate claimed proofs of the Riemann Hypothesis, one AI-assisted; both unverified.",
     "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
     "added": "2026-11-28"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-03",
+    "text": "US agencies confirm frontier AI models solved unsolved math problems affecting some cryptography, but see no immediate widespread threat.",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "DeepMind's literature skills aim to make AI-assisted research checkable, with provenance for every extracted value.",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
    }
   ]
  }

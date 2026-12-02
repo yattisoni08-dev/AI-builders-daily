@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-03",
+ "number": 6,
+ "window": "Covers 1–3 Dec 2026 (people's blogs: last 14 days)",
+ "briefing": {
+  "headline": "Agents get wallets and a place inside company data centres, as Washington tells everyone to upgrade encryption",
+  "paras": [
+   {
+    "k": "Agents now carry a wallet.",
+    "t": "OpenAI made Dots official worldwide, after reports they would reach Plus (29 Nov), with a wallet that hides card numbers from agent and shop. Buying through a chat agent is becoming normal, though each purchase still waits for your approval."
+   },
+   {
+    "k": "Agent shopping: fast growth, tiny share.",
+    "t": "After Forter's big holiday agent-order numbers (30 Nov), a closer look puts agents under 1% of sales, while Shopify shows direct tools beat page-clicking agents. Expect agents to get better at checkouts before they change how most people shop."
+   },
+   {
+    "k": "Washington reacts to AI code-breaking.",
+    "t": "A day after Cloudflare said Anthropic's lattice results don't break deployed encryption (2 Dec), US agencies called AI's crypto findings no immediate threat but urged post-quantum upgrades now. The locks on your bank and messages will be upgraded sooner."
+   },
+   {
+    "k": "Frontier AI moves on-premises.",
+    "t": "AWS will run Claude and OpenAI models in customers' own data centres and added outside guardrails and cost tracking, a day after its per-agent identities and budgets (2 Dec). Banks, hospitals and governments can now use top models without sending data out."
+   },
+   {
+    "k": "Payments firms build their own agent rails.",
+    "t": "PayU and Ramp each built control layers that make coding agents ask before deciding or route work by cost, while Plaid adapted its transaction model to the UK. Fintech engineers increasingly supervise agents rather than write every line."
+   },
+   {
+    "k": "Checking AI is the growth skill.",
+    "t": "Following GitHub's multiple AI reviewers (2 Dec), Google added a citation checker and a new index found open models' refusals collapse under pressure. Anthropic also found intentional use, not hours spent, tracks with wellbeing."
+   }
+  ],
+  "top": [
+   "openai-dots-global",
+   "us-crypto-statement",
+   "claude-on-prem-aws"
+  ]
+ },
+ "items": [
+  {
+   "id": "openai-dots-global",
+   "title": "OpenAI opens Dots to Plus users worldwide, with a ChatGPT Wallet for agent purchases",
+   "source": "OpenAI",
+   "date": "2026-12-02",
+   "cat": "payments",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "summary": "Dots, ChatGPT's proactive assistants that work on a cloud computer, are now available on Plus worldwide (including the EEA, UK and Switzerland), on Pro and Business, and on by default for Enterprise. With the user's approval they can sign into sites using saved 1Password or ChatGPT Password Manager logins. A new ChatGPT Wallet, built with Amex, Chase, Mastercard and Visa, lets a dot complete a purchase without the dot or the merchant seeing card details; Wallet is US Plus and Pro only for now. Users approve every purchase and important actions such as sending email.",
+   "why": "This is the clearest template yet for consumer agent checkout: tokenised card details, per-purchase approval and a password manager in the loop. If you sell online, expect agents with wallets to arrive at your checkout, and design pages and APIs they can complete reliably.",
+   "debates": [
+    "agent-payments",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "us-crypto-statement",
+   "title": "US security agencies: AI-found crypto weaknesses are no immediate threat, but move to post-quantum now",
+   "source": "NSA / ONCD / CISA",
+   "date": "2026-12-02",
+   "cat": "research",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+   "summary": "A joint statement from the White House cyber office, the NSA and CISA says frontier AI models from US companies have solved previously unsolved math problems with implications for some cryptography in use. After consulting those companies, which it does not name, the agencies say the advances do not pose an immediate and widespread threat. They call for faster upgrades of digital infrastructure, and in a separate advisory the NSA told owners of national security systems to start moving to post-quantum cryptography now, beginning with an inventory of vulnerable dependencies.",
+   "why": "Governments now treat AI-driven math as a reason to speed up encryption upgrades. For builders, crypto-agility (being able to swap algorithms and libraries quickly) and an inventory of where you depend on public-key crypto are becoming expected hygiene, not a future project.",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "claude-on-prem-aws",
+   "title": "Claude can now run inside a customer's own data centre through AWS AI Factories",
+   "source": "Anthropic (claude.com)",
+   "date": "2026-12-02",
+   "cat": "labs",
+   "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "summary": "Enterprises can run Claude Opus, Sonnet and Haiku through Bedrock on a dedicated deployment in their own data centre: AWS builds and operates it, and the customer supplies space, power and cooling. Inference and the data it touches stay on the premises, availability of Fable models depends on geography, and the customer and AWS agree on the nationality and clearance of operators. AWS says OpenAI models are offered the same way, and Anthropic also put its Enterprise Frontier Safeguards misuse detection into public beta for eligible AWS customers.",
+   "why": "Frontier models no longer require sending data to a public cloud, which opens AI to regulated sectors like banking, health and government that were stuck on weaker self-hosted models. Builders selling into those sectors should expect buyers to ask for the same model behind their own walls.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "agentcore-outside-guardrails",
+   "title": "AWS AgentCore adds third-party guardrails enforced outside the agent, plus per-session cost tracking",
+   "source": "AWS",
+   "date": "2026-12-01",
+   "cat": "builders",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+   "summary": "AgentCore policy can now apply guardrails from security vendors such as Check Point, Netskope and Zscaler, enforced outside the agent's own code so the agent cannot bypass them, with results logged in CloudWatch. In the same batch AWS previewed fleet-wide and per-session cost estimates for agents, cut evaluation prices by up to 10x, and added Strands Box, an open-source sandbox that runs each agent session in its own microVM with logged allow/deny decisions.",
+   "why": "The pattern of controls that sit outside the model, rather than instructions inside the prompt, is becoming standard. Cost per session is also now visible by default, which makes it easier to price agent features and spot runaway agents.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "shopify-webmcp",
+   "title": "Shopify puts WebMCP tools on every storefront and checkout, and measures the gain over browser automation",
+   "source": "Shopify Engineering (Yoav Weiss)",
+   "date": "2026-12-01",
+   "cat": "payments",
+   "url": "https://shopify.engineering/webmcp",
+   "summary": "Shopify exposed WebMCP tools on Liquid storefronts (catalog search, cart, store info, orders) and in Checkout, where completing an order is flagged so the buyer must confirm. In Shopify's checkout benchmark, WebMCP took about 10 seconds per attempt versus 27 for browser automation, cost 58% less and succeeded 60 out of 60 times versus 56. Agents kept calling add_to_cart repeatedly, so Shopify replaced it with idempotent create and update tools that return the whole cart, which worked better than rewording prompts.",
+   "why": "Giving agents structured tools instead of making them click through pages is faster, cheaper and more reliable, and the add_to_cart lesson applies to any agent-facing API: make actions idempotent and return full state. Shopify also lists open problems, such as agent identity and browser-enforced human confirmation.",
+   "debates": [
+    "agent-payments",
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "bfcm-agentic-reality-check",
+   "title": "Agent shopping over Black Friday: big growth numbers, small share of sales",
+   "source": "Agentic Commerce Frontier (M Farah)",
+   "date": "2026-12-01",
+   "cat": "payments",
+   "url": "https://agentcommerce.substack.com/p/black-friday-2026-what-the-agentic",
+   "summary": "This roundup lines up the Black Friday and Cyber Monday agent figures from Forter, Accertify, Salesforce, Adobe, Stripe and Shopify and questions what they show. Growth rates were huge, with Stripe Link agent spend reported up 95% on the prior Friday, but Accertify puts agent purchases at under 1% of transactions, and total US e-commerce grew sharply too, so agents did not clearly gain share. The author proposes measuring how often an agent actually completes the shopper's goal and cites a Reuters test where Meta's Muse needed 11 failed attempts to buy five gifts.",
+   "why": "Vendor growth multiples on a tiny base say little about whether agents work. If you build for agent commerce, track completion rates and failed attempts, not just order counts.",
+   "debates": [
+    "agent-payments",
+    "evals"
+   ]
+  },
+  {
+   "id": "plaid-uk-categorisation",
+   "title": "Plaid adapts its US transaction foundation model to the UK, with 41% better categorisation",
+   "source": "Plaid",
+   "date": "2026-12-02",
+   "cat": "payments",
+   "url": "https://plaid.com/en-eu/blog/uk-transaction-categorisation-foundation-model/",
+   "summary": "Plaid built its UK transaction categorisation by starting from its US transaction foundation model and retraining the core layers on de-identified UK transactions, adding labelled data for income, fees, loans and transfers. Accuracy on detailed categories rose 41% in relative terms against human-reviewed labels, with the biggest gains on incoming transfers and income. The model is live in the Transactions API for newly processed UK transactions with no integration changes.",
+   "why": "It shows a practical route for fintech AI: build one foundation model on your own transaction data, then adapt it to new markets with modest local data. Better categories feed lending, budgeting and fraud decisions that people depend on.",
+   "debates": []
+  },
+  {
+   "id": "payu-astro",
+   "title": "PayU's Astro: a control plane that makes coding agents ask before they decide",
+   "source": "PayU Engineering (Nikita Ekka)",
+   "date": "2026-12-01",
+   "cat": "payments",
+   "url": "https://payu.in/blog/the-ticket-that-wrote-its-own-design-doc/",
+   "summary": "PayU India describes Astro, an internal system built on Cursor's headless agent CLI that queues tickets, runs plan and architecture review gates, syncs with Jira and GitLab, keeps audit logs and retries failed CI a capped number of times. At the plan gate the agent drafts a design and lists the decisions it would otherwise make on its own; an engineer answers them and the agent re-plans until nothing is ambiguous. To save money a stronger model plans at low effort and a smaller model implements at high effort, and the agent layer can be swapped. PayU gives no performance figures.",
+   "why": "Payment companies are building their own governance layers around coding agents rather than trusting them raw. Surfacing the agent's hidden decisions for a human to answer is a cheap, copyable pattern.",
+   "debates": [
+    "multi-agent",
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "ramp-ai-transformation",
+   "title": "Inside Ramp's AI setup: its own model router, agent harness and testing agents",
+   "source": "Pragmatic Engineer (Gergely Orosz)",
+   "date": "2026-12-01",
+   "cat": "people",
+   "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+   "summary": "Fintech Ramp, with about 300 engineers, built its AI infrastructure in-house, including a router that falls back between providers and picks models by cost, which Ramp says cut its AI bill by 30%. Three engineers built Laminar, a vendor-neutral agent harness with durable execution, subagents and full tracing, and Ramp's coding agent on it is used by 99% of engineers. Quality rests on about 3,500 end-to-end tests that run in five minutes, plus agents that write adversarial tests, review code and decide whether a change needs human approval.",
+   "why": "A detailed case of a fintech treating models as swappable parts and investing in tests and review instead. The agent that decides when a human must approve is the interesting piece to copy.",
+   "debates": [
+    "evals",
+    "multi-agent"
+   ]
+  },
+  {
+   "id": "openai-demand-frontier",
+   "title": "OpenAI: business users' use of top reasoning models grew 3.5x since April, led by engineering",
+   "source": "OpenAI Economic Research",
+   "date": "2026-12-02",
+   "cat": "research",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+   "summary": "OpenAI's economists tracked ChatGPT Business and Enterprise users from April to November 2026. Weekly requests to frontier reasoning models per active business user rose 3.5x, against 1.4x for all requests. Engineering, IT and research teams leaned on frontier models far more than admin and sales, and benchmark gains predicted only part of which departments shifted.",
+   "why": "Demand for the most capable models is concentrated in technical work and rising fast, so pricing and routing for those models matters more each month. The weak link to benchmarks suggests usage follows workflow fit more than scores.",
+   "debates": []
+  },
+  {
+   "id": "anthropic-wellbeing-study",
+   "title": "Anthropic study of 2,000 Claude users: how you use AI matters more than how much",
+   "source": "Anthropic research",
+   "date": "2026-12-02",
+   "cat": "research",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "summary": "Anthropic surveyed and interviewed about 2,000 Claude.ai users in March 2026 and followed up about 600 in September. More intentional use went with higher scores on all four wellbeing measures, while time spent on Claude.ai had almost no link to wellbeing, and Claude Code use had small positive links. Self-rated capability scores dipped over six months, most among 18 to 24 year olds, but changes in Claude use did not explain the drop; the study is observational, kept only 28% of participants and had no non-user control group.",
+   "why": "It is one of the first long-run looks at AI use and wellbeing from a lab's own users, and it points product teams toward designing for purposeful use rather than engagement time. The limits mean it is a starting point, not a verdict.",
+   "debates": []
+  },
+  {
+   "id": "gemini-4-live",
+   "title": "Google's Gemini 4 Live cuts voice latency to 0.39s and adds live translation in 70+ languages",
+   "source": "Google",
+   "date": "2026-12-02",
+   "cat": "labs",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "summary": "Gemini 4 Live is a real-time voice model with 0.39-second initial latency, developer-set thinking levels, background tool calls, and a preview mode that speaks up when a camera or screen view changes. Google reports 79.6% on the Tau Voice v2 benchmark, up from 65.1%. Gemini 4 Live Translate starts translating in under two seconds across more than 70 languages, and developers get 2,000+ voices, consent-checked custom voice cloning and SynthID watermarks on all audio; no pricing was given.",
+   "why": "Sub-half-second voice with tool use makes phone and support agents feel conversational, and near-instant translation widens who can use them. The consent check and watermarking show what responsible voice cloning is starting to require.",
+   "debates": []
+  },
+  {
+   "id": "antigravity-science-skills",
+   "title": "Google DeepMind adds dataset curation and citation checking skills to Antigravity",
+   "source": "Google DeepMind",
+   "date": "2026-12-01",
+   "cat": "research",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "summary": "A Scientific Literature plugin for Antigravity adds three skills: a Dataset Curator that extracts data from papers with parallel subagents and keeps page-level provenance, a Citation Checker that verifies references exist and support the claims made, and a Paper Finder. DeepMind reports the curator reaching a mean F1 of about 0.65 for roughly $1 per paper, and claim verification at 95% precision; all figures are self-reported.",
+   "why": "Checking citations and claims is exactly where AI writing has failed, so tools that verify rather than generate are worth watching. Provenance on every extracted value is a good default for any data-extraction agent.",
+   "debates": [
+    "evals",
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "freehand-harness-paper",
+   "title": "Paper: Freehand gives strong models just a shell and memory, and beats the labs' own agent harnesses",
+   "source": "Microsoft Research (Hugging Face Papers)",
+   "date": "2026-12-01",
+   "cat": "research",
+   "url": "https://huggingface.co/papers/2612.02442",
+   "summary": "Freehand is a general agent harness that gives the model only a shell, its own memory and a usage meter, leaving task decisions to the model instead of preset tools, prompts and compaction rules. Across five domains and three frontier model families it beat each model's own first-party harness, such as Codex, Claude Code and Gemini CLI, in all 11 settings, averaging 5.1 points higher at 49% lower cost. With weaker models the first-party harnesses still won.",
+   "why": "As models get stronger, elaborate scaffolding can become a cost rather than a help. If you maintain a custom agent harness, test a stripped-down version against it with each new model.",
+   "debates": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "aa-safety-index",
+   "title": "Artificial Analysis launches a Safety Index: open models' refusals drop sharply under pressure",
+   "source": "Artificial Analysis",
+   "date": "2026-12-01",
+   "cat": "research",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
+   "summary": "The new index scores how well models refuse harmful requests in areas like cyber, weapons, child safety and self-harm while still answering harmless ones, combining five evaluations run three times each. Under adversarial pressure, open-weights models' refusal rates fell almost 10 points on average while proprietary ones held steady, and a hostile system prompt took one model from 99% to 4%. For Google and Anthropic, many harmful requests were stopped by API-level filters or fallback models rather than the model itself.",
+   "why": "If you self-host open weights, the safety layer that closed APIs provide around the model is now your job. It also means comparing raw model safety across vendors is harder than leaderboards suggest.",
+   "debates": [
+    "open-vs-closed",
+    "evals"
+   ]
+  }
+ ]
+}
