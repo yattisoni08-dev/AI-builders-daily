@@ -12,10 +12,10 @@
 /* VOICE: work. A fast, scannable daily news briefing in the "smart brevity" newsroom style.
    IDEA: a digital newsroom front page: utility bar, masthead, section nav, a lead story, a "latest" rail.
    PICTURE: the lead briefing set large as the day's top story, with bold lead-in bullets beside a rail of headlines.
-   COLOUR: pure white ground, near-black ink, one electric blue for labels and links, hairline grey rules; light only.
+   COLOUR: warm cream ground with rounded cream panels (like a reading app), warm near-black ink, one electric blue for labels and links, hairline grey rules; light only.
    TYPE: Inter Tight 800 for headlines, Inter for text.
    LAYOUT: laptop = main column (2fr) + rail (1fr) under a sticky section nav; phone = one column, rail after the lead. */
-:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#ffffff;--ink:#0b0b0c;--body:#2a2c31;--mute:#6b6f78;--rule:#e4e5e8;--soft:#f4f6fb;--accent:#1c5cff;--accent-ink:#ffffff;--new:#e8efff}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#fcf9f4;--panel:#f7f1e7;--pline:#eadfcd;--field:#fffcf7;--ink:#1f1a14;--body:#4a3f33;--mute:#8a7965;--rule:#eadfcd;--soft:#f0e6d6;--accent:#1c5cff;--accent-ink:#ffffff;--new:#e9eefc}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -37,12 +37,12 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{ou
 .brand h1 span{color:var(--accent)}
 .tag{margin:2px 0 0;font-size:14px;color:var(--mute)}
 .edsel{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
-select,input[type=search],button{font:500 15px/1 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:8px;min-height:44px;padding:0 12px}
+select,input[type=search],button{font:500 15px/1 Inter,system-ui,sans-serif;color:var(--ink);background:var(--field);border:1px solid var(--pline);border-radius:10px;min-height:44px;padding:0 12px}
 input[type=search]{width:100%;font-size:16px}
 button{cursor:pointer}
 button:disabled{opacity:.35;cursor:default}
 /* section nav */
-nav.sec{position:sticky;top:0;z-index:5;background:var(--bg);border-top:3px solid var(--ink);border-bottom:1px solid var(--rule)}
+nav.sec{position:sticky;top:0;z-index:5;background:rgba(252,249,244,.94);backdrop-filter:blur(8px);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 nav.sec .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 nav.sec a{flex:none;display:inline-flex;align-items:center;min-height:48px;padding:0 14px;font-weight:700;font-size:15px;color:var(--body);border-bottom:3px solid transparent;margin-bottom:-1px}
 nav.sec a:first-child{padding-left:0}
@@ -66,8 +66,10 @@ ul.sb li{margin:0 0 12px;color:var(--body);font-size:17px;line-height:1.55}
 ul.sb li strong{color:var(--ink)}
 ul.sb li::marker{color:var(--accent)}
 .note{font-size:13px;color:var(--mute);margin-top:18px}
-.blockh{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.01em;margin:0 0 4px;padding-top:12px;border-top:3px solid var(--ink)}
-.more{margin-top:44px}
+.blockh{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.01em;margin:0 0 4px}
+.panel{background:var(--panel);border:1px solid var(--pline);border-radius:24px;padding:clamp(18px,2.6vw,32px)}
+.rail .panel{border-radius:20px;padding:20px 22px}
+.more{margin-top:22px}
 /* story */
 .story{padding:24px 0;border-bottom:1px solid var(--rule);scroll-margin-top:72px}
 .story:last-child{border-bottom:0}
@@ -86,12 +88,12 @@ ul.sb li::marker{color:var(--accent)}
 .teas a{display:block;padding:14px 0;border-bottom:1px solid var(--rule);font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:17px;line-height:1.3;letter-spacing:-.01em}
 .teas a .meta{display:block;font-family:Inter,sans-serif;font-weight:500;letter-spacing:0;margin-bottom:3px}
 /* rail */
-.rbox{margin-bottom:32px}
+.rbox{margin-bottom:18px}
 .latest{list-style:none;margin:0;padding:0}
 .latest li{padding:10px 0 10px 16px;border-bottom:1px solid var(--rule);position:relative;font-size:15px;line-height:1.4;font-weight:600}
 .latest li::before{content:"";position:absolute;left:0;top:18px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
 .latest .meta{display:block;font-weight:500;margin-top:2px}
-.pitch{background:var(--ink);color:var(--bg);border-radius:12px;padding:20px}
+.pitch{background:#efe3cf;color:var(--ink)}
 .pitch h4{margin:0 0 6px;font-family:"Inter Tight",Inter,sans-serif;font-size:20px;font-weight:800;letter-spacing:-.01em}
 .pitch p{margin:0;font-size:14px;opacity:.85}
 /* feed controls */
@@ -118,7 +120,8 @@ ul.sb li::marker{color:var(--accent)}
 .shead span{font-size:13px}
 .row{display:flex;gap:clamp(22px,3vw,40px);overflow-x:auto;scroll-snap-type:x mandatory;padding:24px 18px 0;align-items:flex-end;scrollbar-width:thin}
 .plank{height:14px;margin:0 4px;border-radius:4px;background:linear-gradient(#f1e7d7,#e2d3bc);box-shadow:0 10px 16px -8px rgba(90,60,30,.4),inset 0 1px 0 #fbf6ee}
-.libnote{margin:22px 6px 0;font-size:13px;color:#8a7965}
+.hint{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;padding:10px 16px;border-radius:12px;background:var(--panel);border:1px solid var(--pline);font-size:15px;font-weight:600;color:var(--body)}
+.hint svg{flex:none;color:var(--accent)}
 .book{flex:none;scroll-snap-align:start;width:136px;height:188px;padding:0;border:0;background:none;perspective:900px;cursor:pointer;position:relative;border-radius:0}
 .book:focus-visible{outline:none}
 .book:focus-visible .b3{outline:3px solid var(--accent);outline-offset:4px}
@@ -149,13 +152,13 @@ dialog#reader::backdrop{background:rgba(40,30,20,.45)}
 .rtext .why{background:#f7f1e7;border-radius:12px;padding:14px 16px}
 .rtext .why strong{color:var(--ink)}
 .rnav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}
-.rgo{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--ink);color:#fff;font-weight:700}
+.rgo{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--accent);color:#fff;font-weight:700}
 .rgo:hover{color:#fff;background:var(--accent)}
 @media(max-width:700px){.book{width:112px;height:156px}.face .ttl{font-size:13px!important}.rd{grid-template-columns:minmax(0,1fr);padding:22px;gap:18px}.rbook .book{width:140px;height:194px}.rbook .face .ttl{font-size:16px!important}.ednav{width:100%}.ednav button{flex:1}}
 @media(prefers-reduced-motion:reduce){.b3{transition:none}}
 /* debates */
-.deb{padding:28px 0;border-bottom:1px solid var(--rule);scroll-margin-top:72px}
-.deb:first-child{padding-top:8px}
+.deb{margin-bottom:18px;scroll-margin-top:72px}
+
 .deb h3{font-size:clamp(26px,3vw,34px);margin:6px 0 8px}
 .deb .dek{font-size:18px;color:var(--body);margin:0 0 14px;max-width:62ch}
 .badge{display:inline-flex;align-items:center;min-height:24px;padding:0 9px;border-radius:5px;background:var(--accent);color:var(--accent-ink);font-size:12px;font-weight:700;margin-right:8px}
@@ -175,7 +178,7 @@ dialog#reader::backdrop{background:rgba(40,30,20,.45)}
 .group h4{margin:0 0 4px;font-size:14px;color:var(--accent)}
 .group ul{list-style:none;margin:0;padding:0}
 .group li{padding:5px 0;border-bottom:1px solid var(--rule);font-size:14px}
-footer{border-top:3px solid var(--ink);padding-block:22px 40px;font-size:13px;color:var(--mute)}
+footer{border-top:1px solid var(--rule);padding-block:22px 40px;font-size:13px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;align-items:center}
 footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
 @media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr);gap:28px}.rail{position:static}}
@@ -200,20 +203,20 @@ footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
   <section id="v-briefing">
     <div class="cols">
       <div>
-        <article class="lead" id="lead"><p class="empty">Loading today's edition…</p></article>
-        <div class="more">
+        <article class="lead panel" id="lead"><p class="empty">Loading today's edition…</p></article>
+        <div class="more panel">
           <h3 class="blockh">Top stories</h3>
           <div id="top"></div>
         </div>
-        <div class="more">
+        <div class="more panel">
           <h3 class="blockh">More from today's Feed</h3>
           <div class="teas" id="teas"></div>
         </div>
       </div>
       <aside class="rail">
-        <div class="rbox"><h3 class="blockh">The latest</h3><ul class="latest" id="latest"></ul></div>
-        <div class="rbox"><h3 class="blockh">Debates that moved</h3><ul class="dindex" id="moved"></ul></div>
-        <div class="rbox pitch"><h4>Read it every morning</h4><p>Free, with every item linked to its original source. A new edition lands by 6 AM IST.</p></div>
+        <div class="rbox panel"><h3 class="blockh">The latest</h3><ul class="latest" id="latest"></ul></div>
+        <div class="rbox panel"><h3 class="blockh">Debates that moved</h3><ul class="dindex" id="moved"></ul></div>
+        <div class="rbox panel pitch"><h4>Read it every morning</h4><p>Free, with every item linked to its original source. A new edition lands by 6 AM IST.</p></div>
       </aside>
     </div>
   </section>
@@ -221,7 +224,8 @@ footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
   <section id="v-feed" hidden>
     <span class="label">The Feed</span>
     <h2 class="hl" style="font-size:clamp(30px,3.6vw,42px);margin:0 0 4px">Today's stories, on the shelf</h2>
-    <p class="meta" id="f-window" style="margin:0 0 18px"></p>
+    <p class="meta" id="f-window" style="margin:0 0 14px"></p>
+    <p class="hint"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7L3.6 15a1.5 1.5 0 0 1 2.4-1.8L9 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Tap a story to read it. Every story links to its original source.</p>
     <div class="lib">
       <div class="libbar">
         <div class="seg"><button data-mode="shelves" aria-pressed="true">Shelves</button><button data-mode="days" aria-pressed="false">By date</button></div>
@@ -229,7 +233,6 @@ footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
         <div class="ednav"><button id="prev" aria-label="Older edition">← Older</button><button id="next" aria-label="Newer edition">Newer →</button></div>
       </div>
       <div id="shelves"></div>
-      <p class="libnote">Tap a story to read it. Every story links to its original source.</p>
     </div>
   </section>
 
@@ -241,13 +244,13 @@ footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
         <p class="meta" style="font-size:15px;margin:0 0 10px">Newest debates first. New points from the latest edition are marked.</p>
         <div id="debs"></div>
       </div>
-      <aside class="rail"><div class="rbox"><h3 class="blockh">All debates</h3><ul class="dindex" id="dlist"></ul></div></aside>
+      <aside class="rail"><div class="rbox panel"><h3 class="blockh">All debates</h3><ul class="dindex" id="dlist"></ul></div></aside>
     </div>
   </section>
 
   <section id="v-about" hidden>
     <div class="cols about">
-      <div>
+      <div class="panel">
         <span class="label">About</span>
         <h2 class="hl" style="font-size:clamp(30px,3.6vw,42px);margin:0 0 14px">About AI Builders Daily</h2>
         <p>AI Builders Daily is a free daily tracker of what AI researchers and builders are shipping and arguing about: AI labs, agent builders, infrastructure companies, payments and fintech companies, and the people whose writing shapes the field.</p>
@@ -260,7 +263,7 @@ footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
         <p class="bp">Read with care:</p>
         <p>This is AI-written and can get things wrong. When it matters, read the original. Claims flagged as unverified are reported as claims, not facts.</p>
       </div>
-      <aside class="rail"><div class="rbox pitch"><h4>Every item links to its source</h4><p>So you can always read in depth.</p></div></aside>
+      <aside class="rail"><div class="rbox panel pitch"><h4>Every item links to its source</h4><p>So you can always read in depth.</p></div></aside>
     </div>
   </section>
 </main>
@@ -375,7 +378,7 @@ function renderDebates(){
     const nNew=(d.moves||[]).filter(fresh).length,isNew=fresh(d);
     const badge=isNew?'<span class="badge">New debate</span>':nNew?`<span class="badge upd">${nNew} new point${nNew>1?'s':''}</span>`:'';
     const moves=(d.moves||[]).slice().sort((a,b)=>(fresh(b)-fresh(a))||String(b.date).localeCompare(String(a.date)));
-    return `<article class="deb" id="deb-${esc(d.id)}">
+    return `<article class="deb panel" id="deb-${esc(d.id)}">
       <div class="meta">${badge}${d.added?'Tracked since '+esc(fmt(d.added)):''}</div>
       <h3 class="hl">${esc(d.title)}</h3><p class="dek">${esc(d.question)}</p>
       <p style="margin:0 0 6px;color:var(--body)"><strong style="color:var(--ink)">Where it stands:</strong> ${esc(d.status)}</p>
