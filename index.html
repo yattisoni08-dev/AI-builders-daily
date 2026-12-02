@@ -11,9 +11,8 @@
 <style>
 /* VOICE: work. A fast, scannable daily news briefing in the "smart brevity" newsroom style.
    IDEA: a digital newsroom front page: utility bar, masthead, section nav, a lead story, a "latest" rail.
-   PICTURE: generated line-art illustrations per story (seeded by story id, motif by category); a three-panel banner on the lead.
-   LEAD: the lead briefing set large as the day's top story, with bold lead-in bullets beside a rail of headlines.
-   COLOUR: pure white ground, near-black ink, one electric blue for labels and links, hairline grey rules; light only, with soft category tints behind each story picture.
+   PICTURE: the lead briefing set large as the day's top story, with bold lead-in bullets beside a rail of headlines.
+   COLOUR: pure white ground, near-black ink, one electric blue for labels and links, hairline grey rules; light only.
    TYPE: Inter Tight 800 for headlines, Inter for text.
    LAYOUT: laptop = main column (2fr) + rail (1fr) under a sticky section nav; phone = one column, rail after the lead. */
 :root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#ffffff;--ink:#0b0b0c;--body:#2a2c31;--mute:#6b6f78;--rule:#e4e5e8;--soft:#f4f6fb;--accent:#1c5cff;--accent-ink:#ffffff;--new:#e8efff}
@@ -84,7 +83,7 @@ ul.sb li::marker{color:var(--accent)}
 @keyframes fl{from{background:var(--new)}to{background:transparent}}
 /* teasers */
 .teas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
-.teas a{padding:14px 0;border-bottom:1px solid var(--rule);font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:17px;line-height:1.3;letter-spacing:-.01em}
+.teas a{display:block;padding:14px 0;border-bottom:1px solid var(--rule);font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:17px;line-height:1.3;letter-spacing:-.01em}
 .teas a .meta{display:block;font-family:Inter,sans-serif;font-weight:500;letter-spacing:0;margin-bottom:3px}
 /* rail */
 .rbox{margin-bottom:32px}
@@ -126,16 +125,6 @@ ul.sb li::marker{color:var(--accent)}
 footer{border-top:3px solid var(--ink);padding-block:22px 40px;font-size:13px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;align-items:center}
 footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
-.pic{display:block;border-radius:10px;overflow:hidden;background:var(--soft);aspect-ratio:16/10}
-.pic svg{display:block;width:100%;height:100%}
-.story.has-pic{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:28px;align-items:start}
-.story.has-pic .pic{grid-column:2;grid-row:1}
-.story.has-pic .txt{grid-column:1;grid-row:1}
-.hero{margin:0 0 22px;border-radius:12px;overflow:hidden;aspect-ratio:3/1;background:var(--soft)}
-.hero svg{display:block;width:100%;height:100%}
-.teas a{display:grid;grid-template-columns:88px minmax(0,1fr);gap:14px;align-items:start}
-.teas .pic{aspect-ratio:4/3;border-radius:8px}
-@media(max-width:700px){.story.has-pic{grid-template-columns:minmax(0,1fr);gap:14px}.story.has-pic .pic,.story.has-pic .txt{grid-column:1}.story.has-pic .pic{grid-row:1}.story.has-pic .txt{grid-row:2}.hero{aspect-ratio:16/9}}
 @media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr);gap:28px}.rail{position:static}}
 @media(max-width:600px){.teas{grid-template-columns:minmax(0,1fr)}.lead p.first{font-size:18px}ul.sb li{font-size:16px}.util .wrap{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.flash{animation:none}}
@@ -253,58 +242,14 @@ function route(){
   for(const s of document.querySelectorAll('main>section'))s.hidden=s.id!=='v-'+view;
   for(const a of document.querySelectorAll('nav.sec a')){if(a.dataset.v===view)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
 }
-const PAL={labs:['#e7eeff','#1c5cff'],builders:['#e3f4ec','#0b8457'],payments:['#fff0dc','#d96a00'],people:['#fde8f1','#c0266d'],research:['#eee8fe','#6b3fd8']};
-const hash=t=>{let h=2166136261;for(const c of String(t)){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return (h>>>0)||1};
-const rng=seed=>{let v=seed%2147483646+1;return()=>(v=v*16807%2147483647)/2147483647};
-const D='#0b0b0c';
-function motif(cat,r,ink){
-  const o=[];const L=(d,w=3,c=D,f='none')=>o.push(`<path d="${d}" fill="${f}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`);
-  if(cat==='labs'){
-    const n=3+Math.floor(r()*2),layers=[];
-    for(let i=0;i<n;i++){const k=2+Math.floor(r()*3),xs=-90+i*180/(n-1);layers.push(Array.from({length:k},(_,j)=>[xs,(j-(k-1)/2)*34+(r()-.5)*8]))}
-    for(let i=0;i<n-1;i++)for(const a of layers[i])for(const b of layers[i+1])o.push(`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${ink}" stroke-width="1.6" opacity=".55"/>`);
-    const hi=Math.floor(r()*n);layers.forEach((ly,i)=>ly.forEach((p,j)=>o.push(`<circle cx="${p[0]}" cy="${p[1]}" r="10" fill="${i===hi&&j===0?ink:'#fff'}" stroke="${D}" stroke-width="3"/>`)));
-    L('M78 -62 l6 -12 l6 12 l12 6 l-12 6 l-6 12 l-6 -12 l-12 -6 z',2.4,ink,'#fff');
-  }else if(cat==='builders'){
-    L('M-100 -62 h180 a10 10 0 0 1 10 10 v104 a10 10 0 0 1 -10 10 h-180 a10 10 0 0 1 -10 -10 v-104 a10 10 0 0 1 10 -10 z',3,D,'#fff');L('M-110 -38 h200',3);
-    for(let i=0;i<3;i++)o.push(`<circle cx="${-94+i*13}" cy="-50" r="3.5" fill="${i?'#fff':ink}" stroke="${D}" stroke-width="2"/>`);
-    const hot=Math.floor(r()*5);for(let i=0;i<5;i++){const ind=(i%3?18:0)+(i===4?36:0),w=40+r()*90;o.push(`<rect x="${-92+ind}" y="${-24+i*15}" width="${Math.min(w,170-ind)}" height="7" rx="3.5" fill="${ink}" opacity="${i===hot?1:.32}"/>`)}
-    L('M60 30 l22 -14 l22 14 l-22 14 z',3,D,'#fff');L('M60 42 l22 14 l22 -14',3);L('M60 54 l22 14 l22 -14',3,ink);
-  }else if(cat==='payments'){
-    L('M-110 -50 h112 a10 10 0 0 1 10 10 v62 a10 10 0 0 1 -10 10 h-112 a10 10 0 0 1 -10 -10 v-62 a10 10 0 0 1 10 -10 z',3,D,'#fff');
-    o.push(`<rect x="-102" y="-32" width="26" height="19" rx="4" fill="${ink}"/>`);L('M-102 8 h36 M-58 8 h24 M-102 20 h60',3);
-    const sym=['₹','$','€'][Math.floor(r()*3)];
-    o.push(`<circle cx="66" cy="18" r="36" fill="#fff" stroke="${D}" stroke-width="3"/><circle cx="66" cy="18" r="27" fill="none" stroke="${ink}" stroke-width="2" stroke-dasharray="4 5"/><text x="66" y="31" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="800" font-size="36" fill="${ink}">${sym}</text>`);
-    L(`M0 -62 C 30 -${84+Math.floor(r()*14)} 70 -70 70 -26`,2.6,ink);L('M62 -36 l8 10 l8 -10',2.6,ink);
-  }else if(cat==='people'){
-    o.push(`<circle cx="-58" cy="-14" r="26" fill="#fff" stroke="${D}" stroke-width="3"/>`);L('M-104 64 c 4 -40 88 -40 92 0',3,D,'#fff');
-    L('M-6 -70 h96 a12 12 0 0 1 12 12 v44 a12 12 0 0 1 -12 12 h-60 l-20 18 v-18 h-16 a12 12 0 0 1 -12 -12 v-44 a12 12 0 0 1 12 -12 z',3,D,'#fff');
-    const n=2+Math.floor(r()*2);for(let i=0;i<n;i++)o.push(`<rect x="6" y="${-56+i*13}" width="${50+r()*40}" height="6" rx="3" fill="${ink}" opacity="${i?.35:1}"/>`);
-    L('M40 40 l46 -46 l12 12 l-46 46 l-16 4 z',3,ink,'#fff');
-  }else{
-    L('M-110 -64 v124 h200',3);const pts=[];let y=40;for(let i=0;i<7;i++){y-=r()*26-6;pts.push([-96+i*30,Math.max(-56,Math.min(50,y))])}
-    L('M'+pts.map(p=>p.join(' ')).join(' L'),3.4,ink);pts.forEach((p,i)=>o.push(`<circle cx="${p[0]}" cy="${p[1]}" r="${i===pts.length-1?7:4.5}" fill="${i===pts.length-1?ink:'#fff'}" stroke="${D}" stroke-width="2.4"/>`));
-    o.push(`<circle cx="70" cy="-36" r="22" fill="#fff" fill-opacity=".7" stroke="${D}" stroke-width="3"/>`);L('M86 -20 l20 20',5);
-  }
-  return o.join('');
-}
-function scene(cat,seed,x,y,w,h,round){
-  const [bg,ink]=PAL[cat]||PAL.research,r=rng(seed),sc=Math.min(w/270,h/170);
-  let g=`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${round||0}" fill="${bg}"/>`;
-  g+=`<circle cx="${x+w*(.15+r()*.7)}" cy="${y+h*(.2+r()*.6)}" r="${Math.min(w,h)*(.35+r()*.2)}" fill="#fff" opacity=".55"/>`;
-  for(let i=0;i<14;i++)g+=`<circle cx="${x+r()*w}" cy="${y+r()*h}" r="${1.5+r()*1.5}" fill="${ink}" opacity=".28"/>`;
-  return g+`<g transform="translate(${x+w/2} ${y+h/2}) scale(${sc.toFixed(3)})">${motif(cat,r,ink)}</g>`;
-}
-const art=(x,w=400,h=250)=>`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration for ${esc(CATS[x.cat]||'story')}">${scene(x.cat,hash(x.id),0,0,w,h)}</svg>`;
-const hero=items=>{const W=1200,H=400,g=18,w=(W-2*g)/3;return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrations for today's top stories"><rect width="${W}" height="${H}" fill="#fff"/>${items.slice(0,3).map((x,i)=>scene(x.cat,hash(x.id),i*(w+g),0,w,H,12)).join('')}</svg>`};
 const chips=ids=>(ids||[]).map(id=>`<a class="chip" href="#debates" data-deb="${esc(id)}">${esc(debName(id))}</a>`).join('');
 const storyMeta=x=>`<div class="meta">${esc(x.source)} · ${esc(fmt(x.date))} — <span class="cat">${esc(CATS[x.cat]||x.cat)}</span></div>`;
-const storyHtml=(x,full)=>`<article class="story has-pic" id="it-${esc(x.id)}"><a class="pic" href="${safeUrl(x.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${art(x)}</a><div class="txt">${storyMeta(x)}
+const storyHtml=(x,full)=>`<article class="story" id="it-${esc(x.id)}">${storyMeta(x)}
   <h3 class="hl"><a href="${safeUrl(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></h3>
   ${full?`<p>${esc(x.summary)}</p>`:''}
   <p class="why"><strong>Why it matters:</strong> ${esc(x.why)}</p>
   ${full&&x.debates&&x.debates.length?`<div class="dl">${chips(x.debates)}</div>`:''}
-  <a class="go" href="${safeUrl(x.url)}" target="_blank" rel="noopener">Go deeper: ${esc(x.source)} ↗</a></div></article>`;
+  <a class="go" href="${safeUrl(x.url)}" target="_blank" rel="noopener">Go deeper: ${esc(x.source)} ↗</a></article>`;
 
 async function loadEdition(date){
   if(!cache[date])cache[date]=await get('data/editions/'+date+'.json');
@@ -321,8 +266,7 @@ function renderBriefing(){
   const [first,...rest]=paras;
   $('#lead').innerHTML=`<span class="label">Catch up quick</span>
    <h2 class="hl">${esc(b.headline)}</h2>
-   <div class="meta" style="margin-bottom:18px">${esc(cur.window||'')} · ${cur.items.length} stories</div>
-   <div class="hero">${hero((b.top||[]).map(id=>cur.items.find(x=>x.id===id)).filter(Boolean).concat(cur.items).slice(0,3))}</div>
+   <div class="meta">${esc(cur.window||'')} · ${cur.items.length} stories</div>
    ${first?`<p class="first"><strong>${esc(first.k)}</strong> ${esc(first.t)}</p>`:''}
    ${rest.length?`<p class="bp">The big picture:</p><ul class="sb">${rest.map(p=>`<li><strong>${esc(p.k)}</strong> ${esc(p.t)}</li>`).join('')}</ul>`:''}
    <p class="note">The briefing is an AI-written summary of the day's Feed. Every claim traces back to a linked source.</p>`;
@@ -330,7 +274,7 @@ function renderBriefing(){
   const top=(b.top||[]).map(id=>byId[id]).filter(Boolean);
   $('#top').innerHTML=top.length?top.map(x=>storyHtml(x,true)).join(''):'<p class="empty">No top stories today.</p>';
   const rest2=cur.items.filter(x=>!(b.top||[]).includes(x.id));
-  $('#teas').innerHTML=rest2.map(x=>`<a href="#feed" data-item="${esc(x.id)}"><span class="pic">${art(x,160,120)}</span><span><span class="meta"><span class="cat">${esc(CATS[x.cat]||x.cat)}</span> · ${esc(x.source)}</span>${esc(x.title)}</span></a>`).join('');
+  $('#teas').innerHTML=rest2.map(x=>`<a href="#feed" data-item="${esc(x.id)}"><span class="meta"><span class="cat">${esc(CATS[x.cat]||x.cat)}</span> · ${esc(x.source)}</span>${esc(x.title)}</a>`).join('');
   $('#latest').innerHTML=cur.items.slice().sort((a,z)=>String(z.date).localeCompare(String(a.date))).slice(0,8).map(x=>`<li><a href="#feed" data-item="${esc(x.id)}">${esc(x.title)}</a><span class="meta">${esc(fmt(x.date))}</span></li>`).join('');
   const moved=[...new Set(cur.items.flatMap(x=>x.debates||[]))];
   $('#moved').innerHTML=moved.length?moved.map(id=>`<li><a href="#debates" data-deb="${esc(id)}">${esc(debName(id))}</a></li>`).join(''):'<li class="meta">No debates moved today.</li>';
