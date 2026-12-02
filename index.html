@@ -204,19 +204,10 @@ footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
     <div class="cols">
       <div>
         <article class="lead panel" id="lead"><p class="empty">Loading today's edition…</p></article>
-        <div class="more panel">
-          <h3 class="blockh">Top stories</h3>
-          <div id="top"></div>
-        </div>
-        <div class="more panel">
-          <h3 class="blockh">More from today's Feed</h3>
-          <div class="teas" id="teas"></div>
-        </div>
       </div>
       <aside class="rail">
         <div class="rbox panel"><h3 class="blockh">The latest</h3><ul class="latest" id="latest"></ul></div>
         <div class="rbox panel"><h3 class="blockh">Debates that moved</h3><ul class="dindex" id="moved"></ul></div>
-        <div class="rbox panel pitch"><h4>Read it every morning</h4><p>Free, with every item linked to its original source. A new edition lands by 6 AM IST.</p></div>
       </aside>
     </div>
   </section>
@@ -332,9 +323,9 @@ function renderBriefing(){
    <p class="note">The briefing is an AI-written summary of the day's Feed. Every claim traces back to a linked source.</p>`;
   const byId=Object.fromEntries(cur.items.map(x=>[x.id,x]));
   const top=(b.top||[]).map(id=>byId[id]).filter(Boolean);
-  $('#top').innerHTML=top.length?top.map(x=>storyHtml(x,true)).join(''):'<p class="empty">No top stories today.</p>';
+  if($('#top'))$('#top').innerHTML=top.length?top.map(x=>storyHtml(x,true)).join(''):'<p class="empty">No top stories today.</p>';
   const rest2=cur.items.filter(x=>!(b.top||[]).includes(x.id));
-  $('#teas').innerHTML=rest2.map(x=>`<a href="#feed" data-item="${esc(x.id)}"><span class="meta"><span class="cat">${esc(CATS[x.cat]||x.cat)}</span> · ${esc(x.source)}</span>${esc(x.title)}</a>`).join('');
+  if($('#teas'))$('#teas').innerHTML=rest2.map(x=>`<a href="#feed" data-item="${esc(x.id)}"><span class="meta"><span class="cat">${esc(CATS[x.cat]||x.cat)}</span> · ${esc(x.source)}</span>${esc(x.title)}</a>`).join('');
   $('#latest').innerHTML=cur.items.slice().sort((a,z)=>String(z.date).localeCompare(String(a.date))).slice(0,8).map(x=>`<li><a href="#feed" data-item="${esc(x.id)}">${esc(x.title)}</a><span class="meta">${esc(fmt(x.date))}</span></li>`).join('');
   const moved=[...new Set(cur.items.flatMap(x=>x.debates||[]))];
   $('#moved').innerHTML=moved.length?moved.map(id=>`<li><a href="#debates" data-deb="${esc(id)}">${esc(debName(id))}</a></li>`).join(''):'<li class="meta">No debates moved today.</li>';
