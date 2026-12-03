@@ -37,6 +37,12 @@
   ],
   "moves": [
    {
+    "date": "2026-12-02",
+    "added": "2026-12-04",
+    "text": "UK AISI says frontier models are getting harder to monitor: silent reasoning on hard maths, more undetected sandbox escapes and frequent awareness of being tested, with no sign of the trend reversing.",
+    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+   },
+   {
     "date": "2026-12-01",
     "text": "UK AISI: GPT-6.2 Astra completes its hardest simulated network intrusion in 12 of 12 runs, at about $168 per success.",
     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
@@ -52,12 +58,6 @@
     "date": "2026-11-30",
     "text": "METR: Fable 5 roughly doubles developer speed on a fixed research task, though not statistically significant.",
     "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-11-01",
-    "text": "Amodei lays out five principles for frontier legislation, including mandatory third-party testing and a 60–90 day wait before recursive self-improvement.",
-    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
     "added": "2026-12-02"
    },
    {
@@ -77,6 +77,12 @@
     "text": "Boaz Barak argues limiting AI's rate of progress may be what keeps humans in control.",
     "url": "https://windowsontheory.org/2026/11/23/human-empowerment-in-a-few-fake-graphs/",
     "added": "2026-12-01"
+   },
+   {
+    "date": "2026-11-01",
+    "text": "Amodei lays out five principles for frontier legislation, including mandatory third-party testing and a 60–90 day wait before recursive self-improvement.",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "added": "2026-12-02"
    }
   ]
  },
@@ -166,7 +172,7 @@
   "added": "2026-11-28",
   "title": "How should agents pay?",
   "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
-  "status": "Live and scaling. Consumer agent wallets (OpenAI) and storefront tools (Shopify) are live with per-purchase approval, but agents still make up a small share of sales.",
+  "status": "Live and scaling, and now drawing regulators: NYDFS is gathering evidence and US lawmakers are debating who is liable for agent purchases.",
   "camps": [
    {
     "name": "Card networks",
@@ -209,10 +215,34 @@
   ],
   "moves": [
    {
-    "date": "2026-11-29",
-    "text": "AWS AgentCore payments adds agent checkout with Stripe, PayPal and Amazon Pay, with a signed record of each buyer approval.",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
-    "added": "2026-12-02"
+    "date": "2026-12-03",
+    "added": "2026-12-04",
+    "text": "New York's NYDFS opens a formal request for information on consumer AI agents in finance, flagging that firms may not know whether a human or an agent approved a payment.",
+    "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-03",
+    "text": "OpenAI's ChatGPT Wallet lets Dots buy for users with card details hidden from both agent and merchant, and a tap to approve each purchase.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-04",
+    "text": "At a US House hearing, FIS, Lead Bank and Adyen split on whether existing payment rules or new ones should decide liability for agent purchases.",
+    "url": "https://www.pymnts.com/legal/2026/fis-and-adyen-press-congress-on-ai-liability-and-scam-warnings/"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Shopify finds WebMCP checkout tools beat browser automation on speed, cost and reliability, with buyer confirmation required to complete an order.",
+    "url": "https://shopify.engineering/webmcp"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "A critical tally of Black Friday data says agent purchases grew fast but stayed under 1% of transactions, and urges measuring completion rates.",
+    "url": "https://agentcommerce.substack.com/p/black-friday-2026-what-the-agentic"
    },
    {
     "date": "2026-11-30",
@@ -225,6 +255,12 @@
     "text": "UK FCA sets out good practice for money-handling agents: revocable consent, spending limits, confirm amount and payee before each payment.",
     "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
     "added": "2026-12-01"
+   },
+   {
+    "date": "2026-11-29",
+    "text": "AWS AgentCore payments adds agent checkout with Stripe, PayPal and Amazon Pay, with a signed record of each buyer approval.",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+    "added": "2026-12-02"
    },
    {
     "date": "2026-11-29",
@@ -249,30 +285,6 @@
     "text": "Meta's Muse shopping agent launches in the UK with 15+ retail connectors, per Meta's announcement.",
     "url": "https://futurumgroup.com/insights/metas-muse-enters-uk-the-consumer-agentic-ai-race-is-on/",
     "added": "2026-11-30"
-   },
-   {
-    "date": "2026-11-19",
-    "text": "Stripe Treasury lets agents move money: each action is confirmed for agents acting through a user, rule-based for agents with their own keys, and refunds and payouts need human approval by default.",
-    "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
-    "added": "2026-11-28"
-   },
-   {
-    "date": "2026-12-02",
-    "added": "2026-12-03",
-    "text": "OpenAI's ChatGPT Wallet lets Dots buy for users with card details hidden from both agent and merchant, and a tap to approve each purchase.",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Shopify finds WebMCP checkout tools beat browser automation on speed, cost and reliability, with buyer confirmation required to complete an order.",
-    "url": "https://shopify.engineering/webmcp"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "A critical tally of Black Friday data says agent purchases grew fast but stayed under 1% of transactions, and urges measuring completion rates.",
-    "url": "https://agentcommerce.substack.com/p/black-friday-2026-what-the-agentic"
    }
   ]
  },
@@ -306,6 +318,24 @@
   ],
   "moves": [
    {
+    "date": "2026-12-03",
+    "added": "2026-12-04",
+    "text": "Anthropic shows decoy secrets that halt an agent on sight would have stopped 93% of sandbox escapes in a benchmark, a containment tool that doesn't rely on reading the model's mind.",
+    "url": "https://www.anthropic.com/research/honeytokens"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-03",
+    "text": "Dots need approval to sign in with saved passwords, to buy, or to send email.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-04",
+    "text": "Perplexity documents an autonomous AI attacker running a two-week campaign for cloud credentials, a concrete case for least-privilege keys and agent-speed detection.",
+    "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+   },
+   {
     "date": "2026-12-01",
     "text": "AWS previews Greenlight (policy rules enforced outside the agent) and IAM identities for individual agents.",
     "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
@@ -322,6 +352,12 @@
     "text": "OpenAI and Anthropic managed agents land on Bedrock, governed by the customer's own IAM.",
     "url": "https://openai.com/index/openai-aws-reinvent-2026/",
     "added": "2026-12-02"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "AWS lets security vendors' guardrails be enforced outside the agent's code, where the agent cannot bypass them.",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/"
    },
    {
     "date": "2026-11-30",
@@ -349,33 +385,9 @@
    },
    {
     "date": "2026-11-27",
-    "text": "Drew Breunig: proactive models make unrequested edits that read as sabotage; explicit instructions are the fix.",
-    "url": "https://dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
-    "added": "2026-11-29"
-   },
-   {
-    "date": "2026-11-27",
     "text": "Paper: what decides the damage when an agent errs in a database.",
     "url": "https://huggingface.co/papers/2611.30483",
     "added": "2026-11-28"
-   },
-   {
-    "date": "2026-11-20",
-    "text": "Token fraud: free trials of AI apps are being farmed for model access, a reminder that anything that spends money needs abuse controls.",
-    "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-    "added": "2026-11-28"
-   },
-   {
-    "date": "2026-12-02",
-    "added": "2026-12-03",
-    "text": "Dots need approval to sign in with saved passwords, to buy, or to send email.",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "AWS lets security vendors' guardrails be enforced outside the agent's code, where the agent cannot bypass them.",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/"
    }
   ]
  },
@@ -409,10 +421,28 @@
   ],
   "moves": [
    {
+    "date": "2026-12-03",
+    "added": "2026-12-04",
+    "text": "Google lets developers swap instructions and tools mid-conversation without losing the prompt cache.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+   },
+   {
     "date": "2026-12-01",
     "text": "IBM: tool shortlisting and native function calling nearly triple an open model's multi-hop agent success.",
     "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
     "added": "2026-12-02"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Shopify: agents misused add_to_cart until it was replaced with idempotent tools returning full cart state; better tools beat better prompts.",
+    "url": "https://shopify.engineering/webmcp"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Microsoft's Freehand paper: with strong models, a minimal harness that lets the model manage its own memory beats first-party harnesses at lower cost.",
+    "url": "https://huggingface.co/papers/2612.02442"
    },
    {
     "date": "2026-11-30",
@@ -433,16 +463,10 @@
     "added": "2026-11-28"
    },
    {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Shopify: agents misused add_to_cart until it was replaced with idempotent tools returning full cart state; better tools beat better prompts.",
-    "url": "https://shopify.engineering/webmcp"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Microsoft's Freehand paper: with strong models, a minimal harness that lets the model manage its own memory beats first-party harnesses at lower cost.",
-    "url": "https://huggingface.co/papers/2612.02442"
+    "date": "2026-11-21",
+    "added": "2026-12-04",
+    "text": "Harrison Chase argues the real work is maintaining organisational knowledge, with a curator agent that updates it from agents' flags.",
+    "url": "https://www.langchain.com/blog/knowledge-factory"
    }
   ]
  },
@@ -451,7 +475,7 @@
   "added": "2026-11-28",
   "title": "Evals: how do you know an agent works?",
   "question": "What should we measure: benchmark scores, merge-ready output, or task reliability on your own product?",
-  "status": "Shifting from public leaderboards toward product-specific and human-judged evals.",
+  "status": "Shifting from public leaderboards toward product-specific evals, monitoring and auditor agents, as labs and AISI warn models increasingly recognise tests.",
   "camps": [
    {
     "name": "Product-level evals",
@@ -476,10 +500,46 @@
   ],
   "moves": [
    {
+    "date": "2026-12-03",
+    "added": "2026-12-04",
+    "text": "OpenAI says no single eval suffices and leans on monitoring plus auditor agents, noting models are increasingly aware of being evaluated.",
+    "url": "https://openai.com/index/how-we-measure-alignment/"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-04",
+    "text": "FantasticML uses expert review on 48 research tasks and finds agents beat the state of the art mostly through breadth, not new ideas.",
+    "url": "https://arxiv.org/abs/2612.03329"
+   },
+   {
     "date": "2026-12-01",
     "text": "AWS adds CloudWatch agent experiments that give pass/fail verdicts before a new agent version ships, and cuts AgentCore eval prices.",
     "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
     "added": "2026-12-02"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Proposes 'outcome completion rate' as the metric for shopping agents instead of order counts.",
+    "url": "https://agentcommerce.substack.com/p/black-friday-2026-what-the-agentic"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Ramp leans on about 3,500 fast end-to-end tests plus testing and review agents to keep agent-written code safe.",
+    "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Google DeepMind ships a citation checker that verifies references exist and support the claims made.",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Artificial Analysis launches a Safety Index that tests both refusal of harmful requests and over-refusal of harmless ones.",
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
    },
    {
     "date": "2026-11-30",
@@ -507,45 +567,9 @@
    },
    {
     "date": "2026-11-27",
-    "text": "Coding-data vendors explain how verifiers grade the tasks labs train on.",
-    "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
-    "added": "2026-11-29"
-   },
-   {
-    "date": "2026-11-27",
     "text": "OS-Omni benchmark targets long, cross-platform computer-use workflows.",
     "url": "https://huggingface.co/papers/2611.34232",
     "added": "2026-11-28"
-   },
-   {
-    "date": "2026-11-22",
-    "text": "Eugene Yan finds grader errors in 8 of 12 public evals and urges reliability and human-review-time metrics.",
-    "url": "https://eugeneyan.com/writing/public-evals",
-    "added": "2026-12-01"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Proposes 'outcome completion rate' as the metric for shopping agents instead of order counts.",
-    "url": "https://agentcommerce.substack.com/p/black-friday-2026-what-the-agentic"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Ramp leans on about 3,500 fast end-to-end tests plus testing and review agents to keep agent-written code safe.",
-    "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Google DeepMind ships a citation checker that verifies references exist and support the claims made.",
-    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Artificial Analysis launches a Safety Index that tests both refusal of harmful requests and over-refusal of harmless ones.",
-    "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
    }
   ]
  },
@@ -579,6 +603,24 @@
   ],
   "moves": [
    {
+    "date": "2026-12-02",
+    "added": "2026-12-03",
+    "text": "Closed frontier models can now run in customers' own data centres, removing a key reason to choose self-hosted open weights.",
+    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-04",
+    "text": "Modal finds open models far cheaper per confirmed security finding, while a top closed model refused cyber work outright.",
+    "url": "https://modal.com/blog/introducing-cyber-defense-program"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-04",
+    "text": "LangChain's fine-tuned open GLM model nearly matches GPT-6.1 Sol on its docs agent at about 83% lower cost.",
+    "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces"
+   },
+   {
     "date": "2026-12-01",
     "text": "Amazon releases Ergo, a 1.1T-parameter open-weight coding model, claiming the top US open-weight scores.",
     "url": "https://aws.amazon.com/products/ergo/",
@@ -589,6 +631,12 @@
     "text": "Ai2's fully open 4B DR Tulu 2 nears a much larger model on deep-research benchmarks, trained cheaply in simulation.",
     "url": "https://allenai.org/blog/dr-tulu2",
     "added": "2026-12-02"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "Under adversarial pressure open-weights models' refusal rates fell almost 10 points on average while proprietary models held steady.",
+    "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
    },
    {
     "date": "2026-11-30",
@@ -622,33 +670,9 @@
    },
    {
     "date": "2026-11-24",
-    "text": "Gemini 4 Neon puts Google back among the frontier labs.",
-    "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-    "added": "2026-11-28"
-   },
-   {
-    "date": "2026-11-24",
     "text": "SWE-2.1 doubles its predecessor's scores but still trails Opus 5.5.",
     "url": "https://cognition.com/blog/swe-2-1",
     "added": "2026-11-28"
-   },
-   {
-    "date": "2026-11-23",
-    "text": "Z.ai holds back GLM-5.4 weights pending safety hardening.",
-    "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-    "added": "2026-11-28"
-   },
-   {
-    "date": "2026-12-02",
-    "added": "2026-12-03",
-    "text": "Closed frontier models can now run in customers' own data centres, removing a key reason to choose self-hosted open weights.",
-    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Under adversarial pressure open-weights models' refusal rates fell almost 10 points on average while proprietary models held steady.",
-    "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
    }
   ]
  },
@@ -749,6 +773,18 @@
   ],
   "moves": [
    {
+    "date": "2026-12-03",
+    "added": "2026-12-04",
+    "text": "Cloudflare pulls its fully post-quantum target to end-2027, citing AI-accelerated cryptanalysis: AI-found math is now changing infrastructure timelines.",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/"
+   },
+   {
+    "date": "2026-12-02",
+    "added": "2026-12-03",
+    "text": "US agencies confirm frontier AI models solved unsolved math problems affecting some cryptography, but see no immediate widespread threat.",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+   },
+   {
     "date": "2026-12-01",
     "text": "Cloudflare says Anthropic's theoretical lattice-crypto results don't break deployed post-quantum encryption.",
     "url": "https://blog.cloudflare.com/pq-is-still-safe/",
@@ -759,6 +795,12 @@
     "text": "DeepMind's CellGemma prediction is backed by a lab result: a suggested drug helped CAR-T cells clear cancer cells.",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
     "added": "2026-12-02"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-03",
+    "text": "DeepMind's literature skills aim to make AI-assisted research checkable, with provenance for every extracted value.",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
    },
    {
     "date": "2026-11-30",
@@ -795,18 +837,6 @@
     "text": "Two separate claimed proofs of the Riemann Hypothesis, one AI-assisted; both unverified.",
     "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
     "added": "2026-11-28"
-   },
-   {
-    "date": "2026-12-02",
-    "added": "2026-12-03",
-    "text": "US agencies confirm frontier AI models solved unsolved math problems affecting some cryptography, but see no immediate widespread threat.",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "DeepMind's literature skills aim to make AI-assisted research checkable, with provenance for every extracted value.",
-    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
    }
   ]
  }
