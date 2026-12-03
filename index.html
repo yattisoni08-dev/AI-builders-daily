@@ -262,7 +262,7 @@ footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
         <article class="lead panel" id="lead"><p class="empty">Loading today's edition…</p></article>
       </div>
       <aside class="rail">
-        <div class="rbox panel"><h3 class="blockh">The latest</h3><ul class="latest" id="latest"></ul><a class="rmore" href="#feed">See all stories in the Feed →</a></div>
+        <div class="rbox panel"><h3 class="blockh">Top 3 stories</h3><ul class="latest" id="latest"></ul><a class="rmore" href="#feed">See all stories in the Feed →</a></div>
         <div class="rbox panel"><h3 class="blockh">Debates that moved</h3><ul class="dindex" id="moved"></ul><a class="rmore" href="#debates">Read more in Big debates →</a></div>
       </aside>
     </div>
@@ -384,9 +384,12 @@ function renderBriefing(){
   if($('#top'))$('#top').innerHTML=top.length?top.map(x=>storyHtml(x,true)).join(''):'<p class="empty">No top stories today.</p>';
   const rest2=cur.items.filter(x=>!(b.top||[]).includes(x.id));
   if($('#teas'))$('#teas').innerHTML=rest2.map(x=>`<a href="#feed" data-item="${esc(x.id)}"><span class="meta"><span class="cat">${esc(CATS[x.cat]||x.cat)}</span> · ${esc(x.source)}</span>${esc(x.title)}</a>`).join('');
-  $('#latest').innerHTML=cur.items.slice().sort((a,z)=>String(z.date).localeCompare(String(a.date))).slice(0,3).map(x=>`<li><a href="#feed" data-item="${esc(x.id)}">${esc(x.title)}</a><span class="meta">${esc(fmt(x.date))}</span></li>`).join('');
-  const moved=[...new Set(cur.items.flatMap(x=>x.debates||[]))];
-  $('#moved').innerHTML=moved.length?moved.map(id=>{const n=cur.items.filter(x=>(x.debates||[]).includes(id)).length;return `<li><a href="#debates" data-deb="${esc(id)}">${esc(debName(id))}</a><span class="meta">${n} related stor${n===1?'y':'ies'} in this edition</span></li>`}).join(''):'<li class="meta">No debates moved today.</li>';
+  const byIdT=Object.fromEntries(cur.items.map(x=>[x.id,x]));
+  let top3=(b.top||[]).map(id=>byIdT[id]).filter(Boolean).slice(0,3);
+  if(!top3.length)top3=cur.items.slice().sort((a,z)=>String(z.date).localeCompare(String(a.date))).slice(0,3);
+  $('#latest').innerHTML=top3.map(x=>`<li><a href="#feed" data-item="${esc(x.id)}">${esc(x.title)}</a><span class="meta">${esc(x.source)} · ${esc(fmt(x.date))}</span></li>`).join('');
+  const cnt={};cur.items.forEach(x=>(x.debates||[]).forEach(id=>cnt[id]=(cnt[id]||0)+1));const moved=Object.keys(cnt).sort((a,z)=>cnt[z]-cnt[a]).slice(0,3);
+  $('#moved').innerHTML=moved.length?moved.map(id=>{const n=cnt[id];return `<li><a href="#debates" data-deb="${esc(id)}">${esc(debName(id))}</a><span class="meta">${n} related stor${n===1?'y':'ies'} in this edition</span></li>`}).join(''):'<li class="meta">No debates moved today.</li>';
 }
 const COV=[['#1f3a5f','#f4ecdf','#e2b04a'],['#b8452f','#fff4e6','#1d1d1d'],['#e9c46a','#1d1d1d','#b8452f'],['#2f5d50','#f3efe4','#e9c46a'],['#f3efe4','#1d1d1d','#b8452f'],['#14141a','#f5f1e8','#e2b04a'],['#7a8fb3','#ffffff','#1f3a5f'],['#c9d6c2','#1e2f26','#b8452f'],['#d9cbb4','#2b2118','#1f3a5f'],['#5b2a4a','#fbeef5','#e9c46a']];
 const hsh=t=>{let h=2166136261;for(const c of String(t)){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0};
