@@ -411,7 +411,7 @@ function renderDebates(){
     const pop=m=>m?`<time>${esc(fmt(m.date))}</time>${fresh(m)?'<span class="newtag">NEW</span>':''}${esc(m.text)} <a href="${safeUrl(m.url)}" target="_blank" rel="noopener">Source ↗</a>`:'';
     return `<article class="deb panel" id="deb-${esc(d.id)}">
       <div class="meta">${badge}${d.added?'Tracked since '+esc(fmt(d.added)):''}</div>
-      <h3 class="hl">${esc(d.title)}</h3><p class="dek">${esc(d.question)}</p>
+      <h3 class="hl">${esc(d.title)}</h3>
       <div class="vs n${camps.length===2?2:3}">${vs}</div>
       <p class="stand"><strong>Where it stands:</strong> ${esc(d.status)}</p>
       ${ms.length?`<div class="tlh">HOW IT MOVED · tap a dot</div><div class="tl"><div class="axis"></div>${dots}<span class="lbl" style="left:0">${esc(fmt(ms[0].date))}</span><span class="lbl" style="right:0">${esc(fmt(ms[ms.length-1].date))}</span></div><div class="pop" aria-live="polite">${pop(ms[fi])}</div>
