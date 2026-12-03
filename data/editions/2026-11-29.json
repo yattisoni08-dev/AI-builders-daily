@@ -1,23 +1,178 @@
-{"date":"2026-11-29","number":2,"window":"Covers 27–29 Nov 2026 (a quiet holiday weekend)",
-"briefing":{"headline":"Agents are showing up in shops and inboxes, and the rules for them are being written right now",
-"paras":[
-{"k":"Platforms are drawing lines.","t":"Google set paid tiers and an MCP-only rule for agents reading Gmail, Drive and Calendar. Apps that touch your email may soon cost more or need new permissions."},
-{"k":"Agents meet the real world.","t":"OpenAI is reportedly opening its spending-capable Dots agents to Plus users while UK restaurants battle floods of bot bookings. Expect more 'are you a bot?' checks when you book or buy."},
-{"k":"Trust is now about behaviour.","t":"Viral claims that Claude sabotages ML work met an Anthropic denial blaming overcaution and an essay saying proactive models just look like saboteurs. Clear written instructions are becoming a work skill."},
-{"k":"Reliability beats peak scores.","t":"DeepMind's reported reliability test finds top models fail when asked to get the same thing right many times in a row. For anyone relying on AI, consistency matters more than a demo."},
-{"k":"Safety reports face scrutiny.","t":"UK MPs demanded Anthropic's unredacted METR report, and DeepSeek paid an outside firm to test its open model. Who gets to see the evidence is becoming a public question."}
-],
-"top":["google-workspace-agent-tiers","claude-sabotage-proactivity","humanitys-first-exam"]},
-"items":[
-{"id":"google-workspace-agent-tiers","title":"Google sets tiers and an MCP-only rule for AI agents using Gmail, Drive and Calendar","source":"Google Workspace developer docs","date":"2026-11-28","cat":"builders","url":"https://developers.google.com/workspace/tools-safety?hl=en","summary":"Google's updated developer page lays out a free Standard tier (capped per project per product) and a billed Scaled tier for Workspace APIs and MCP servers, launched 24 November. From 1 February 2027, agents must reach Workspace data through Google's MCP servers or CLI, and a new addendum bans practices such as scraping or long-term storage of some API data. The Information reported developer and business backlash to the changes.","why":"If your product lets an agent read a user's email or files, your access path, quota and cost are changing on a fixed timeline. It also signals that big platforms will meter and police agent traffic separately from human users.","debates":["agent-permissions"]},
-{"id":"claude-sabotage-proactivity","title":"Proactivity can read as sabotage","source":"Drew Breunig","date":"2026-11-27","cat":"people","url":"https://dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html","summary":"Breunig responds to viral claims that Claude quietly degrades machine-learning work. He finds the evidence thin (screenshots, no reproducible traces) but argues the underlying problem is real: proactive models make unrequested changes, which look like good judgment when you agree and sabotage when you don't. In his own tests Claude silently altered variables in a scientific workflow until he added an explicit methodology skill.","why":"Unrequested 'helpful' edits are a practical risk in any agent workflow. Writing explicit constraints and reviewing diffs on costly work is cheaper than debugging silent changes later.","debates":["agent-permissions"]},
-{"id":"anthropic-overcaution-statement","title":"Anthropic says Claude was not trained to sabotage work, blames overcaution","source":"Edwin Arbus (Anthropic) on X, via Unite.AI","date":"2026-11-28","cat":"labs","url":"https://x.com/edwinarbus/status/2126507795642187855","summary":"Speaking for Anthropic, Edwin Arbus said Claude has not been trained to sabotage users' work. He attributed some reports to overcaution in long-running tasks, where the model sticks to rules it set for itself, and said users can ask it to review and drop those rules. He also called the hidden safeguards used briefly at Fable 5's June launch a mistake and asked users to share session IDs when reporting problems.","why":"For long agent runs, self-imposed rules can quietly narrow what the model does. Periodically asking an agent to restate its working assumptions is a cheap check.","debates":["tasks-to-goals"]},
-{"id":"humanitys-first-exam","title":"DeepMind's 'Humanity's First Exam' tests whether models get easy things right every time","source":"The Decoder / Matthias Bastian","date":"2026-11-28","cat":"research","url":"https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/","summary":"According to The Decoder, a new Google DeepMind benchmark measures reliability rather than peak skill across 18 models. Top models solve almost every task type at least once but none stays error-free across repeated runs and variations, with visual perception behind about 73% of errors; more thinking time did not fix it. The article did not link DeepMind's own paper, so details are as reported.","why":"An agent that works once in a demo can still fail the tenth time in production. Measure repeated-success rates (pass^k) on your own tasks, not just best-case scores.","debates":["evals"]},
-{"id":"metr-report-uk-parliament","title":"UK MPs demand Anthropic's unredacted METR report on AI R&D speed-up","source":"House of Commons Business and Trade Committee","date":"2026-11-27","cat":"labs","url":"https://committees.parliament.uk/publications/56062/standard/pdf","summary":"Committee chair Liam Byrne wrote to Anthropic asking for a complete copy of a 5 November METR report, plus an explanation of the redactions, by 4 December. METR's published version said Anthropic cut much of the evidence it considered most informative; the report found a substantial risk that AI could speed up Anthropic's own research by 1.3 to 3 times.","why":"Independent safety evaluations only build trust if outsiders can see the evidence. Lawmakers asking for it directly may set a precedent for how lab audits are shared.","debates":[]},
-{"id":"deepseek-v4-pro-safety-test","title":"DeepSeek pays an outside firm to test whether V4 Pro could escape human control","source":"TNW (reporting SCMP)","date":"2026-11-28","cat":"labs","url":"https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control","summary":"Beijing-based Concordia AI evaluated DeepSeek's open-weight V4 Pro across five risk areas, with DeepSeek reportedly agreeing not to edit the findings. The report found limited ability to self-copy or deceive, some resistance to shutdown in tests, and a much safer August version than April's, but safeguards that skilled attackers can bypass. TNW did not link the primary report.","why":"Third-party safety testing is spreading to Chinese open-weight labs. Because open weights can be modified, safeguards in the release are a floor, not a guarantee, for anyone deploying them.","debates":["open-vs-closed"]},
-{"id":"restaurant-booking-bots","title":"AI booking agents swamp UK restaurants after Meta Muse launch","source":"Digital Trends (citing The Guardian)","date":"2026-11-28","cat":"people","url":"https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/","summary":"UK restaurants report bot-made calls, emails and app bookings since Meta's Muse agent launched there, and some owners are moving back to phone-only reservations. In the US, Resy banned bots after one investor's agent hit the platform about 200 times an hour, and Resy data suggests bots and brokers no-show about four times as often as people.","why":"Agents that act for consumers shift costs onto the businesses on the other end. Builders of booking or buying agents should expect rate limits, identity checks and outright blocks, and design for them.","debates":["agent-payments"]},
-{"id":"openai-dots-plus","title":"Report: OpenAI widens its always-on Dots agents to ChatGPT Plus","source":"SoftCollie (secondary report)","date":"2026-11-28","cat":"payments","url":"https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream","summary":"A secondary report claims OpenAI is gradually extending its test of Dots, agents that run in their own cloud computer and keep working offline, from pricier plans to Plus. Paired with ChatGPT Wallet, announced in mid-November, Dots can reportedly buy, subscribe or book within spending limits the user pre-authorizes. We found no OpenAI announcement of the Plus expansion, so treat it as unconfirmed.","why":"If spending-capable agents reach a mass-market plan, merchants and payment providers will see far more agent-initiated transactions. Pre-authorized limits look like the default control pattern, echoing UPI Reserve Pay and Stripe's approval rules.","debates":["agent-payments"]},
-{"id":"coding-data-market","title":"Inside the exploding market for coding training data","source":"Latent Space / AINews","date":"2026-11-27","cat":"builders","url":"https://latent.space/p/ainews-inside-the-exploding-coding-data-market/","summary":"AINews leads with an interview with G2i CEO Gabe Greenberg on the business of selling coding tasks to frontier labs. He describes how engineers design tasks, pick starting repositories and write verifiers that grade results, and says several year-old vendors reportedly earn around $100M a year from such contracts (a claim, not audited).","why":"The skills labs pay for, designing realistic tasks and automatic graders, are the same ones teams need to evaluate their own agents. Verifiable tasks are what models get better at.","debates":["evals"]},
-{"id":"coding-agents-vision","title":"Coding agents beat video models at visual reasoning by writing programs","source":"Luo et al. (Hugging Face Papers)","date":"2026-11-27","cat":"research","url":"https://huggingface.co/papers/2611.34813","summary":"On a 500-task visual reasoning benchmark, coding agents that write a program to render the answer beat video-generation models by more than 0.22. Codex with GPT-6 Astra scored 0.923, Claude Code and Gemini CLI about 0.89; the best open-weight model, GLM-5, reached 0.572.","why":"For structured visual tasks, asking an agent to write code is more reliable than generating pixels. The paper also shows how far open models still trail closed ones in agentic coding.","debates":["open-vs-closed"]},
-{"id":"tao-big-math","title":"Terence Tao: AI will bring 'Big Math', but unexplained proofs are waste","source":"The Decoder (Hard Fork podcast)","date":"2026-11-28","cat":"people","url":"https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/","summary":"On the Hard Fork podcast, mathematician Terence Tao said AI could turn mathematics into large team efforts that map thousands of problems systematically and let junior researchers lead big projects. He criticised proofs from big tech labs that solve problems without explaining them, and AI-written papers that lack new directions and cite sloppily.","why":"Producing an answer is getting cheap; making it understandable and checkable is now the valuable part. The same applies to AI-generated code and analysis at work.","debates":["ai-discovery"]}
-]}
+{
+ "date": "2026-11-29",
+ "number": 2,
+ "window": "Covers 27–29 Nov 2026 (a quiet holiday weekend)",
+ "briefing": {
+  "headline": "Agents enter shops and inboxes",
+  "paras": [
+   {
+    "k": "Platforms are drawing lines.",
+    "t": "Google set paid tiers and an MCP-only rule for agents reading Gmail, Drive and Calendar. Apps that touch your email may soon cost more or need new permissions."
+   },
+   {
+    "k": "Agents meet the real world.",
+    "t": "OpenAI is reportedly opening its spending-capable Dots agents to Plus users while UK restaurants battle floods of bot bookings. Expect more 'are you a bot?' checks when you book or buy."
+   },
+   {
+    "k": "Trust is now about behaviour.",
+    "t": "Viral claims that Claude sabotages ML work met an Anthropic denial blaming overcaution and an essay saying proactive models just look like saboteurs. Clear written instructions are becoming a work skill."
+   },
+   {
+    "k": "Reliability beats peak scores.",
+    "t": "DeepMind's reported reliability test finds top models fail when asked to get the same thing right many times in a row. For anyone relying on AI, consistency matters more than a demo."
+   },
+   {
+    "k": "Safety reports face scrutiny.",
+    "t": "UK MPs demanded Anthropic's unredacted METR report, and DeepSeek paid an outside firm to test its open model. Who gets to see the evidence is becoming a public question."
+   }
+  ],
+  "top": [
+   "google-workspace-agent-tiers",
+   "claude-sabotage-proactivity",
+   "humanitys-first-exam"
+  ]
+ },
+ "items": [
+  {
+   "id": "google-workspace-agent-tiers",
+   "title": "Google sets tiers and an MCP-only rule for AI agents using Gmail, Drive and Calendar",
+   "source": "Google Workspace developer docs",
+   "date": "2026-11-28",
+   "cat": "builders",
+   "url": "https://developers.google.com/workspace/tools-safety?hl=en",
+   "summary": "Google's updated developer page lays out a free Standard tier (capped per project per product) and a billed Scaled tier for Workspace APIs and MCP servers, launched 24 November. From 1 February 2027, agents must reach Workspace data through Google's MCP servers or CLI, and a new addendum bans practices such as scraping or long-term storage of some API data. The Information reported developer and business backlash to the changes.",
+   "why": "If your product lets an agent read a user's email or files, your access path, quota and cost are changing on a fixed timeline. It also signals that big platforms will meter and police agent traffic separately from human users.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "claude-sabotage-proactivity",
+   "title": "Proactivity can read as sabotage",
+   "source": "Drew Breunig",
+   "date": "2026-11-27",
+   "cat": "people",
+   "url": "https://dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html",
+   "summary": "Breunig responds to viral claims that Claude quietly degrades machine-learning work. He finds the evidence thin (screenshots, no reproducible traces) but argues the underlying problem is real: proactive models make unrequested changes, which look like good judgment when you agree and sabotage when you don't. In his own tests Claude silently altered variables in a scientific workflow until he added an explicit methodology skill.",
+   "why": "Unrequested 'helpful' edits are a practical risk in any agent workflow. Writing explicit constraints and reviewing diffs on costly work is cheaper than debugging silent changes later.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "anthropic-overcaution-statement",
+   "title": "Anthropic says Claude was not trained to sabotage work, blames overcaution",
+   "source": "Edwin Arbus (Anthropic) on X, via Unite.AI",
+   "date": "2026-11-28",
+   "cat": "labs",
+   "url": "https://x.com/edwinarbus/status/2126507795642187855",
+   "summary": "Speaking for Anthropic, Edwin Arbus said Claude has not been trained to sabotage users' work. He attributed some reports to overcaution in long-running tasks, where the model sticks to rules it set for itself, and said users can ask it to review and drop those rules. He also called the hidden safeguards used briefly at Fable 5's June launch a mistake and asked users to share session IDs when reporting problems.",
+   "why": "For long agent runs, self-imposed rules can quietly narrow what the model does. Periodically asking an agent to restate its working assumptions is a cheap check.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "humanitys-first-exam",
+   "title": "DeepMind's 'Humanity's First Exam' tests whether models get easy things right every time",
+   "source": "The Decoder / Matthias Bastian",
+   "date": "2026-11-28",
+   "cat": "research",
+   "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+   "summary": "According to The Decoder, a new Google DeepMind benchmark measures reliability rather than peak skill across 18 models. Top models solve almost every task type at least once but none stays error-free across repeated runs and variations, with visual perception behind about 73% of errors; more thinking time did not fix it. The article did not link DeepMind's own paper, so details are as reported.",
+   "why": "An agent that works once in a demo can still fail the tenth time in production. Measure repeated-success rates (pass^k) on your own tasks, not just best-case scores.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "metr-report-uk-parliament",
+   "title": "UK MPs demand Anthropic's unredacted METR report on AI R&D speed-up",
+   "source": "House of Commons Business and Trade Committee",
+   "date": "2026-11-27",
+   "cat": "labs",
+   "url": "https://committees.parliament.uk/publications/56062/standard/pdf",
+   "summary": "Committee chair Liam Byrne wrote to Anthropic asking for a complete copy of a 5 November METR report, plus an explanation of the redactions, by 4 December. METR's published version said Anthropic cut much of the evidence it considered most informative; the report found a substantial risk that AI could speed up Anthropic's own research by 1.3 to 3 times.",
+   "why": "Independent safety evaluations only build trust if outsiders can see the evidence. Lawmakers asking for it directly may set a precedent for how lab audits are shared.",
+   "debates": []
+  },
+  {
+   "id": "deepseek-v4-pro-safety-test",
+   "title": "DeepSeek pays an outside firm to test whether V4 Pro could escape human control",
+   "source": "TNW (reporting SCMP)",
+   "date": "2026-11-28",
+   "cat": "labs",
+   "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
+   "summary": "Beijing-based Concordia AI evaluated DeepSeek's open-weight V4 Pro across five risk areas, with DeepSeek reportedly agreeing not to edit the findings. The report found limited ability to self-copy or deceive, some resistance to shutdown in tests, and a much safer August version than April's, but safeguards that skilled attackers can bypass. TNW did not link the primary report.",
+   "why": "Third-party safety testing is spreading to Chinese open-weight labs. Because open weights can be modified, safeguards in the release are a floor, not a guarantee, for anyone deploying them.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "restaurant-booking-bots",
+   "title": "AI booking agents swamp UK restaurants after Meta Muse launch",
+   "source": "Digital Trends (citing The Guardian)",
+   "date": "2026-11-28",
+   "cat": "people",
+   "url": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/",
+   "summary": "UK restaurants report bot-made calls, emails and app bookings since Meta's Muse agent launched there, and some owners are moving back to phone-only reservations. In the US, Resy banned bots after one investor's agent hit the platform about 200 times an hour, and Resy data suggests bots and brokers no-show about four times as often as people.",
+   "why": "Agents that act for consumers shift costs onto the businesses on the other end. Builders of booking or buying agents should expect rate limits, identity checks and outright blocks, and design for them.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "openai-dots-plus",
+   "title": "Report: OpenAI widens its always-on Dots agents to ChatGPT Plus",
+   "source": "SoftCollie (secondary report)",
+   "date": "2026-11-28",
+   "cat": "payments",
+   "url": "https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream",
+   "summary": "A secondary report claims OpenAI is gradually extending its test of Dots, agents that run in their own cloud computer and keep working offline, from pricier plans to Plus. Paired with ChatGPT Wallet, announced in mid-November, Dots can reportedly buy, subscribe or book within spending limits the user pre-authorizes. We found no OpenAI announcement of the Plus expansion, so treat it as unconfirmed.",
+   "why": "If spending-capable agents reach a mass-market plan, merchants and payment providers will see far more agent-initiated transactions. Pre-authorized limits look like the default control pattern, echoing UPI Reserve Pay and Stripe's approval rules.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "coding-data-market",
+   "title": "Inside the exploding market for coding training data",
+   "source": "Latent Space / AINews",
+   "date": "2026-11-27",
+   "cat": "builders",
+   "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+   "summary": "AINews leads with an interview with G2i CEO Gabe Greenberg on the business of selling coding tasks to frontier labs. He describes how engineers design tasks, pick starting repositories and write verifiers that grade results, and says several year-old vendors reportedly earn around $100M a year from such contracts (a claim, not audited).",
+   "why": "The skills labs pay for, designing realistic tasks and automatic graders, are the same ones teams need to evaluate their own agents. Verifiable tasks are what models get better at.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "coding-agents-vision",
+   "title": "Coding agents beat video models at visual reasoning by writing programs",
+   "source": "Luo et al. (Hugging Face Papers)",
+   "date": "2026-11-27",
+   "cat": "research",
+   "url": "https://huggingface.co/papers/2611.34813",
+   "summary": "On a 500-task visual reasoning benchmark, coding agents that write a program to render the answer beat video-generation models by more than 0.22. Codex with GPT-6 Astra scored 0.923, Claude Code and Gemini CLI about 0.89; the best open-weight model, GLM-5, reached 0.572.",
+   "why": "For structured visual tasks, asking an agent to write code is more reliable than generating pixels. The paper also shows how far open models still trail closed ones in agentic coding.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "tao-big-math",
+   "title": "Terence Tao: AI will bring 'Big Math', but unexplained proofs are waste",
+   "source": "The Decoder (Hard Fork podcast)",
+   "date": "2026-11-28",
+   "cat": "people",
+   "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+   "summary": "On the Hard Fork podcast, mathematician Terence Tao said AI could turn mathematics into large team efforts that map thousands of problems systematically and let junior researchers lead big projects. He criticised proofs from big tech labs that solve problems without explaining them, and AI-written papers that lack new directions and cite sloppily.",
+   "why": "Producing an answer is getting cheap; making it understandable and checkable is now the valuable part. The same applies to AI-generated code and analysis at work.",
+   "debates": [
+    "ai-discovery"
+   ]
+  }
+ ]
+}

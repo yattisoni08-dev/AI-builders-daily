@@ -1,224 +1,224 @@
 {
-  "date": "2026-11-28",
-  "number": 1,
-  "window": "Launch edition: covers 16–28 Nov 2026",
-  "briefing": {
-    "headline": "AI agents are getting the keys, and people are becoming their supervisors",
-    "paras": [
-      {
-        "k": "Agents are starting to handle money.",
-        "t": "Stripe now lets agents pay vendors and move funds, with human sign-off by default. Routine finance work is being handed to agents, and the person's job shifts to setting limits and approving."
-      },
-      {
-        "k": "The web is being rebuilt for agents.",
-        "t": "Cloudflare lets any website offer a search built for AI agents. As more shopping and research runs through agents, businesses will compete to be found by agents, not only by people."
-      },
-      {
-        "k": "Safety now means limiting the damage.",
-        "t": "OpenAI's Codex sandbox and Stripe's approval defaults both assume agents will make mistakes. Expect more \"approve this?\" moments at work as people review what AI does on their behalf."
-      },
-      {
-        "k": "No one company owns the best AI.",
-        "t": "Google's Gemini 4 Neon puts it level with OpenAI and Anthropic again. That competition keeps pushing prices down and puts top-tier AI tools in more people's hands."
-      },
-      {
-        "k": "Work is shifting from tasks to goals.",
-        "t": "Simon Willison counts three big capability jumps in a year, and Harrison Chase says agents can now pursue goals. Jobs move from doing each step to defining the outcome and judging the result."
-      },
-      {
-        "k": "Checking is becoming the scarce skill.",
-        "t": "An unverified claim that AI helped prove the Riemann Hypothesis, and an AI solving a 200-year-old art mystery, point the same way: as AI produces more, human expertise matters most in verifying it."
-      }
-    ],
-    "top": [
-      "stripe-treasury-agents",
-      "cloudflare-search-for-agents",
-      "gemini-4-neon"
-    ]
-  },
-  "items": [
-    {
-      "id": "stripe-treasury-agents",
-      "title": "Stripe lets agents move money, with human approval on by default",
-      "source": "Stripe blog",
-      "date": "2026-11-19",
-      "cat": "payments",
-      "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
-      "summary": "Stripe Treasury now lets agents send transfers, convert currencies and pay vendors, building on read-only agent access. Agents acting through a signed-in user must confirm each money movement. Agents with their own API keys can follow custom rules, such as auto-approving small transfers. Access comes through Stripe's MCP server and agent API keys.",
-      "why": "This is one of the first concrete templates for how much autonomy an agent gets with real money: per-action confirmation, rules based on amount, and human sign-off as the default for refunds and payouts. Expect other payment companies to copy the pattern, and MCP to become the standard way payment features reach agents.",
-      "debates": [
-        "agent-payments",
-        "agent-permissions"
-      ]
-    },
-    {
-      "id": "cloudflare-search-for-agents",
-      "title": "Cloudflare's \"Search for Agents\" gives any site a search endpoint built for AI agents",
-      "source": "Cloudflare blog",
-      "date": "2026-11-25",
-      "cat": "builders",
-      "url": "https://blog.cloudflare.com/search-for-agents/",
-      "summary": "One dashboard toggle indexes a site and exposes a search endpoint on its own domain. The site advertises the endpoint in its page metadata so agents can find it. Agents query it and get relevant content back as Markdown, not a generated answer. It is available on every plan, including Free, and still respects the site's bot and firewall settings.",
-      "why": "Websites are starting to ship a second interface designed for agents. If this spreads, being easy for agents to find becomes a discipline of its own, a bit like SEO, and the web gets cheaper and more reliable for agents to read than scraping HTML.",
-      "debates": [
-        "context-engineering"
-      ]
-    },
-    {
-      "id": "gemini-4-neon",
-      "title": "Gemini 4 Neon is read as Google DeepMind's full return to the frontier",
-      "source": "Latent Space · AINews",
-      "date": "2026-11-24",
-      "cat": "labs",
-      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-      "summary": "According to the AINews roundup, Neon edges past GPT-6 Astra and Fable on LiveBench and is available to Google Workspace customers in the Gemini app. Sundar Pichai cited record day-one usage on Google's paid APIs. Official pricing isn't out yet; a third-party estimate puts Neon at the highest reasoning setting cheaper per task than Opus at its maximum.",
-      "why": "With three labs at the frontier at once, picking a model becomes an ongoing cost-and-routing decision rather than a one-time bet. Builders who keep their stack model-agnostic can switch on price and quality week to week. (These benchmark claims come from a roundup, not Google's own post.)",
-      "debates": [
-        "open-vs-closed"
-      ]
-    },
-    {
-      "id": "willison-inflection-points",
-      "title": "Simon Willison: three LLM inflection points in twelve months",
-      "source": "Simon Willison",
-      "date": "2026-11-24",
-      "cat": "people",
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-      "summary": "In his AI Engineer Code Summit keynote, Willison names three jumps. First, coding agents became right by default (late 2025). Second, \"Fable class\" models arrived that can grind through a hard problem once given a clear goal and the right tools (mid-2026). Third, models got good at 3D work and even at judging what makes a game fun (Sept–Oct 2026). He isn't yet sure whether Fable 5.2 is a fourth.",
-      "why": "This is a handy frame for re-checking your assumptions. Products designed around last year's agent failures, with heavy hand-holding and tiny tasks, may now be over-engineered. Goal-driven designs are becoming practical.",
-      "debates": [
-        "tasks-to-goals"
-      ]
-    },
-    {
-      "id": "cognition-swe-2-1",
-      "title": "Cognition ships SWE-2.1, trained purely with RL on top of the open Kimi K3 model",
-      "source": "Cognition blog",
-      "date": "2026-11-24",
-      "cat": "builders",
-      "url": "https://cognition.com/blog/swe-2-1",
-      "summary": "SWE-2.1 roughly doubles SWE-2's score on Terminal-Bench 4.1 (50.0 vs 24.2) and more than doubles it on ExploitBench. It still trails Claude Opus 5.5 (65.8) on Terminal-Bench. It ships in Devin with a faster \"Ultrafast\" variant and a more permissive \"Cyber\" version for security work.",
-      "why": "Application companies are now training their own models by putting reinforcement learning on top of open weights, instead of only calling frontier APIs. The trade-off is clear: cheaper and more specialized, but behind the best closed models.",
-      "debates": [
-        "open-vs-closed"
-      ]
-    },
-    {
-      "id": "codex-sandbox",
-      "title": "Inside the Codex sandbox: how OpenAI limits what its coding agent can touch",
-      "source": "OpenAI engineering",
-      "date": "2026-11-18",
-      "cat": "labs",
-      "url": "https://openai.com/index/inside-the-codex-sandbox/",
-      "summary": "Codex runs shell commands on your own machine under OS-level restrictions instead of in containers: Seatbelt on macOS, bubblewrap and seccomp on Linux, and Microsoft's MXC on Windows. By default it can write inside the workspace but not to .git or .codex, and the network is off unless a filtering proxy allows a domain. The same sandbox can wrap tools and MCP servers.",
-      "why": "Sandboxing is becoming a reusable building block for agents rather than something each team builds from scratch. Wrapping MCP servers in the same sandbox is a practical answer to the question of what happens when a tool misbehaves.",
-      "debates": [
-        "agent-permissions"
-      ]
-    },
-    {
-      "id": "vercel-agent-evals",
-      "title": "Vercel: agents are users, so your software needs evals",
-      "source": "Vercel blog",
-      "date": "2026-11-16",
-      "cat": "builders",
-      "url": "https://vercel.com/blog/agent-evals",
-      "summary": "Agents now use software on people's behalf, so Vercel argues products need repeated, scored tests of whether agents can finish real tasks. The post lays out a testing pyramid topped by end-to-end evals and builds one for a coffee-ordering CLI. It also advises choosing between pass@k (succeeds at least once in k tries) and pass^k (succeeds every time) based on what a failure costs the user.",
-      "why": "The pass@k vs pass^k point is the useful part. A payment or a database write needs pass^k-level reliability, while a draft or a search can live with pass@k. That choice should shape both product design and pricing.",
-      "debates": [
-        "evals"
-      ]
-    },
-    {
-      "id": "chase-tasks-to-goals",
-      "title": "Harrison Chase: from tasks to goals",
-      "source": "LangChain blog",
-      "date": "2026-11-16",
-      "cat": "people",
-      "url": "https://www.langchain.com/blog/from-tasks-to-goals",
-      "summary": "As agents improve, people are moving from handing them discrete tasks to giving them ongoing goals, where the agent decides what to do and when. Chase lists what that needs: tool permissions, a way to ask humans for clarification from the background, progress signals, wake-up triggers, and memory. The human's role becomes setting direction and reviewing progress.",
-      "why": "This is a checklist for anyone designing a background agent. It also hints at where the hard product problems sit: deciding when the agent should interrupt a human, and how it shows that it is making progress.",
-      "debates": [
-        "tasks-to-goals"
-      ]
-    },
-    {
-      "id": "glm-5-4",
-      "title": "Z.ai's GLM-5.4 is its first looped-transformer model, with weights held back for now",
-      "source": "Simon Willison",
-      "date": "2026-11-23",
-      "cat": "labs",
-      "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-      "summary": "A looped transformer runs a block of shared layers several times, getting a deeper network without adding parameters. Z.ai says it will release the weights after safety hardening. For now the model is only available through its Coding Plan subscription.",
-      "why": "Two signals in one release. Architecture experiments are back on the table, not just more scale. And a Chinese lab known for open weights is now holding a release back on safety grounds, which shifts the open-vs-closed debate.",
-      "debates": [
-        "open-vs-closed"
-      ]
-    },
-    {
-      "id": "riemann-claims",
-      "title": "Claims that AI helped prove the Riemann Hypothesis are circulating, still unverified",
-      "source": "Simon Willison",
-      "date": "2026-11-20",
-      "cat": "research",
-      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "summary": "Willison quoted mathematician Levent Alpöge saying he and Claude found a proof, with Claude doing much of the final work. The same day, a separate human-written draft proof was announced. Neither had been verified at the time of posting. Latent Space's AINews later ran with the headline that math proofs are arriving faster than people can read them.",
-      "why": "Whatever the outcome, the bottleneck is moving from producing results to checking them. That applies to builders too: as agents produce more code, analysis and claims, verification tools and review workflows become the scarce part.",
-      "debates": [
-        "ai-discovery"
-      ]
-    },
-    {
-      "id": "astra-sketchbook",
-      "title": "GPT-6.2 Astra identifies the creator of an 1808 sketchbook in about 22 minutes",
-      "source": "Simon Willison",
-      "date": "2026-11-24",
-      "cat": "research",
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "summary": "Historian Mark Humphries reports that GPT-6.2 Astra worked out who made an unattributed sketchbook held at Yale. He expects historians to face a crisis of confidence similar to the one mathematicians are going through.",
-      "why": "Research-agent abilities are spreading well beyond code and math into fields that run on archives and judgment. That opens markets for domain-specific research tools, and it raises the same question as the math claims: who checks the work?",
-      "debates": [
-        "ai-discovery"
-      ]
-    },
-    {
-      "id": "token-fraud",
-      "title": "Token fraud: AI apps' free trials are being farmed for free model access",
-      "source": "Simon Willison (via Claire Vo)",
-      "date": "2026-11-20",
-      "cat": "people",
-      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-      "summary": "ChatPRD founder Claire Vo describes abusers draining her product's free trial to get model access, and says she is ending free trials. Willison notes the abusers used his pelican-on-a-bicycle prompt to work out which model sat underneath.",
-      "why": "Any AI product with a free tier is effectively reselling tokens, and attackers have noticed. Budget for abuse controls such as rate limits, verification and per-user caps, especially as the same pattern hits agent features that can spend money.",
-      "debates": [
-        "agent-permissions"
-      ]
-    },
-    {
-      "id": "paper-os-omni",
-      "title": "Paper: OS-Omni benchmarks computer-use agents on long workflows across platforms",
-      "source": "Hugging Face Daily Papers",
-      "date": "2026-11-27",
-      "cat": "research",
-      "url": "https://huggingface.co/papers/2611.34232",
-      "summary": "A new benchmark for general-purpose agents that operate computers, testing long, multi-step workflows across operating systems. It was the most up-voted agent paper on Hugging Face's daily list this week.",
-      "why": "Short single-app tasks are now largely solved in demos. Long cross-app workflows are where computer-use agents still break, and where buyers will judge them.",
-      "debates": [
-        "evals"
-      ]
-    },
-    {
-      "id": "paper-db-damage",
-      "title": "Paper: when an AI agent makes a mistake in a database, what decides the damage?",
-      "source": "Hugging Face Daily Papers",
-      "date": "2026-11-27",
-      "cat": "research",
-      "url": "https://huggingface.co/papers/2611.30483",
-      "summary": "The paper studies which factors decide how much harm an agent's database error causes, rather than only how often agents make mistakes.",
-      "why": "This reframes agent safety from \"make the agent perfect\" to \"limit how far a mistake can spread\": scoped credentials, reversible writes, approvals on destructive actions. It is the same idea behind the Codex sandbox and Stripe's approval defaults.",
-      "debates": [
-        "agent-permissions"
-      ]
-    }
+ "date": "2026-11-28",
+ "number": 1,
+ "window": "Launch edition: covers 16–28 Nov 2026",
+ "briefing": {
+  "headline": "AI agents get the keys",
+  "paras": [
+   {
+    "k": "Agents are starting to handle money.",
+    "t": "Stripe now lets agents pay vendors and move funds, with human sign-off by default. Routine finance work is being handed to agents, and the person's job shifts to setting limits and approving."
+   },
+   {
+    "k": "The web is being rebuilt for agents.",
+    "t": "Cloudflare lets any website offer a search built for AI agents. As more shopping and research runs through agents, businesses will compete to be found by agents, not only by people."
+   },
+   {
+    "k": "Safety now means limiting the damage.",
+    "t": "OpenAI's Codex sandbox and Stripe's approval defaults both assume agents will make mistakes. Expect more \"approve this?\" moments at work as people review what AI does on their behalf."
+   },
+   {
+    "k": "No one company owns the best AI.",
+    "t": "Google's Gemini 4 Neon puts it level with OpenAI and Anthropic again. That competition keeps pushing prices down and puts top-tier AI tools in more people's hands."
+   },
+   {
+    "k": "Work is shifting from tasks to goals.",
+    "t": "Simon Willison counts three big capability jumps in a year, and Harrison Chase says agents can now pursue goals. Jobs move from doing each step to defining the outcome and judging the result."
+   },
+   {
+    "k": "Checking is becoming the scarce skill.",
+    "t": "An unverified claim that AI helped prove the Riemann Hypothesis, and an AI solving a 200-year-old art mystery, point the same way: as AI produces more, human expertise matters most in verifying it."
+   }
+  ],
+  "top": [
+   "stripe-treasury-agents",
+   "cloudflare-search-for-agents",
+   "gemini-4-neon"
   ]
+ },
+ "items": [
+  {
+   "id": "stripe-treasury-agents",
+   "title": "Stripe lets agents move money, with human approval on by default",
+   "source": "Stripe blog",
+   "date": "2026-11-19",
+   "cat": "payments",
+   "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+   "summary": "Stripe Treasury now lets agents send transfers, convert currencies and pay vendors, building on read-only agent access. Agents acting through a signed-in user must confirm each money movement. Agents with their own API keys can follow custom rules, such as auto-approving small transfers. Access comes through Stripe's MCP server and agent API keys.",
+   "why": "This is one of the first concrete templates for how much autonomy an agent gets with real money: per-action confirmation, rules based on amount, and human sign-off as the default for refunds and payouts. Expect other payment companies to copy the pattern, and MCP to become the standard way payment features reach agents.",
+   "debates": [
+    "agent-payments",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "cloudflare-search-for-agents",
+   "title": "Cloudflare's \"Search for Agents\" gives any site a search endpoint built for AI agents",
+   "source": "Cloudflare blog",
+   "date": "2026-11-25",
+   "cat": "builders",
+   "url": "https://blog.cloudflare.com/search-for-agents/",
+   "summary": "One dashboard toggle indexes a site and exposes a search endpoint on its own domain. The site advertises the endpoint in its page metadata so agents can find it. Agents query it and get relevant content back as Markdown, not a generated answer. It is available on every plan, including Free, and still respects the site's bot and firewall settings.",
+   "why": "Websites are starting to ship a second interface designed for agents. If this spreads, being easy for agents to find becomes a discipline of its own, a bit like SEO, and the web gets cheaper and more reliable for agents to read than scraping HTML.",
+   "debates": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "gemini-4-neon",
+   "title": "Gemini 4 Neon is read as Google DeepMind's full return to the frontier",
+   "source": "Latent Space · AINews",
+   "date": "2026-11-24",
+   "cat": "labs",
+   "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+   "summary": "According to the AINews roundup, Neon edges past GPT-6 Astra and Fable on LiveBench and is available to Google Workspace customers in the Gemini app. Sundar Pichai cited record day-one usage on Google's paid APIs. Official pricing isn't out yet; a third-party estimate puts Neon at the highest reasoning setting cheaper per task than Opus at its maximum.",
+   "why": "With three labs at the frontier at once, picking a model becomes an ongoing cost-and-routing decision rather than a one-time bet. Builders who keep their stack model-agnostic can switch on price and quality week to week. (These benchmark claims come from a roundup, not Google's own post.)",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "willison-inflection-points",
+   "title": "Simon Willison: three LLM inflection points in twelve months",
+   "source": "Simon Willison",
+   "date": "2026-11-24",
+   "cat": "people",
+   "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+   "summary": "In his AI Engineer Code Summit keynote, Willison names three jumps. First, coding agents became right by default (late 2025). Second, \"Fable class\" models arrived that can grind through a hard problem once given a clear goal and the right tools (mid-2026). Third, models got good at 3D work and even at judging what makes a game fun (Sept–Oct 2026). He isn't yet sure whether Fable 5.2 is a fourth.",
+   "why": "This is a handy frame for re-checking your assumptions. Products designed around last year's agent failures, with heavy hand-holding and tiny tasks, may now be over-engineered. Goal-driven designs are becoming practical.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "cognition-swe-2-1",
+   "title": "Cognition ships SWE-2.1, trained purely with RL on top of the open Kimi K3 model",
+   "source": "Cognition blog",
+   "date": "2026-11-24",
+   "cat": "builders",
+   "url": "https://cognition.com/blog/swe-2-1",
+   "summary": "SWE-2.1 roughly doubles SWE-2's score on Terminal-Bench 4.1 (50.0 vs 24.2) and more than doubles it on ExploitBench. It still trails Claude Opus 5.5 (65.8) on Terminal-Bench. It ships in Devin with a faster \"Ultrafast\" variant and a more permissive \"Cyber\" version for security work.",
+   "why": "Application companies are now training their own models by putting reinforcement learning on top of open weights, instead of only calling frontier APIs. The trade-off is clear: cheaper and more specialized, but behind the best closed models.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "codex-sandbox",
+   "title": "Inside the Codex sandbox: how OpenAI limits what its coding agent can touch",
+   "source": "OpenAI engineering",
+   "date": "2026-11-18",
+   "cat": "labs",
+   "url": "https://openai.com/index/inside-the-codex-sandbox/",
+   "summary": "Codex runs shell commands on your own machine under OS-level restrictions instead of in containers: Seatbelt on macOS, bubblewrap and seccomp on Linux, and Microsoft's MXC on Windows. By default it can write inside the workspace but not to .git or .codex, and the network is off unless a filtering proxy allows a domain. The same sandbox can wrap tools and MCP servers.",
+   "why": "Sandboxing is becoming a reusable building block for agents rather than something each team builds from scratch. Wrapping MCP servers in the same sandbox is a practical answer to the question of what happens when a tool misbehaves.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "vercel-agent-evals",
+   "title": "Vercel: agents are users, so your software needs evals",
+   "source": "Vercel blog",
+   "date": "2026-11-16",
+   "cat": "builders",
+   "url": "https://vercel.com/blog/agent-evals",
+   "summary": "Agents now use software on people's behalf, so Vercel argues products need repeated, scored tests of whether agents can finish real tasks. The post lays out a testing pyramid topped by end-to-end evals and builds one for a coffee-ordering CLI. It also advises choosing between pass@k (succeeds at least once in k tries) and pass^k (succeeds every time) based on what a failure costs the user.",
+   "why": "The pass@k vs pass^k point is the useful part. A payment or a database write needs pass^k-level reliability, while a draft or a search can live with pass@k. That choice should shape both product design and pricing.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "chase-tasks-to-goals",
+   "title": "Harrison Chase: from tasks to goals",
+   "source": "LangChain blog",
+   "date": "2026-11-16",
+   "cat": "people",
+   "url": "https://www.langchain.com/blog/from-tasks-to-goals",
+   "summary": "As agents improve, people are moving from handing them discrete tasks to giving them ongoing goals, where the agent decides what to do and when. Chase lists what that needs: tool permissions, a way to ask humans for clarification from the background, progress signals, wake-up triggers, and memory. The human's role becomes setting direction and reviewing progress.",
+   "why": "This is a checklist for anyone designing a background agent. It also hints at where the hard product problems sit: deciding when the agent should interrupt a human, and how it shows that it is making progress.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "glm-5-4",
+   "title": "Z.ai's GLM-5.4 is its first looped-transformer model, with weights held back for now",
+   "source": "Simon Willison",
+   "date": "2026-11-23",
+   "cat": "labs",
+   "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+   "summary": "A looped transformer runs a block of shared layers several times, getting a deeper network without adding parameters. Z.ai says it will release the weights after safety hardening. For now the model is only available through its Coding Plan subscription.",
+   "why": "Two signals in one release. Architecture experiments are back on the table, not just more scale. And a Chinese lab known for open weights is now holding a release back on safety grounds, which shifts the open-vs-closed debate.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "riemann-claims",
+   "title": "Claims that AI helped prove the Riemann Hypothesis are circulating, still unverified",
+   "source": "Simon Willison",
+   "date": "2026-11-20",
+   "cat": "research",
+   "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
+   "summary": "Willison quoted mathematician Levent Alpöge saying he and Claude found a proof, with Claude doing much of the final work. The same day, a separate human-written draft proof was announced. Neither had been verified at the time of posting. Latent Space's AINews later ran with the headline that math proofs are arriving faster than people can read them.",
+   "why": "Whatever the outcome, the bottleneck is moving from producing results to checking them. That applies to builders too: as agents produce more code, analysis and claims, verification tools and review workflows become the scarce part.",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "astra-sketchbook",
+   "title": "GPT-6.2 Astra identifies the creator of an 1808 sketchbook in about 22 minutes",
+   "source": "Simon Willison",
+   "date": "2026-11-24",
+   "cat": "research",
+   "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
+   "summary": "Historian Mark Humphries reports that GPT-6.2 Astra worked out who made an unattributed sketchbook held at Yale. He expects historians to face a crisis of confidence similar to the one mathematicians are going through.",
+   "why": "Research-agent abilities are spreading well beyond code and math into fields that run on archives and judgment. That opens markets for domain-specific research tools, and it raises the same question as the math claims: who checks the work?",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "token-fraud",
+   "title": "Token fraud: AI apps' free trials are being farmed for free model access",
+   "source": "Simon Willison (via Claire Vo)",
+   "date": "2026-11-20",
+   "cat": "people",
+   "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
+   "summary": "ChatPRD founder Claire Vo describes abusers draining her product's free trial to get model access, and says she is ending free trials. Willison notes the abusers used his pelican-on-a-bicycle prompt to work out which model sat underneath.",
+   "why": "Any AI product with a free tier is effectively reselling tokens, and attackers have noticed. Budget for abuse controls such as rate limits, verification and per-user caps, especially as the same pattern hits agent features that can spend money.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "paper-os-omni",
+   "title": "Paper: OS-Omni benchmarks computer-use agents on long workflows across platforms",
+   "source": "Hugging Face Daily Papers",
+   "date": "2026-11-27",
+   "cat": "research",
+   "url": "https://huggingface.co/papers/2611.34232",
+   "summary": "A new benchmark for general-purpose agents that operate computers, testing long, multi-step workflows across operating systems. It was the most up-voted agent paper on Hugging Face's daily list this week.",
+   "why": "Short single-app tasks are now largely solved in demos. Long cross-app workflows are where computer-use agents still break, and where buyers will judge them.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "paper-db-damage",
+   "title": "Paper: when an AI agent makes a mistake in a database, what decides the damage?",
+   "source": "Hugging Face Daily Papers",
+   "date": "2026-11-27",
+   "cat": "research",
+   "url": "https://huggingface.co/papers/2611.30483",
+   "summary": "The paper studies which factors decide how much harm an agent's database error causes, rather than only how often agents make mistakes.",
+   "why": "This reframes agent safety from \"make the agent perfect\" to \"limit how far a mistake can spread\": scoped credentials, reversible writes, approvals on destructive actions. It is the same idea behind the Codex sandbox and Stripe's approval defaults.",
+   "debates": [
+    "agent-permissions"
+   ]
+  }
+ ]
 }
