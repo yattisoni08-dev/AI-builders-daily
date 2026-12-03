@@ -203,6 +203,30 @@ details.all{margin-top:10px;font-size:14px;color:var(--mute)}details.all summary
 details.all ul{margin:6px 0 0;padding-left:20px}details.all li{margin:0 0 6px;color:var(--body)}
 @media(max-width:700px){.vs.n2,.vs.n3{grid-template-columns:minmax(0,1fr)}.vsmid{justify-self:center}}
 @media(prefers-reduced-motion:reduce){.dot.new::after{animation:none}}
+/* briefing: layered reading */
+.lay{margin:6px 0 4px}
+.lay details{border-top:1px solid var(--pline)}.lay details:last-child{border-bottom:1px solid var(--pline)}
+.lay summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 4px}
+.lay summary::-webkit-details-marker{display:none}
+.lay .num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--body);font-weight:800;font-size:13px;display:grid;place-items:center}
+.lay .k{flex:1;font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:19px;line-height:1.25;letter-spacing:-.01em}
+.lay .chev{flex:none;width:10px;height:10px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);transition:transform .2s}
+.lay details[open] .chev{transform:rotate(-135deg)}
+.lay details[open] .num{background:var(--accent);color:var(--accent-ink)}
+.lay summary:hover .k{color:var(--accent)}
+.lay .tbody{padding:0 4px 16px 44px}
+.lay .tbody p{margin:0 0 10px;color:var(--body);font-size:16.5px;line-height:1.55}
+.lay .tbody p b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.lay .tbody p.so{color:var(--ink)}.lay .tbody p.so b{color:var(--accent)}
+.lhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:20px 0 4px}
+.lhead .bp{margin:0}
+.tgl{min-height:36px;font-size:13px;font-weight:700;border-radius:999px;padding:0 14px;color:var(--body)}
+.topl{display:flex;flex-direction:column;gap:2px;margin-top:6px}
+.topl a{display:block;padding:10px 0;border-bottom:1px solid var(--rule);font-weight:700;font-size:16px;line-height:1.35}
+.topl a .meta{display:block;font-weight:500}
+.rmore{display:inline-block;margin-top:12px;font-weight:700;font-size:15px;color:var(--accent)}
+.rmore:hover{text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.lay .chev{transition:none}}
 /* about */
 .about p,.about li{color:var(--body);max-width:66ch}
 .groups{columns:2 240px;column-gap:28px;margin-top:10px}
@@ -238,8 +262,8 @@ footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
         <article class="lead panel" id="lead"><p class="empty">Loading today's edition…</p></article>
       </div>
       <aside class="rail">
-        <div class="rbox panel"><h3 class="blockh">The latest</h3><ul class="latest" id="latest"></ul></div>
-        <div class="rbox panel"><h3 class="blockh">Debates that moved</h3><ul class="dindex" id="moved"></ul></div>
+        <div class="rbox panel"><h3 class="blockh">The latest</h3><ul class="latest" id="latest"></ul><a class="rmore" href="#feed">See all stories in the Feed →</a></div>
+        <div class="rbox panel"><h3 class="blockh">Debates that moved</h3><ul class="dindex" id="moved"></ul><a class="rmore" href="#debates">Read more in Big debates →</a></div>
       </aside>
     </div>
   </section>
@@ -346,21 +370,26 @@ async function loadEdition(date){
 function renderBriefing(){
   const b=cur.briefing||{};
   const paras=(b.paras||[]).map(p=>typeof p==='string'?{k:'',t:p}:p);
-  const [first,...rest]=paras;
+    const split=t=>{const p=String(t||'').split(/(?<=[.!?])\s+(?=[A-Z])/);return p.length>=2?[p[0],p.slice(1).join(' ')]:[String(t||''),'']};
+  const byId0=Object.fromEntries(cur.items.map(x=>[x.id,x]));
+  const topS=(b.top||[]).map(id=>byId0[id]).filter(Boolean);
+  const mins=Math.max(1,Math.round(paras.map(p=>(p.k||'')+' '+(p.t||'')).join(' ').split(/\s+/).length/200));
   $('#lead').innerHTML=`<span class="label">Catch up quick</span>
    <h2 class="hl">${esc(b.headline)}</h2>
-   <div class="meta">${esc(cur.window||'')} · ${cur.items.length} stories</div>
-   ${first?`<p class="first"><strong>${esc(first.k)}</strong> ${esc(first.t)}</p>`:''}
-   ${rest.length?`<p class="bp">The big picture:</p><ul class="sb">${rest.map(p=>`<li><strong>${esc(p.k)}</strong> ${esc(p.t)}</li>`).join('')}</ul>`:''}
+   <div class="meta">${esc(cur.window||'')} · ${cur.items.length} stories · ${mins}-minute read</div>
+   <div class="lhead"><p class="bp">Today in ${paras.length} points</p><button type="button" class="tgl" id="tgl">Expand all</button></div>
+   <div class="lay">${paras.map((p,i)=>{const [a,w]=split(p.t);return `<details${i===0?' open':''}><summary><span class="num">${i+1}</span><span class="k">${esc(p.k||('Point '+(i+1)))}</span><span class="chev" aria-hidden="true"></span></summary><div class="tbody"><p><b>What happened</b>${esc(a)}</p>${w?`<p class="so"><b>What it means for you</b>${esc(w)}</p>`:''}</div></details>`}).join('')}</div>
+   ${topS.length?`<p class="bp" style="margin-top:22px">Top stories behind it</p><div class="topl">${topS.map(x=>`<a href="#feed" data-item="${esc(x.id)}"><span class="meta"><span class="cat">${esc(CATS[x.cat]||x.cat)}</span> · ${esc(x.source)}</span>${esc(x.title)}</a>`).join('')}</div>`:''}
    <p class="note">The briefing is an AI-written summary of the day's Feed. Every claim traces back to a linked source.</p>`;
+  const tg=$('#tgl');if(tg)tg.onclick=()=>{const ds=[...document.querySelectorAll('#lead .lay details')],all=ds.every(d=>d.open);ds.forEach(d=>d.open=!all);tg.textContent=all?'Expand all':'Collapse all'};
   const byId=Object.fromEntries(cur.items.map(x=>[x.id,x]));
   const top=(b.top||[]).map(id=>byId[id]).filter(Boolean);
   if($('#top'))$('#top').innerHTML=top.length?top.map(x=>storyHtml(x,true)).join(''):'<p class="empty">No top stories today.</p>';
   const rest2=cur.items.filter(x=>!(b.top||[]).includes(x.id));
   if($('#teas'))$('#teas').innerHTML=rest2.map(x=>`<a href="#feed" data-item="${esc(x.id)}"><span class="meta"><span class="cat">${esc(CATS[x.cat]||x.cat)}</span> · ${esc(x.source)}</span>${esc(x.title)}</a>`).join('');
-  $('#latest').innerHTML=cur.items.slice().sort((a,z)=>String(z.date).localeCompare(String(a.date))).slice(0,8).map(x=>`<li><a href="#feed" data-item="${esc(x.id)}">${esc(x.title)}</a><span class="meta">${esc(fmt(x.date))}</span></li>`).join('');
+  $('#latest').innerHTML=cur.items.slice().sort((a,z)=>String(z.date).localeCompare(String(a.date))).slice(0,3).map(x=>`<li><a href="#feed" data-item="${esc(x.id)}">${esc(x.title)}</a><span class="meta">${esc(fmt(x.date))}</span></li>`).join('');
   const moved=[...new Set(cur.items.flatMap(x=>x.debates||[]))];
-  $('#moved').innerHTML=moved.length?moved.map(id=>`<li><a href="#debates" data-deb="${esc(id)}">${esc(debName(id))}</a></li>`).join(''):'<li class="meta">No debates moved today.</li>';
+  $('#moved').innerHTML=moved.length?moved.map(id=>{const n=cur.items.filter(x=>(x.debates||[]).includes(id)).length;return `<li><a href="#debates" data-deb="${esc(id)}">${esc(debName(id))}</a><span class="meta">${n} related stor${n===1?'y':'ies'} in this edition</span></li>`}).join(''):'<li class="meta">No debates moved today.</li>';
 }
 const COV=[['#1f3a5f','#f4ecdf','#e2b04a'],['#b8452f','#fff4e6','#1d1d1d'],['#e9c46a','#1d1d1d','#b8452f'],['#2f5d50','#f3efe4','#e9c46a'],['#f3efe4','#1d1d1d','#b8452f'],['#14141a','#f5f1e8','#e2b04a'],['#7a8fb3','#ffffff','#1f3a5f'],['#c9d6c2','#1e2f26','#b8452f'],['#d9cbb4','#2b2118','#1f3a5f'],['#5b2a4a','#fbeef5','#e9c46a']];
 const hsh=t=>{let h=2166136261;for(const c of String(t)){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0};
