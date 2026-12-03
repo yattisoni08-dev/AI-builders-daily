@@ -6,28 +6,40 @@
   "headline": "AI agents get their own wallets; US urges encryption upgrades",
   "paras": [
    {
-    "k": "Agents now carry a wallet.",
-    "t": "OpenAI made Dots official worldwide, after reports they would reach Plus (29 Nov), with a wallet that hides card numbers from agent and shop. Buying through a chat agent is becoming normal, though each purchase still waits for your approval."
+    "k": "AI assistants can now shop for you.",
+    "w": "OpenAI has opened its \"Dots\" assistants to ChatGPT Plus users around the world. Dots are AI helpers that keep working on tasks in the background, and they now come with a digital wallet, so they can pay for things without showing your card number to the shop or to the AI. For now the wallet is only available to some US users.",
+    "m": "You can ask an AI to buy something and just tap approve, which is handy, but it is worth checking each purchase before you confirm it.",
+    "t": "OpenAI has opened its \"Dots\" assistants to ChatGPT Plus users around the world. Dots are AI helpers that keep working on tasks in the background, and they now come with a digital wallet, so they can pay for things without showing your card number to the shop or to the AI. For now the wallet is only available to some US users. You can ask an AI to buy something and just tap approve, which is handy, but it is worth checking each purchase before you confirm it."
    },
    {
-    "k": "Agent shopping: fast growth, tiny share.",
-    "t": "After Forter's big holiday agent-order numbers (30 Nov), a closer look puts agents under 1% of sales, while Shopify shows direct tools beat page-clicking agents. Expect agents to get better at checkouts before they change how most people shop."
+    "k": "Shopping by AI is growing, but still small.",
+    "w": "Over the Black Friday and Cyber Monday shopping days, companies reported a big jump in orders placed by AI assistants. A closer look found these orders were still under 1% of online purchases, and one reported test needed 11 failed attempts to buy five gifts. Shopify also showed that giving AI a direct, built-in way to check out works faster and more reliably than having it click through web pages like a person.",
+    "m": "AI shopping should get smoother, but for now most people still do their own buying.",
+    "t": "Over the Black Friday and Cyber Monday shopping days, companies reported a big jump in orders placed by AI assistants. A closer look found these orders were still under 1% of online purchases, and one reported test needed 11 failed attempts to buy five gifts. Shopify also showed that giving AI a direct, built-in way to check out works faster and more reliably than having it click through web pages like a person. AI shopping should get smoother, but for now most people still do their own buying."
    },
    {
-    "k": "Washington reacts to AI code-breaking.",
-    "t": "A day after Cloudflare said Anthropic's lattice results don't break deployed encryption (2 Dec), US agencies called AI's crypto findings no immediate threat but urged post-quantum upgrades now. The locks on your bank and messages will be upgraded sooner."
+    "k": "Governments are worried about AI and encryption.",
+    "w": "Encryption is the scrambling that keeps your bank details and messages private. US security agencies said new AI systems have solved hard maths problems that affect some of it, but that this is not an immediate or widespread danger, and they asked organisations to start moving to newer, stronger encryption. Cloudflare, an internet security company, had also said the encryption in use today is still safe.",
+    "m": "Nothing you use is broken today, but banks and apps are being pushed to upgrade their security behind the scenes.",
+    "t": "Encryption is the scrambling that keeps your bank details and messages private. US security agencies said new AI systems have solved hard maths problems that affect some of it, but that this is not an immediate or widespread danger, and they asked organisations to start moving to newer, stronger encryption. Cloudflare, an internet security company, had also said the encryption in use today is still safe. Nothing you use is broken today, but banks and apps are being pushed to upgrade their security behind the scenes."
    },
    {
-    "k": "Frontier AI moves on-premises.",
-    "t": "AWS will run Claude and OpenAI models in customers' own data centres and added outside guardrails and cost tracking, a day after its per-agent identities and budgets (2 Dec). Banks, hospitals and governments can now use top models without sending data out."
+    "k": "Top AI models can now run inside a company's own building.",
+    "w": "Amazon Web Services, which rents out computing power to many businesses, will now let companies run Anthropic's Claude and OpenAI's models in their own data centres, the buildings full of computers that hold their data. It also added tools that set limits on what AI helpers (programs that carry out tasks on their own) can do, and that show what each one costs.",
+    "m": "Banks, hospitals and government offices that could not send private data to outside services may now be able to use the best AI, so more everyday services could start using it.",
+    "t": "Amazon Web Services, which rents out computing power to many businesses, will now let companies run Anthropic's Claude and OpenAI's models in their own data centres, the buildings full of computers that hold their data. It also added tools that set limits on what AI helpers (programs that carry out tasks on their own) can do, and that show what each one costs. Banks, hospitals and government offices that could not send private data to outside services may now be able to use the best AI, so more everyday services could start using it."
    },
    {
-    "k": "Payments firms build their own agent rails.",
-    "t": "PayU and Ramp each built control layers that make coding agents ask before deciding or route work by cost, while Plaid adapted its transaction model to the UK. Fintech engineers increasingly supervise agents rather than write every line."
+    "k": "Payments companies are building their own AI tools.",
+    "w": "PayU in India built a system where an AI coding assistant must ask an engineer questions before it starts work. Ramp, a financial technology company, built its own tools to pick the cheapest AI model and to test and review the code the AI writes. Plaid also improved how its AI labels UK bank transactions, such as marking which ones are income, fees or loan payments.",
+    "m": "The people who build money apps are learning to supervise AI helpers carefully, which helps keep mistakes away from your money.",
+    "t": "PayU in India built a system where an AI coding assistant must ask an engineer questions before it starts work. Ramp, a financial technology company, built its own tools to pick the cheapest AI model and to test and review the code the AI writes. Plaid also improved how its AI labels UK bank transactions, such as marking which ones are income, fees or loan payments. The people who build money apps are learning to supervise AI helpers carefully, which helps keep mistakes away from your money."
    },
    {
-    "k": "Checking AI is the growth skill.",
-    "t": "Following GitHub's multiple AI reviewers (2 Dec), Google added a citation checker and a new index found open models' refusals collapse under pressure. Anthropic also found intentional use, not hours spent, tracks with wellbeing."
+    "k": "Checking AI's work is getting more important.",
+    "w": "Several teams released ways to test whether AI can be trusted. Google DeepMind added a tool that checks that the sources an AI cites really exist and back up its claims. A new safety index found that open AI models, whose designs anyone can download and change, refused harmful requests much less often once pushed, while paid models from big companies held up better. Anthropic also reported that how people use AI mattered more to their wellbeing than how long they used it.",
+    "m": "As AI writes and decides more, being able to check it matters as much as using it, so treat AI answers as drafts to verify, especially on health, money or legal questions.",
+    "t": "Several teams released ways to test whether AI can be trusted. Google DeepMind added a tool that checks that the sources an AI cites really exist and back up its claims. A new safety index found that open AI models, whose designs anyone can download and change, refused harmful requests much less often once pushed, while paid models from big companies held up better. Anthropic also reported that how people use AI mattered more to their wellbeing than how long they used it. As AI writes and decides more, being able to check it matters as much as using it, so treat AI answers as drafts to verify, especially on health, money or legal questions."
    }
   ],
   "top": [

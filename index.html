@@ -376,7 +376,7 @@ function renderBriefing(){
    <h2 class="hl">${esc(b.headline)}</h2>
    <div class="meta">${esc(cur.window||'')} · ${cur.items.length} stories · ${mins}-minute read</div>
    <div class="lhead"><p class="bp">Today in ${paras.length} points</p><button type="button" class="tgl" id="tgl">Expand all</button></div>
-   <div class="lay">${paras.map((p,i)=>{const [a,w]=split(p.t);return `<details${i===0?' open':''}><summary><span class="num">${i+1}</span><span class="k">${esc(p.k||('Point '+(i+1)))}</span><span class="chev" aria-hidden="true"></span></summary><div class="tbody"><p><b>What happened</b>${esc(a)}</p>${w?`<p class="so"><b>What it means for you</b>${esc(w)}</p>`:''}</div></details>`}).join('')}</div>
+   <div class="lay">${paras.map((p,i)=>{const [a,w]=(p.w)?[p.w,p.m||'']:split(p.t);return `<details${i===0?' open':''}><summary><span class="num">${i+1}</span><span class="k">${esc(p.k||('Point '+(i+1)))}</span><span class="chev" aria-hidden="true"></span></summary><div class="tbody"><p><b>What happened</b>${esc(a)}</p>${w?`<p class="so"><b>What it means for you</b>${esc(w)}</p>`:''}</div></details>`}).join('')}</div>
    <p class="note">The briefing is an AI-written summary of the day's Feed. Every claim traces back to a linked source.</p>`;
   const tg=$('#tgl');if(tg)tg.onclick=()=>{const ds=[...document.querySelectorAll('#lead .lay details')],all=ds.every(d=>d.open);ds.forEach(d=>d.open=!all);tg.textContent=all?'Expand all':'Collapse all'};
   const byId=Object.fromEntries(cur.items.map(x=>[x.id,x]));
