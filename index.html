@@ -228,6 +228,15 @@ details.all ul{margin:6px 0 0;padding-left:20px}details.all li{margin:0 0 6px;co
 .rmore{display:inline-block;margin-top:12px;font-weight:700;font-size:15px;color:var(--accent)}
 .rmore:hover{text-decoration:underline}
 @media(prefers-reduced-motion:reduce){.lay .chev{transition:none}}
+/* about the maker */
+.maker h3{margin:0 0 2px;font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:24px;letter-spacing:-.01em}
+.maker .role{margin:0 0 12px;font-size:14px;color:var(--mute)}
+.maker p{margin:0 0 10px;font-size:15px;line-height:1.55;color:var(--body)}
+.maker .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.maker .links a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;background:var(--field);border:1px solid var(--pline);font-weight:700;font-size:14px;color:var(--ink)}
+.maker .links a:hover{border-color:var(--accent);color:var(--accent)}
+.maker .mail{display:block;margin-top:10px;font-size:14px;overflow-wrap:anywhere}
+.maker .mail a{color:var(--accent);font-weight:700}
 /* about */
 .about p,.about li{color:var(--body);max-width:66ch}
 .groups{columns:2 240px;column-gap:28px;margin-top:10px}
@@ -311,7 +320,20 @@ footer nav a{margin-right:16px;font-weight:600;color:var(--body)}
         <p class="bp">Read with care:</p>
         <p>This is AI-written and can get things wrong. When it matters, read the original. Claims flagged as unverified are reported as claims, not facts.</p>
       </div>
-      <aside class="rail"><div class="rbox panel pitch"><h4>Every item links to its source</h4><p>So you can always read in depth.</p></div></aside>
+      <aside class="rail">
+        <div class="rbox panel maker">
+          <span class="label">About the maker</span>
+          <h3>Yatti Soni</h3>
+          <p class="role">Social media strategy at Paytm Money · former startup and VC journalist</p>
+          <p>I work at the intersection of content, markets and storytelling. At Paytm Money, I lead social media strategy, working with creators, analysts and product teams to make conversations around investing feel accessible.</p>
+          <p>Before marketing, I spent four years in newsrooms covering the startup and VC ecosystem at The Hindu BusinessLine and Inc42. The habit of asking better questions, digging for the story beneath the surface and writing with clarity has stayed with me across roles.</p>
+          <p>I have also led content and communication at PrivateCircle, and began my career through the Ideosync UNESCO India Fellowship with the Centre for Social Justice, where I learned to think about narratives with empathy and context.</p>
+          <p><strong>Why this site:</strong> I am experimenting with AI right now, and AI Builders Daily is one of those experiments. I share what I learn on my social media, so follow along if you are curious about how AI can fit into content and storytelling work.</p>
+          <div class="links" id="mlinks"></div>
+          <span class="mail">Email: <a href="mailto:yatti.soni08@gmail.com">yatti.soni08@gmail.com</a></span>
+        </div>
+        <div class="rbox panel pitch"><h4>Every item links to its source</h4><p>So you can always read in depth.</p></div>
+      </aside>
     </div>
   </section>
 </main>
@@ -481,6 +503,8 @@ $('#ed').addEventListener('change',e=>loadEdition(e.target.value));
 $('#prev').addEventListener('click',()=>{const i=idx.editions.findIndex(e=>e.date===cur.date);if(idx.editions[i+1])loadEdition(idx.editions[i+1].date)});
 $('#next').addEventListener('click',()=>{const i=idx.editions.findIndex(e=>e.date===cur.date);if(i>0)loadEdition(idx.editions[i-1].date)});
 window.addEventListener('hashchange',route);
+const MAKER={linkedin:'',x:''};
+(function(){const el=document.getElementById('mlinks');if(!el)return;const L=[['LinkedIn',MAKER.linkedin],['X',MAKER.x]].filter(l=>/^https:\/\//.test(l[1]));el.innerHTML=L.map(l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener">Follow on ${l[0]} ↗</a>`).join('');if(!L.length)el.hidden=true})();
 route();
 (async()=>{
   try{
