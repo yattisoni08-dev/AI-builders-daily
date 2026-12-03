@@ -324,6 +324,29 @@ nav.sec a,.lay .num,.cbtn[aria-pressed=true],.seg button[aria-pressed=true],.mak
 
 
 
+/* debates full width */
+#v-debates .cols{grid-template-columns:minmax(0,1fr)}
+#v-debates .deb .dek{max-width:none}
+/* page headings smaller */
+main h2.hl{font-size:clamp(28px,calc(5.2vw - 10px),66px)!important}
+main .lead h2.hl{font-size:clamp(28px,calc(4.8vw - 10px),56px)!important}
+.deb h3.hl{font-size:clamp(20px,calc(3.6vw - 10px),40px)!important}
+.brand h1.hl{font-size:clamp(23px,calc(4vw - 5px),35px)!important}
+.blockh{font-size:21px!important}
+.maker h3{font-size:19px!important}
+.lay .k{font-size:19px!important;font-weight:500!important}
+.pitch h4{font-size:15px!important}
+.story h3.hl,.rtext h3.hl{font-size:clamp(17px,calc(2.4vw - 5px),22px)!important}
+.rbook .face .ttl{font-size:19px!important}
+.camp b{font-size:14px!important}
+/* briefing: main card and side cards end on the same line */
+#v-briefing .cols{align-items:stretch}
+#v-briefing .cols>div{display:flex;flex-direction:column}
+#v-briefing .cols>div>.lead{flex:1}
+#v-briefing .rail{display:flex;flex-direction:column}
+#v-briefing .rail .rbox:last-child{flex:1;margin-bottom:0;display:flex;flex-direction:column}
+#v-briefing .rail .rbox:last-child .rmore{margin-top:auto;padding-top:12px}
+@media(max-width:900px){#v-briefing .cols{align-items:start}#v-briefing .rail .rbox:last-child{flex:none}}
 </style>
 </head>
 <body>
