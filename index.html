@@ -171,6 +171,38 @@ dialog#reader::backdrop{background:rgba(40,30,20,.45)}
 .dindex{list-style:none;margin:0;padding:0}
 .dindex li{padding:10px 0;border-bottom:1px solid var(--rule);font-weight:600;font-size:15px}
 .dindex .meta{display:block;font-weight:500}
+/* debates: versus cards + timeline */
+.vs{display:grid;gap:10px;margin:16px 0 6px;align-items:stretch}
+.vs.n2{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.vs.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.vsmid{align-self:center;font-weight:800;font-size:12px;letter-spacing:.08em;color:var(--mute);border:1px solid var(--pline);border-radius:999px;padding:6px 9px;background:var(--field)}
+.camp{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;width:100%;min-height:0;height:auto;text-align:left;font:inherit;color:var(--ink);background:var(--field);border:1px solid var(--pline);border-top:3px solid var(--k);border-radius:12px;padding:12px 14px;cursor:pointer}
+.camp:hover{background:#fff}
+.camp b{display:block;font-family:"Inter Tight",Inter,sans-serif;font-weight:800;font-size:16px;line-height:1.2;color:var(--k);margin-bottom:5px}
+.camp .s{display:block;text-align:left;font-size:14.5px;line-height:1.45;color:var(--body)}
+.camp .more{display:block;margin-top:8px;font-size:12px;font-weight:700;color:var(--mute)}
+.camp .full{display:none;margin-top:8px;font-size:14.5px;line-height:1.45;color:var(--body)}
+.camp.open .full{display:block}.camp.open .more{display:none}
+.camp .full{overflow-wrap:anywhere}.camp .full a{color:var(--k);font-weight:700;display:block;margin-top:3px;white-space:normal}
+.k0{--k:#1c5cff}.k1{--k:#b8452f}.k2{--k:#9a6b00}
+.deb .stand{margin:12px 0 0;color:var(--body)}.deb .stand strong{color:var(--ink)}
+.tlh{margin:18px 0 0;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--mute)}
+.tl{position:relative;height:52px;margin:6px 10px 0}
+.tl .axis{position:absolute;left:0;right:0;top:21px;height:2px;background:var(--pline)}
+.dot{position:absolute;top:12px;width:20px;height:20px;min-height:0;margin-left:-10px;padding:0;border-radius:50%;background:var(--field);border:2px solid #b9a98f;cursor:pointer}
+.dot:hover,.dot.sel{background:var(--ink);border-color:var(--ink)}
+.dot.new{background:var(--accent);border-color:var(--accent)}
+.dot.new.sel{border-color:var(--ink)}
+.dot.new::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:2px solid var(--accent);animation:dp 1.8s ease-out infinite}
+@keyframes dp{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.9);opacity:0}}
+.tl .lbl{position:absolute;top:36px;font-size:12px;color:var(--mute)}
+.pop{margin-top:2px;background:var(--field);border:1px solid var(--pline);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.5;color:var(--body)}
+.pop time{display:block;font-size:12px;font-weight:700;color:var(--mute);margin-bottom:2px}
+.pop .newtag{font-size:11px;font-weight:800;color:var(--accent);margin-right:6px}
+.pop a{color:var(--accent);font-weight:700;white-space:nowrap}
+details.all{margin-top:10px;font-size:14px;color:var(--mute)}details.all summary{cursor:pointer;font-weight:600;min-height:32px}
+details.all ul{margin:6px 0 0;padding-left:20px}details.all li{margin:0 0 6px;color:var(--body)}
+@media(max-width:700px){.vs.n2,.vs.n3{grid-template-columns:minmax(0,1fr)}.vsmid{justify-self:center}}
+@media(prefers-reduced-motion:reduce){.dot.new::after{animation:none}}
 /* about */
 .about p,.about li{color:var(--body);max-width:66ch}
 .groups{columns:2 240px;column-gap:28px;margin-top:10px}
@@ -365,18 +397,25 @@ function renderDebates(){
   const latest=latestDate();
   const fresh=x=>!!latest&&x.added===latest;
   const list=debates.map((d,i)=>({d,i})).sort((a,b)=>String(b.d.added||'').localeCompare(String(a.d.added||''))||a.i-b.i).map(x=>x.d);
+  const dt=s=>new Date(s+'T00:00:00').getTime();
+  const first=s=>{s=String(s||'');const m=s.match(/^.*?[.!?](?=\s|$)/);return m?m[0]:s};
   $('#debs').innerHTML=list.map(d=>{
     const nNew=(d.moves||[]).filter(fresh).length,isNew=fresh(d);
     const badge=isNew?'<span class="badge">New debate</span>':nNew?`<span class="badge upd">${nNew} new point${nNew>1?'s':''}</span>`:'';
-    const moves=(d.moves||[]).slice().sort((a,b)=>(fresh(b)-fresh(a))||String(b.date).localeCompare(String(a.date)));
+    const ms=(d.moves||[]).slice().sort((a,b)=>dt(a.date)-dt(b.date));
+    const lo=ms.length?dt(ms[0].date):0,span=ms.length?Math.max(dt(ms[ms.length-1].date)-lo,1):1;
+    const camps=(d.camps||[]).map((c,i)=>{const f=first(c.position),r=String(c.position||'').slice(f.length).trim();return `<button type="button" class="camp k${i%3}" aria-expanded="false"><b>${esc(c.name)}</b><span class="s">${esc(f)}</span><span class="more">Tap to read more +</span><span class="full">${esc(r)}${(c.people||[]).length?`${r?'<br>':''}Who: ${c.people.map(p=>`<a href="${safeUrl(p.url)}" target="_blank" rel="noopener">${esc(p.name)} ↗</a>`).join(', ')}`:''}</span></button>`});
+    const vs=camps.length===2?camps[0]+'<span class="vsmid">VS</span>'+camps[1]:camps.join('');
+    let fi=-1;ms.forEach((m,i)=>{if(fresh(m))fi=i});if(fi<0)fi=ms.length-1;
+    const dots=ms.map((m,i)=>`<button type="button" class="dot${fresh(m)?' new':''}${i===fi?' sel':''}" data-i="${i}" style="left:${ms.length>1?(dt(m.date)-lo)/span*100:50}%" aria-label="${esc(fmt(m.date))}: ${esc(m.text)}"></button>`).join('');
+    const pop=m=>m?`<time>${esc(fmt(m.date))}</time>${fresh(m)?'<span class="newtag">NEW</span>':''}${esc(m.text)} <a href="${safeUrl(m.url)}" target="_blank" rel="noopener">Source ↗</a>`:'';
     return `<article class="deb panel" id="deb-${esc(d.id)}">
       <div class="meta">${badge}${d.added?'Tracked since '+esc(fmt(d.added)):''}</div>
       <h3 class="hl">${esc(d.title)}</h3><p class="dek">${esc(d.question)}</p>
-      <p style="margin:0 0 6px;color:var(--body)"><strong style="color:var(--ink)">Where it stands:</strong> ${esc(d.status)}</p>
-      <p class="bp">The camps:</p>
-      <ul class="sb">${(d.camps||[]).map(c=>`<li><strong>${esc(c.name)}:</strong> ${esc(c.position)}${(c.people||[]).length?` <span class="ppl">${c.people.map(p=>`<a href="${safeUrl(p.url)}" target="_blank" rel="noopener">${esc(p.name)} ↗</a>`).join(', ')}</span>`:''}</li>`).join('')}</ul>
-      <p class="bp">The latest:</p>
-      <ul class="sb">${moves.map(m=>`<li class="mv${fresh(m)?' fresh':''}"><time>${esc(fmt(m.date))}</time>${fresh(m)?'<span class="newtag">NEW</span>':''}<a href="${safeUrl(m.url)}" target="_blank" rel="noopener">${esc(m.text)}</a></li>`).join('')}</ul>
+      <div class="vs n${camps.length===2?2:3}">${vs}</div>
+      <p class="stand"><strong>Where it stands:</strong> ${esc(d.status)}</p>
+      ${ms.length?`<div class="tlh">HOW IT MOVED · tap a dot</div><div class="tl"><div class="axis"></div>${dots}<span class="lbl" style="left:0">${esc(fmt(ms[0].date))}</span><span class="lbl" style="right:0">${esc(fmt(ms[ms.length-1].date))}</span></div><div class="pop" aria-live="polite">${pop(ms[fi])}</div>
+      <details class="all"><summary>All ${ms.length} moves as a list</summary><ul>${ms.slice().reverse().map(m=>`<li>${esc(fmt(m.date))}${fresh(m)?' · <strong>NEW</strong>':''} · <a href="${safeUrl(m.url)}" target="_blank" rel="noopener">${esc(m.text)}</a></li>`).join('')}</ul></details>`:''}
     </article>`}).join('');
   $('#dlist').innerHTML=list.map(d=>{const n=(d.moves||[]).filter(fresh).length;return `<li><a href="#debates" data-deb="${esc(d.id)}">${esc(d.title)}</a><span class="meta">${fresh(d)?'New debate':n?n+' new point'+(n>1?'s':''):(d.moves||[]).length+' moves'}</span></li>`}).join('');
 }
@@ -386,6 +425,10 @@ function renderSources(s){
 }
 const flashTo=el=>{if(!el)return;el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')};
 document.addEventListener('click',e=>{
+  const cb=e.target.closest('.camp');
+  if(cb&&!e.target.closest('a')){const o=cb.classList.toggle('open');cb.setAttribute('aria-expanded',String(o));return}
+  const dtn=e.target.closest('.dot');
+  if(dtn){const art=dtn.closest('.deb'),db=debates.find(x=>'deb-'+x.id===art.id);if(db){const ms=(db.moves||[]).slice().sort((a,b)=>new Date(a.date)-new Date(b.date)),m=ms[+dtn.dataset.i],latest=latestDate();art.querySelectorAll('.dot').forEach(x=>x.classList.toggle('sel',x===dtn));art.querySelector('.pop').innerHTML=`<time>${esc(fmt(m.date))}</time>${latest&&m.added===latest?'<span class="newtag">NEW</span>':''}${esc(m.text)} <a href="${safeUrl(m.url)}" target="_blank" rel="noopener">Source ↗</a>`}return}
   const d=e.target.closest('[data-deb]');
   if(d){e.preventDefault();if($('#reader').open)$('#reader').close();location.hash='debates';requestAnimationFrame(()=>flashTo(document.getElementById('deb-'+d.dataset.deb)));return}
   const it=e.target.closest('[data-item]');
