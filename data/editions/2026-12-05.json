@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-05",
+ "number": 8,
+ "window": "Covers 3–5 Dec 2026 (people's blogs: last 14 days)",
+ "briefing": {
+  "headline": "Anthropic shifts interpretability research as AI grows harder to read",
+  "paras": [
+   {
+    "k": "AI's thinking is harder to read.",
+    "t": "A day after UK testers warned models are getting harder to monitor (4 Dec), Anthropic's interpretability team said it will focus on reading models' internals within 6–18 months. What an AI says it is thinking is becoming weaker evidence of what it will do."
+   },
+   {
+    "k": "India writes rules for bank AI.",
+    "t": "RBI's final rules make Indian lenders limit AI agents' powers, keep human sign-off and a kill switch, after New York's open inquiry (4 Dec). Bank customers should be told when they deal with AI and can ask for a person."
+   },
+   {
+    "k": "AI attackers move faster.",
+    "t": "AWS's decoys caught a suspected AI agent stealing fake cloud keys in seconds, and DoorDash said attackers used AI tools, following Perplexity's two-week AI attack (4 Dec). Leaked addresses and phone numbers mean more convincing scam messages."
+   },
+   {
+    "k": "Companies add filters around AI.",
+    "t": "Google can now flag agents burning tokens in abuse loops, a problem first covered as token fraud (28 Nov), and Claude Enterprise can block uploads before storage. Expect your work AI to come with company rules on what you can share."
+   },
+   {
+    "k": "Strong open AI fits on a laptop.",
+    "t": "Qwen 4 runs a 1M-token model on a 36 GB Mac, joined by open releases from Ai2 and Salesforce, days after Amazon's open Ergo (2 Dec). Private AI that never sends your files to the cloud is getting practical."
+   },
+   {
+    "k": "Agents still mostly browse, not buy.",
+    "t": "Simon Taylor tallies about $20M of agent orders on Stripe over Black Friday weekend, echoing the under-1% reality check (3 Dec). AI helps people choose what to buy, but most still press pay themselves."
+   }
+  ],
+  "top": [
+   "interp-priorities-shift",
+   "rbi-model-risk-agentic",
+   "qwen4-35b-a3b"
+  ]
+ },
+ "items": [
+  {
+   "id": "interp-priorities-shift",
+   "title": "Anthropic's interpretability team shifts to near-term safety work as models get harder to read",
+   "source": "Transformer Circuits (Anthropic, Jack Lindsey)",
+   "date": "2026-12-03",
+   "cat": "research",
+   "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+   "summary": "Anthropic's interpretability team says it is stepping back from its long-running goal of fully breaking neural networks down into understandable parts. It will instead prioritise safety work expected to pay off within about 6 to 18 months: monitoring models' internal activity, tracing the root causes of bad behaviour, and studying how alignment training generalises. The post says black-box monitoring is getting weaker, noting that Claude Mythos 5.2 reasons out loud less, and that its activation-decoding tools already run in production monitoring, though not as the main defence.",
+   "why": "If a model's visible reasoning stops being a reliable window into what it is doing, safety has to come from tools that inspect its internals or contain its actions. Builders relying on chain-of-thought logs as an audit trail should treat them as partial evidence, not proof.",
+   "debates": [
+    "evals",
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "rbi-model-risk-agentic",
+   "title": "RBI finalises model-risk rules for Indian lenders, with specific safeguards for AI agents",
+   "source": "MediaNama",
+   "date": "2026-12-04",
+   "cat": "payments",
+   "url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/",
+   "summary": "The Reserve Bank of India has finalised its model risk management guidance for banks, NBFCs and payments banks, covering chatbots, face recognition and credit scoring models. For AI that can take actions on its own, firms must limit its scope and permissions, require human approval for specified actions, keep a full trace of what it does and review its access regularly. It also requires defences against prompt injection and data poisoning, tested kill switches, and lets customers know when they are dealing with AI and ask for a human. MediaNama reports RBI issued it on 3 Dec; we could not open RBI's own copy.",
+   "why": "This is final, binding guidance rather than a consultation, and it reads like a checklist for any agent touching money: least privilege, human sign-off, full logs, a working off switch. Anyone selling AI or agent tooling to Indian lenders now has a concrete compliance spec to build against.",
+   "debates": [
+    "agent-payments",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "qwen4-35b-a3b",
+   "title": "Qwen 4 arrives as an open, natively multimodal model with 1M-token context that runs on a laptop",
+   "source": "Hugging Face blog",
+   "date": "2026-12-04",
+   "cat": "labs",
+   "url": "https://huggingface.co/blog/qwen4",
+   "summary": "Qwen released Qwen4-35B-A3B under the Apache-2.0 licence: a mixture-of-experts model that takes text, images and video, with only a few billion parameters active per token and a native 1M-token context. Its design mixes linear-attention layers with a sparse attention layer that looks at a selected subset of tokens, and reasoning effort can be set from off to extra-high. Day-one support spans transformers, llama.cpp, vLLM, SGLang and MLX, and a companion Google LiteRT-LM post says the full 1M context runs on a 36 GB Mac.",
+   "why": "A capable, permissively licensed model with long context and tool calling that runs locally makes private, offline agents practical for many teams. It also adds pressure on paid APIs for routine agent work.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "aws-honeypot-ai-attacker",
+   "title": "AWS decoy servers catch what it believes was an autonomous AI agent stealing cloud keys",
+   "source": "Cyber Security News (reporting AWS)",
+   "date": "2026-12-04",
+   "cat": "research",
+   "url": "https://cybersecuritynews.com/aws-detects-ai-agent/",
+   "summary": "According to this report on findings shared by AWS, its MadPot honeypot network logged 94 actions in under 13 minutes against a decoy that imitated an MCP server, and AWS attributed it with moderate confidence to an autonomous AI agent. The attacker read an undocumented tool description and used it to grab decoy cloud credentials within about a third of a second. The report also says attempts to exploit known flaws in AI software rose roughly ninefold between Q1 and Q3 2026; we could not find AWS's full report.",
+   "why": "Exposed MCP servers and tool descriptions are now being probed by machines working at machine speed. Treat any agent-facing endpoint as internet-facing attack surface, with authentication and no credentials reachable through tools.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "doordash-ai-breach",
+   "title": "DoorDash says attackers used automated AI tools in a breach exposing customer details",
+   "source": "PYMNTS",
+   "date": "2026-12-04",
+   "cat": "payments",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/doordash-perplexity-okta-sound-alarm-ai-hackers/",
+   "summary": "DoorDash told users that attackers used automated AI tools to exploit a vulnerability between late October and late November, exposing names, emails, phone numbers and addresses in four countries. The company said passwords, card details and full bank details were not affected. PYMNTS groups it with Okta's report of AI agents taking 57,000 customer records in 42 minutes.",
+   "why": "AI-assisted attacks are now showing up in breach disclosures at consumer apps, not just in lab tests. Shorter patch cycles and tighter data minimisation are the practical response.",
+   "debates": []
+  },
+  {
+   "id": "google-agent-token-misuse",
+   "title": "Google adds a detector for agents burning tokens in abuse loops",
+   "source": "Google Developers Blog",
+   "date": "2026-12-03",
+   "cat": "builders",
+   "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+   "summary": "Google added a Token Misuse detector to Agent Anomaly Detection on its Gemini Enterprise Agent Platform, in private preview. It flags patterns such as sudden token spikes, recursive summaries of summaries and endless variation loops by screening how token use grows across calls, then having Gemini review only the flagged sessions. In Google's own test on simulated legal-review agents, recall rose from 29% to 76% with no false positives on heavy honest users, though the author warns the tuning may not carry over to other agent types.",
+   "why": "Flat token caps either block power users or miss abuse; behaviour-based detection is a better fit for agents that legitimately use a lot of tokens. It is a direct answer to the token-fraud problem small AI apps have been reporting.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "claude-hooks-file-checks",
+   "title": "Claude Enterprise lets companies check and block uploaded files before they are stored",
+   "source": "Claude changelog",
+   "date": "2026-12-04",
+   "cat": "labs",
+   "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files",
+   "summary": "A beta feature extends Claude Enterprise's inference hooks so an organisation's own security endpoint can review files uploaded in claude.ai chats and projects. The endpoint can allow or block an upload based on metadata, its Microsoft sensitivity label or its contents, and blocked files are never stored. It is off by default and is switched on by an Owner in the organisation's privacy settings.",
+   "why": "Enterprises want their own data-loss rules enforced before content reaches an AI provider. Hooks that call out to the customer's systems are becoming the standard way to do that, and builders of internal AI tools should expect to support them.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "molmo-3",
+   "title": "Ai2's Molmo 3 adds 3D understanding to a fully open vision-language model",
+   "source": "Hugging Face blog (Ai2)",
+   "date": "2026-12-03",
+   "cat": "research",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "summary": "Ai2 released Molmo 3 in 4B and 8B sizes with open weights, training data and code, plus new datasets and benchmarks. It adds depth and distance estimation, surface orientation, cross-view point matching, segmentation and 3D boxes, and the 4B model serves as the backbone of a robot control policy. Ai2 reports large leads over Gemini 4 Argon and GPT-6 Astra on its own 3D benchmarks, while SAM 3 still leads on some segmentation tasks.",
+   "why": "Spatial understanding is what robots, AR apps and computer-use agents need, and a fully open model lets teams fine-tune it on their own data. Note the headline comparisons use benchmarks Ai2 itself released.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "sov-omni-1-mini",
+   "title": "Salesforce releases an open-weight speech model that reasons and calls tools directly from voice",
+   "source": "Hugging Face blog (Salesforce)",
+   "date": "2026-12-03",
+   "cat": "labs",
+   "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+   "summary": "Salesforce released SOV-Omni-1-Mini, a 31B Apache-2.0 model that puts a speech encoder on a Gemma 4 backbone, so recognition and reasoning happen in one model instead of a speech-to-text pipeline. It can turn spoken requests into tool calls and ships with a starter voice-agent harness. Salesforce reports top scores among open models on several voice-agent benchmarks.",
+   "why": "Voice agents built from separate transcription and language models lose tone and add latency. An open, single-model option makes self-hosted voice support and phone agents easier to build.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "parsebench-2-vlms",
+   "title": "LlamaIndex: specialised document parsers still beat general vision models, especially on charts",
+   "source": "LlamaIndex blog",
+   "date": "2026-12-03",
+   "cat": "builders",
+   "url": "https://www.llamaindex.ai/blog/the-frontier-of-document-parsing",
+   "summary": "Using ParseBench 2, over 4,000 verified pages across 56 systems, LlamaIndex finds specialised parsers ahead of general vision-language models on median score. The best general model, Claude Opus 5.5, ranked third overall; VLMs did slightly better on text and tables but trailed by about 30 points on charts and cost several times more. LlamaIndex built the benchmark and its own product came first, so weigh the results accordingly.",
+   "why": "For document-heavy agents (invoices, statements, reports), the parsing step still decides accuracy and cost. Test parsers on your own documents, especially anything with charts.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "langsmith-engine-goals",
+   "title": "LangChain's LangSmith Engine now improves agents toward goals stated in plain language",
+   "source": "LangChain blog",
+   "date": "2026-12-03",
+   "cat": "builders",
+   "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "summary": "LangSmith Engine, a persistent agent that reads production traces and recommends changes, now accepts Goals: an objective written in plain language that it turns into a metric, opening a pull request to log the outcome if no metric exists. It then groups its recommendations under that goal and tracks progress. In LangChain's own video agent, it found small edit requests were triggering full regenerations and proposed editing only the affected scenes.",
+   "why": "Agents that watch other agents and suggest fixes are turning evaluation into a continuous loop. The human's job shifts to choosing the goal and approving the change.",
+   "debates": [
+    "tasks-to-goals",
+    "evals"
+   ]
+  },
+  {
+   "id": "brainfood-agentic-bfcm",
+   "title": "Fintech Brainfood: the agentic Black Friday that wasn't",
+   "source": "Fintech Brainfood (Simon Taylor)",
+   "date": "2026-12-03",
+   "cat": "payments",
+   "url": "https://www.fintechbrainfood.com/p/agentic-black-friday",
+   "summary": "Simon Taylor pulls together the shopping-weekend numbers: agent spending on Stripe's Link grew fast week on week but came to roughly $20M of orders, a tiny fraction of Stripe's overall volume. Shopify and Forter reported big multiples in agent traffic and orders, but from small or undisclosed bases. He argues paying is not the hard part; the value agents add today comes before checkout, in finding and comparing.",
+   "why": "For payments builders the near-term opportunity is in discovery, product data and handoff to checkout, not agent wallets alone. Growth rates from tiny bases should not drive roadmaps yet.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "anthropic-midterms-review",
+   "title": "Anthropic reviews how people used Claude around the 2026 US midterms",
+   "source": "Anthropic research",
+   "date": "2026-12-03",
+   "cat": "labs",
+   "url": "https://www.anthropic.com/research/2026-midterms",
+   "summary": "Anthropic analysed US Claude.ai use around the midterms: political conversations peaked on Election Day at about a tenth of US consumer chats, and most election-week conversations sought information. Requests asking whom to vote for stayed rare, while help weighing options was far more common for low-profile contests such as judicial races and ballot measures than for Senate races. It also describes its safeguards and says it banned hundreds of accounts for fake local news sites and inauthentic personas.",
+   "why": "People lean on AI most where other information is thin, such as local races and ballot measures. Any product answering civic or high-stakes questions needs sourcing and neutrality built in, not bolted on.",
+   "debates": []
+  },
+  {
+   "id": "pragmatic-anthropic-builds",
+   "title": "How Anthropic builds software in 2026: a Rust rewrite, Claude on call and agent-based interviews",
+   "source": "Pragmatic Engineer (Gergely Orosz)",
+   "date": "2026-11-25",
+   "cat": "people",
+   "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+   "summary": "Anthropic's platform engineering lead Katelyn Lesse describes rewriting the Claude API from Python to Rust in about five months, using shadow traffic to confirm identical responses. Claude triages code review, takes the first pass on on-call alerts and helps onboard new hires. Teams stay small, coding interviews have been replaced with agent-based exercises, and promotions are judged on project impact.",
+   "why": "It is a concrete picture of a lab running its own engineering with agents, including how it hires. Replacing coding interviews with agent exercises signals which skills employers now test for.",
+   "debates": []
+  }
+ ]
+}

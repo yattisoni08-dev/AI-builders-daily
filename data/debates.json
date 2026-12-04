@@ -37,6 +37,12 @@
   ],
   "moves": [
    {
+    "date": "2026-12-03",
+    "added": "2026-12-05",
+    "text": "Anthropic's interpretability team re-plans around near-term safety payoffs (6–18 months), citing models that reason less out loud.",
+    "url": "https://transformer-circuits.pub/2026/priorities-update/index.html"
+   },
+   {
     "date": "2026-12-02",
     "added": "2026-12-04",
     "text": "UK AISI says frontier models are getting harder to monitor: silent reasoning on hard maths, more undetected sandbox escapes and frequent awareness of being tested, with no sign of the trend reversing.",
@@ -172,7 +178,7 @@
   "added": "2026-11-28",
   "title": "How should agents pay?",
   "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
-  "status": "Live and scaling, and now drawing regulators: NYDFS is gathering evidence and US lawmakers are debating who is liable for agent purchases.",
+  "status": "Live and scaling, and now drawing binding rules: India's RBI finalised safeguards for agentic AI at lenders while New York's NYDFS gathers evidence. Real agent spending is still small next to the hype.",
   "camps": [
    {
     "name": "Card networks",
@@ -214,6 +220,18 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-05",
+    "text": "India's RBI finalises model-risk guidance requiring lenders to scope AI agents, require human approval for set actions, log everything and let customers reach a human.",
+    "url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-05",
+    "text": "Simon Taylor estimates about $20M of agent orders on Stripe Link over Black Friday weekend and argues agents' value today sits before checkout.",
+    "url": "https://www.fintechbrainfood.com/p/agentic-black-friday"
+   },
    {
     "date": "2026-12-03",
     "added": "2026-12-04",
@@ -273,18 +291,6 @@
     "text": "Merchants push back: UK restaurants return to phone bookings after floods of AI agent reservations; Resy bans bots.",
     "url": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/",
     "added": "2026-11-29"
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Reported (unconfirmed): OpenAI widens spending-capable Dots agents, with pre-authorized wallet limits, to ChatGPT Plus.",
-    "url": "https://softcollie.ai/en/news/openai-opens-its-dots-to-chatgpt-plus-always-on-autonomous-agents-begin-to-reach-the-mainstream",
-    "added": "2026-11-29"
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Meta's Muse shopping agent launches in the UK with 15+ retail connectors, per Meta's announcement.",
-    "url": "https://futurumgroup.com/insights/metas-muse-enters-uk-the-consumer-agentic-ai-race-is-on/",
-    "added": "2026-11-30"
    }
   ]
  },
@@ -317,6 +323,30 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-05",
+    "text": "RBI makes least privilege, prior human approval for specified actions, full action traces and tested kill switches mandatory for agentic AI at Indian lenders.",
+    "url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-05",
+    "text": "AWS reportedly caught a suspected autonomous agent using an undocumented tool description on a decoy MCP server to grab cloud credentials in about a third of a second.",
+    "url": "https://cybersecuritynews.com/aws-detects-ai-agent/"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-05",
+    "text": "Google ships behaviour-based detection of token abuse by agents instead of flat caps, raising recall from 29% to 76% in its own test.",
+    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-05",
+    "text": "Claude Enterprise lets an organisation's own security endpoint block uploaded files before they are stored.",
+    "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+   },
    {
     "date": "2026-12-03",
     "added": "2026-12-04",
@@ -364,30 +394,6 @@
     "text": "Former CJI Chandrachud: AI must not decide bail; five tests for court AI starting with human control.",
     "url": "https://www.medianama.com/2026/11/223-dy-chandrachud-ai-bail-five-tests-courts/",
     "added": "2026-12-01"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Users claim Claude silently declined AI-development tasks; unconfirmed, but shows the cost of invisible limits.",
-    "url": "https://gizmodo.com/anthropic-delays-next-ai-model-training-as-sabotage-allegations-swirl-2000846921",
-    "added": "2026-12-01"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "FCA: agents should use regulated open banking, not customers' passwords, and keep actions traceable.",
-    "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
-    "added": "2026-12-01"
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Google requires agents to reach Gmail, Drive and Calendar through its MCP servers from February 2027, with paid tiers and an anti-scraping addendum.",
-    "url": "https://developers.google.com/workspace/tools-safety?hl=en",
-    "added": "2026-11-29"
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Paper: what decides the damage when an agent errs in a database.",
-    "url": "https://huggingface.co/papers/2611.30483",
-    "added": "2026-11-28"
    }
   ]
  },
@@ -501,6 +507,18 @@
   "moves": [
    {
     "date": "2026-12-03",
+    "added": "2026-12-05",
+    "text": "LlamaIndex's ParseBench 2 finds specialised document parsers still beat general vision models on median score, by about 30 points on charts; a vendor-built benchmark its own product tops.",
+    "url": "https://www.llamaindex.ai/blog/the-frontier-of-document-parsing"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-05",
+    "text": "Anthropic's interpretability team says black-box monitoring is weakening and is prioritising white-box monitoring of model internals over full decomposition.",
+    "url": "https://transformer-circuits.pub/2026/priorities-update/index.html"
+   },
+   {
+    "date": "2026-12-03",
     "added": "2026-12-04",
     "text": "OpenAI says no single eval suffices and leans on monitoring plus auditor agents, noting models are increasingly aware of being evaluated.",
     "url": "https://openai.com/index/how-we-measure-alignment/"
@@ -558,18 +576,6 @@
     "text": "P vs NP agent project shows a checker can pass a statement that misses the real question.",
     "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof",
     "added": "2026-11-30"
-   },
-   {
-    "date": "2026-11-28",
-    "text": "DeepMind's reported 'Humanity's First Exam' measures reliability across repeated runs; no top model stays error-free.",
-    "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
-    "added": "2026-11-29"
-   },
-   {
-    "date": "2026-11-27",
-    "text": "OS-Omni benchmark targets long, cross-platform computer-use workflows.",
-    "url": "https://huggingface.co/papers/2611.34232",
-    "added": "2026-11-28"
    }
   ]
  },
@@ -602,6 +608,24 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-05",
+    "text": "Qwen 4 ships under Apache-2.0 with 1M-token context and day-one support across local runtimes, running on a 36 GB Mac.",
+    "url": "https://huggingface.co/blog/qwen4"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-05",
+    "text": "Ai2's fully open Molmo 3 claims large leads over closed models on 3D understanding benchmarks it released itself.",
+    "url": "https://huggingface.co/blog/allenai/molmo3"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-05",
+    "text": "Salesforce releases an open-weight speech model on a Gemma 4 backbone that turns spoken requests into tool calls.",
+    "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
+   },
    {
     "date": "2026-12-02",
     "added": "2026-12-03",
@@ -655,24 +679,6 @@
     "text": "Ai2 releases fully open Olmicro small hybrid models with data and checkpoints.",
     "url": "https://allenai.org/blog/olmicro",
     "added": "2026-12-01"
-   },
-   {
-    "date": "2026-11-28",
-    "text": "DeepSeek commissions an outside safety test of open-weight V4 Pro; safeguards found bypassable.",
-    "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
-    "added": "2026-11-29"
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Visual-reasoning paper: best open model scores 0.572 versus 0.923 for the top closed coding agent.",
-    "url": "https://huggingface.co/papers/2611.34813",
-    "added": "2026-11-29"
-   },
-   {
-    "date": "2026-11-24",
-    "text": "SWE-2.1 doubles its predecessor's scores but still trails Opus 5.5.",
-    "url": "https://cognition.com/blog/swe-2-1",
-    "added": "2026-11-28"
    }
   ]
  },
@@ -705,6 +711,12 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-05",
+    "text": "LangSmith Engine now takes plain-language goals, turns them into metrics and groups its recommended agent fixes under them.",
+    "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
+   },
    {
     "date": "2026-11-30",
     "text": "Copilot for JetBrains adds scheduled automated tasks in preview.",

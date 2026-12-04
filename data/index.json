@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-04T05:27:00+05:30",
+  "updated": "2026-12-05T05:24:00+05:30",
   "editions": [
+    {
+      "date": "2026-12-05",
+      "number": 8,
+      "headline": "Anthropic shifts interpretability research as AI grows harder to read",
+      "count": 14
+    },
     {
       "date": "2026-12-04",
       "number": 7,
