@@ -4,7 +4,7 @@
   "added": "2026-12-01",
   "title": "Should frontier AI slow down?",
   "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "Live and widening. Both OpenAI and Anthropic now propose capability thresholds and outside testing, while UK testers show cyber capabilities jumping; the split is over industry standards versus law.",
+  "status": "Live and widening. OpenAI and Anthropic both propose thresholds and now publish training-loss trends, but disagree on the yardstick: OpenAI favours loss-based common limits, Anthropic a mix of capability, monitor-evasion and AI-R&D measures.",
   "camps": [
    {
     "name": "Pace the frontier",
@@ -36,6 +36,12 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-05",
+    "text": "Anthropic publishes its pretraining loss trend in reply to OpenAI's loss-based limits proposal, agreeing on transparency but arguing loss misses RL gains, is gameable and should be one of several pacing measures.",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+   },
    {
     "date": "2026-12-03",
     "added": "2026-12-05",
@@ -324,6 +330,12 @@
   ],
   "moves": [
    {
+    "date": "2026-12-02",
+    "added": "2026-12-05",
+    "text": "Bengio, Metger and Baum argue reward optimisation with imperfect monitors favours undetected violations, and call for an explicit authorisation controller separate from the model.",
+    "url": "https://www.alphaxiv.org/abs/2612.04113"
+   },
+   {
     "date": "2026-12-04",
     "added": "2026-12-05",
     "text": "RBI makes least privilege, prior human approval for specified actions, full action traces and tested kill switches mandatory for agentic AI at Indian lenders.",
@@ -388,12 +400,6 @@
     "added": "2026-12-03",
     "text": "AWS lets security vendors' guardrails be enforced outside the agent's code, where the agent cannot bypass them.",
     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Former CJI Chandrachud: AI must not decide bail; five tests for court AI starting with human control.",
-    "url": "https://www.medianama.com/2026/11/223-dy-chandrachud-ai-bail-five-tests-courts/",
-    "added": "2026-12-01"
    }
   ]
  },
@@ -506,6 +512,12 @@
   ],
   "moves": [
    {
+    "date": "2026-12-04",
+    "added": "2026-12-05",
+    "text": "Anthropic argues a single training metric can't measure capability and proposes combining capability indices, monitor-evasion tests and AI-R&D speed-up measures, audited by embedded evaluators.",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+   },
+   {
     "date": "2026-12-03",
     "added": "2026-12-05",
     "text": "LlamaIndex's ParseBench 2 finds specialised document parsers still beat general vision models on median score, by about 30 points on charts; a vendor-built benchmark its own product tops.",
@@ -570,12 +582,6 @@
     "text": "NVIDIA lifts a computer-use agent from 50% to 85% on held-out tasks with verifier-based RL.",
     "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
     "added": "2026-12-01"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "P vs NP agent project shows a checker can pass a statement that misses the real question.",
-    "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof",
-    "added": "2026-11-30"
    }
   ]
  },

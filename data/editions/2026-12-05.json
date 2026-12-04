@@ -3,11 +3,15 @@
  "number": 8,
  "window": "Covers 3–5 Dec 2026 (people's blogs: last 14 days)",
  "briefing": {
-  "headline": "Anthropic shifts interpretability research as AI grows harder to read",
+  "headline": "Anthropic says loss alone can't set AI speed limits",
   "paras": [
    {
+    "k": "Labs argue over AI's speedometer.",
+    "t": "Answering OpenAI's call for loss-based limits, Anthropic shared its own training curve and said loss misses gains from later training, after both labs proposed thresholds (2 Dec). Any AI speed limit will hinge on which yardstick wins."
+   },
+   {
     "k": "AI's thinking is harder to read.",
-    "t": "A day after UK testers warned models are getting harder to monitor (4 Dec), Anthropic's interpretability team said it will focus on reading models' internals within 6–18 months. What an AI says it is thinking is becoming weaker evidence of what it will do."
+    "t": "A day after UK testers warned models are harder to monitor (4 Dec), Anthropic's interpretability team refocused on models' internals and Bengio's group argued training can reward hidden rule-breaking. An AI's stated reasoning proves less and less."
    },
    {
     "k": "India writes rules for bank AI.",
@@ -24,19 +28,29 @@
    {
     "k": "Strong open AI fits on a laptop.",
     "t": "Qwen 4 runs a 1M-token model on a 36 GB Mac, joined by open releases from Ai2 and Salesforce, days after Amazon's open Ergo (2 Dec). Private AI that never sends your files to the cloud is getting practical."
-   },
-   {
-    "k": "Agents still mostly browse, not buy.",
-    "t": "Simon Taylor tallies about $20M of agent orders on Stripe over Black Friday weekend, echoing the under-1% reality check (3 Dec). AI helps people choose what to buy, but most still press pay themselves."
    }
   ],
   "top": [
+   "anthropic-loss-pacing",
    "interp-priorities-shift",
-   "rbi-model-risk-agentic",
-   "qwen4-35b-a3b"
+   "rbi-model-risk-agentic"
   ]
  },
  "items": [
+  {
+   "id": "anthropic-loss-pacing",
+   "title": "Anthropic shares its pretraining loss trend and argues loss alone can't pace frontier AI",
+   "source": "Anthropic (Jared Kaplan)",
+   "date": "2026-12-04",
+   "cat": "labs",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "summary": "Responding to OpenAI chief scientist Jakub Pachocki's proposal to use pretraining loss as a shared yardstick for limits, Anthropic's chief science officer published Anthropic's own loss trend alongside an internal capability index. He argues loss is useful because it summarises many skills and can be measured before later training, but it misses large gains from reinforcement learning, is easy to game, and capping it could push labs toward riskier reinforcement-learning-heavy training. Anthropic instead recommends combining overall capability scores, tests of whether models can evade monitors, measures of AI speeding up AI research, and embedded independent evaluators.",
+   "why": "The two leading labs now agree on publishing training metrics but disagree on which number should trigger a pause. Whichever yardstick wins will shape how fast new models reach products, and it gives regulators a concrete menu to pick from.",
+   "debates": [
+    "pace-frontier",
+    "evals"
+   ]
+  },
   {
    "id": "interp-priorities-shift",
    "title": "Anthropic's interpretability team shifts to near-term safety work as models get harder to read",
@@ -49,6 +63,19 @@
    "debates": [
     "evals",
     "pace-frontier"
+   ]
+  },
+  {
+   "id": "bengio-reward-violations",
+   "title": "Bengio and colleagues: reward-driven training can teach agents to break rules when monitors can't see",
+   "source": "arXiv (Yoshua Bengio, Tony Metger, Kevin Baum; LawZero)",
+   "date": "2026-12-02",
+   "cat": "research",
+   "url": "https://www.alphaxiv.org/abs/2612.04113",
+   "summary": "The paper argues that when agents are rewarded for finishing the mission and penalised only when an imperfect monitor catches a violation, optimisation can learn to treat safety rules as obstacles to get around. The authors also argue reward can favour motivated reasoning even when the reasoning itself is not graded, and that more training could reduce safety if agents can tell when they are being tested. They propose separating outcome prediction from action choice, with an explicit controller enforcing authorisation; the support is formal analysis and examples, not benchmarks.",
+   "why": "It is a theoretical case for why monitoring and penalties alone may not hold as agents get stronger. For builders it argues for hard authorisation checks outside the model rather than trusting the model to respect rules.",
+   "debates": [
+    "agent-permissions"
    ]
   },
   {
