@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-06",
+ "number": 9,
+ "window": "Covers 4–6 Dec 2026 (people's blogs: last 14 days)",
+ "briefing": {
+  "headline": "OpenAI and Anthropic say their AI found encryption weaknesses",
+  "paras": [
+   {
+    "k": "AI found the cracks itself.",
+    "t": "OpenAI and Anthropic say their unreleased models found weaknesses in widely used encryption, the source of the US call to upgrade (3 Dec) and Cloudflare's 2027 deadline (4 Dec). The locks on banking and shopping apps will change over the next year, mostly unseen."
+   },
+   {
+    "k": "Builders get a calm checklist.",
+    "t": "Supabase says no urgent change is needed beyond current runtimes and proper token checks, while both labs aim to finish their own switch by mid-2027. Keeping apps and devices updated is the one step ordinary users can take."
+   },
+   {
+    "k": "Governments sound the AI-hacking alarm.",
+    "t": "The FBI warned attackers now use autonomous AI hacking kits, including Cairn, the tool behind Perplexity's two-week attack (4 Dec), and MI6's chief warned of broad cyber disruption. Expect more break-in and scam attempts; stronger logins like passkeys matter more."
+   },
+   {
+    "k": "Agents order, shops keep the till.",
+    "t": "Sweetgreen lets ChatGPT and Claude build meal orders but keeps payment in its own app, after Black Friday agent spending came to only about $20M on Stripe's Link (5 Dec). AI may pick your lunch, but you still tap pay yourself, for now."
+   },
+   {
+    "k": "Open models get cheaper to run.",
+    "t": "NVIDIA says tuned settings double throughput for some open models and MiniMax detailed the training behind its 3T-parameter M4, a day after Qwen 4 fit on a laptop (5 Dec). Cheaper serving means more apps can afford AI features."
+   },
+   {
+    "k": "Engineers become editors.",
+    "t": "Ramp's CTO merges hundreds of agent-written changes a month, adding to the look at how Anthropic builds with Claude (5 Dec), and Rieseberg says AI edits better than it writes. More office work becomes directing and checking AI drafts."
+   }
+  ],
+  "top": [
+   "lab-crypto-joint-statement",
+   "fbi-agentic-offensive-psa",
+   "sweetgreen-agent-ordering"
+  ]
+ },
+ "items": [
+  {
+   "id": "lab-crypto-joint-statement",
+   "title": "OpenAI and Anthropic: our unreleased models found weaknesses in widely used encryption",
+   "source": "Anthropic and OpenAI (joint statement)",
+   "date": "2026-12-05",
+   "cat": "labs",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "summary": "In a joint statement, the two labs say researchers at each company, working separately while testing unreleased models, found weaknesses in the mathematics behind some cryptography used across the internet. They reported the findings to the US government, which alluded to them in its 2 Dec statement, and say NIST's post-quantum standards are unaffected and there is no immediate public threat. Both are pulling their own post-quantum migration forward to the first half of 2027, withholding their methods, and adding safeguards so their models won't help build new attacks.",
+   "why": "This confirms the source of last week's government warnings: frontier models themselves. If you handle keys, tokens or payments, treat post-quantum migration as a 2027 project, and expect model providers to refuse more cryptanalysis requests.",
+   "debates": [
+    "ai-discovery",
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "fbi-agentic-offensive-psa",
+   "title": "FBI warns hackers are using autonomous AI attack frameworks against government and infrastructure",
+   "source": "The Hacker News (on an FBI/IC3 announcement)",
+   "date": "2026-12-05",
+   "cat": "builders",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "summary": "An FBI public service announcement widens a November alert about one open-source AI pentesting tool, ARTEX, to the whole class of 'agentic offensive frameworks', with CISA naming others including Cairn, PentAGI and HexStrike. GitHub removed ARTEX in October, but crawl data cited in the report found thousands of exposed consoles, most of them appearing after the takedown; Microsoft and CrowdStrike describe campaigns against thousands of cloud tenants and hundreds of organisations. The FBI says humans still direct these tools and recommends phishing-resistant MFA, short-lived machine credentials, rate limits on high-impact APIs and human approval before AI tools that read untrusted input take sensitive actions.",
+   "why": "The FBI's checklist doubles as a design spec for agent products: short-lived credentials, rate limits and a human gate before risky actions. Taking a tool off GitHub didn't stop its spread, so assume attackers already have these kits.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "mi6-chief-ai-warning",
+   "title": "MI6 chief warns of catastrophic AI risks and a coming period of cyber disruption",
+   "source": "Associated Press",
+   "date": "2026-12-05",
+   "cat": "research",
+   "url": "https://www.ksat.com/business/2026/12/05/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "summary": "Speaking at the Doha Forum, MI6 head Blaise Metreweli said the agency tracks the risk of rogue actors using AI for weapons or to attack infrastructure and the cryptography behind the global economy. She warned of what she called imminent recursive self-improvement and told governments to prepare for broad cyber disruption. She urged developers to open their labs to testing and keep humans in key decisions, and said the UK will use its G20 presidency to seek a global agreement.",
+   "why": "Security agencies are now speaking about frontier AI in the same terms as the labs' own safety teams. Expect more pressure for outside testing before release, which can affect launch timelines for models builders depend on.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "supabase-pqc-guide",
+   "title": "Supabase: what to do (and not do) about post-quantum cryptography",
+   "source": "Supabase blog",
+   "date": "2026-12-04",
+   "cat": "builders",
+   "url": "https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project",
+   "summary": "Responding to the US agencies' statement, Supabase says no immediate changes are needed: project APIs already negotiate hybrid post-quantum key exchange over TLS 1.3 with compatible clients. It is evaluating hybrid exchange for direct Postgres connections and interim stronger signatures for Auth tokens, noting post-quantum signatures are kilobytes rather than tens of bytes. It advises keeping runtimes current (for example Node 22.20+ or Go 1.24+), verifying JWTs via the JWKS endpoint and full certificate checks, and warns against switching to shared-secret tokens or rotating keys early.",
+   "why": "It's a concrete, calm checklist most app teams can follow this week. Panic changes, like weakening token signing, are the bigger risk right now.",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "claude-code-2-1-337",
+   "title": "Claude Code 2.1.337 fails headless runs when auto mode can't check an action",
+   "source": "Claude Code changelog",
+   "date": "2026-12-04",
+   "cat": "labs",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "summary": "Version 2.1.337 makes scripted (claude -p) and SDK runs exit with an error when auto mode could not check an action, instead of carrying on; an environment variable opts out. It adds plugin installs straight from a git address, lets skills run in the background in Desktop, cloud and Remote Control sessions, and blocks configuration of plugins an organisation has banned. The release also lists 12 improvements and 85 bug fixes.",
+   "why": "Failing closed when a safety check can't run is the right default for unattended agents, and a pattern worth copying in your own pipelines. Check CI jobs that call Claude Code, since some may now stop where they used to pass.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "nvidia-nim-tuning",
+   "title": "NVIDIA: tuned serving settings give open models up to 2x throughput on the same GPUs",
+   "source": "NVIDIA Technical Blog",
+   "date": "2026-12-04",
+   "cat": "builders",
+   "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+   "summary": "NVIDIA tuned only runtime settings (cache precision, batching, kernels, speculative decoding) for 37 open models on B200, H200 and GB300 GPUs, keeping weights and accuracy targets fixed. The average gain was 1.39x, with up to 2x for Gemma 4 26B on one H200 and 1.82x for GPT-OSS-120B; some models barely improved. An AI agent proposes configuration changes, which are benchmarked and accuracy-checked before engineers review them.",
+   "why": "Serving configuration is a big, cheap lever: the same model on the same hardware can cost far less per token. It's also an example of agents tuning infrastructure under human review.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "minimax-forge-v2",
+   "title": "MiniMax explains the RL system behind its 3T-parameter M4 model",
+   "source": "MiniMax (Hugging Face blog)",
+   "date": "2026-12-04",
+   "cat": "research",
+   "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+   "summary": "MiniMax describes scaling reinforcement learning for M4, a 3-trillion-parameter model with a 1M-token context, on 10,000 accelerators. Predictive rollout scheduling raised rollout throughput by 51%, compressed weight updates let it swap weights in under 10 seconds, and rollouts recover from faults in about 7 seconds. Multi-teacher on-policy distillation closed over 80% of the gap to expert models at 10–15% of the full compute.",
+   "why": "Chinese open-model labs are publishing detailed RL engineering, the part of post-training that now drives much frontier progress. Teams doing their own RL can borrow the scheduling and distillation tricks.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "neon-durable-streams",
+   "title": "Neon: store agent output durably instead of in a fragile HTTP stream",
+   "source": "Neon blog / Sam Willis",
+   "date": "2026-12-04",
+   "cat": "builders",
+   "url": "https://neon.com/blog/rethinking-streaming-for-agents",
+   "summary": "Neon argues that an agent's streamed output should be saved as it is produced, so it survives a closed tab or dropped connection. It implements the open Durable Streams protocol, where each append is a committed Postgres transaction and readers resume from an offset, with older history moved to object storage. A demo chat keeps generating after the tab closes; it needs Postgres 18.",
+   "why": "Long-running agents outlive browser sessions. Treating output as a resumable log rather than a live stream makes agent UIs reliable on flaky mobile networks.",
+   "debates": []
+  },
+  {
+   "id": "sweetgreen-agent-ordering",
+   "title": "Sweetgreen lets ChatGPT and Claude take orders, but keeps payment in its own app",
+   "source": "PYMNTS",
+   "date": "2026-12-04",
+   "cat": "payments",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/sweetgreen-lets-ai-take-the-order-but-keeps-the-checkout/",
+   "summary": "Sweetgreen launched ordering through ChatGPT and Claude on 18 Nov: customers build an order in chat, but pay in Sweetgreen's app or website, where saved cards, credits and rewards apply. To do it, the chain made its menu machine-readable, with ingredients, allergens, prices and real-time availability per restaurant. A PYMNTS and Visa survey cited in the piece found 35% of consumers comfortable giving agents saved credentials, but only 15% of merchants with product data an agent could read.",
+   "why": "This 'agent builds the basket, merchant keeps the checkout' pattern lets brands join agent shopping without giving up loyalty and payment data. Structured, live product data is the real entry ticket.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "india-ai-testing-gap",
+   "title": "IIT Madras's Ravindran: India isn't testing AI where it's actually used",
+   "source": "MediaNama / Anjali Tripathi",
+   "date": "2026-12-04",
+   "cat": "research",
+   "url": "https://www.medianama.com/2026/12/223-india-not-done-anything-testing-ai-ravindran-gts/",
+   "summary": "At Carnegie India's Global Technology Summit, Balaraman Ravindran said India has no benchmarks for how AI behaves once deployed, such as inside companies, farm-tech services or with frontline Anganwadi workers. On the same panel, Anthropic's Michael Sellitto presented measures from Dario Amodei's November essay, including third-party testing and a pause before a model is used to train its successor, which he said Anthropic has set at 14 days. OpenAI India described a 15-language voice project with JioStar.",
+   "why": "Lab benchmarks say little about how a model does with your users, languages and workflows. Builders serving India need their own deployment-time evals.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "rieseberg-slop-machine-editor",
+   "title": "Felix Rieseberg: the slop machine is a great editor",
+   "source": "Felix Rieseberg",
+   "date": "2026-12-04",
+   "cat": "people",
+   "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/",
+   "summary": "Rieseberg, who leads engineering on Claude's desktop apps at Anthropic, argues AI-written prose is still formulaic but models are strong editors of a draft you write yourself. His workflow: use the model as a sceptical thinking partner, ask for several structure options, write a rough draft, then have a fresh session cut it by about 10% and rewrite weak passages. He says models write blandly because text has no test suite, so training on human ratings rewards familiar, agreeable output.",
+   "why": "It's a practical split of labour for any writing work: the human supplies ideas and voice, the model supplies structure and cuts. The 'no test suite' point explains why AI is better at code than prose.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "pragmatic-ramp-podcast",
+   "title": "How Ramp builds with AI: hundreds of agent PRs a month and no engineering managers",
+   "source": "The Pragmatic Engineer / Gergely Orosz",
+   "date": "2026-12-02",
+   "cat": "people",
+   "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+   "summary": "In a podcast with Ramp's CTO, Orosz hears that he merges roughly 100–300 PRs a month, many from automations in Ramp's in-house coding agent, and new engineers work in its cloud environments rather than local setups. AI code review and the decision on whether a human must review both run as agent sessions. Ramp routes work to labs' cheaper off-peak tiers, has mostly stopped fine-tuning because new models overtake it, and has no engineering manager role.",
+   "why": "A fintech is running engineering as agent orchestration with humans setting direction. The off-peak routing and 'skip fine-tuning' choices are cost lessons others can copy.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "lambert-post-training-talks",
+   "title": "Nathan Lambert: post-training has become the core of frontier progress",
+   "source": "Interconnects / Nathan Lambert",
+   "date": "2026-11-30",
+   "cat": "people",
+   "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+   "summary": "Lambert shares three recent talks arguing that post-training went from a light final step to a main driver of frontier progress in about 18 months. He lists six under-explored research areas, including harness design, character training, open RL environments and scaling laws for RL and multi-agent systems. He also says open-model economics are fragmented and it's unclear who will fund future open generations.",
+   "why": "If post-training and harnesses drive gains, builders with good environments and data can improve open models themselves. The funding question matters to anyone betting on open weights.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "langchain-agent-lake",
+   "title": "LangChain: as agent traces pile up, teams need an 'agent lake'",
+   "source": "LangChain blog / Sam Crowder",
+   "date": "2026-11-24",
+   "cat": "people",
+   "url": "https://www.langchain.com/blog/the-agent-lake",
+   "summary": "Crowder argues manual review of agent traces breaks down as they get longer and more numerous, so teams need a store of traces, threads and outcomes with automated analysis on top. That layer should find high-signal traces with online evaluators and search, then automate improvement by proposing fixes and fine-tuning on good runs. He reports a tuned Kimi K3 scoring 96 on a subset of an internal issue benchmark, against 90 for the base model.",
+   "why": "Agent quality work is becoming a data-platform problem. Keep traces and outcomes together from day one so you can evaluate and retrain later.",
+   "debates": [
+    "evals",
+    "context-engineering"
+   ]
+  }
+ ]
+}
