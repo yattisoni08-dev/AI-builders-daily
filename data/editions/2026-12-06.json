@@ -7,27 +7,27 @@
   "paras": [
    {
     "k": "AI found the cracks itself.",
-    "t": "OpenAI and Anthropic say their unreleased models found weaknesses in widely used encryption, the source of the US call to upgrade (3 Dec) and Cloudflare's 2027 deadline (4 Dec). The locks on banking and shopping apps will change over the next year, mostly unseen."
+    "t": "OpenAI and Anthropic say AI models they are still testing found weaknesses in the math that protects much of the internet's encryption. Both reported this to the US government, which had already flagged the issue in its own statement this week. Both companies are moving their own switch to harder-to-break locks up to the first half of 2027, and neither will publish the methods they used. NIST, the US standards body, says its new encryption standards are unaffected. For ordinary people, the locks on banking and shopping apps will change over the next year, mostly without anyone noticing."
    },
    {
     "k": "Builders get a calm checklist.",
-    "t": "Supabase says no urgent change is needed beyond current runtimes and proper token checks, while both labs aim to finish their own switch by mid-2027. Keeping apps and devices updated is the one step ordinary users can take."
+    "t": "Supabase, a company that runs databases for app developers, says no urgent change is needed for its users right now. It advises keeping software versions current and checking login tokens carefully, and it warns against rushed changes that could weaken security. Most apps can follow that checklist this week. The bigger risk right now is panic-driven changes, not the threat itself."
    },
    {
     "k": "Governments sound the AI-hacking alarm.",
-    "t": "The FBI warned attackers now use autonomous AI hacking kits, including Cairn, the tool behind Perplexity's two-week attack (4 Dec), and MI6's chief warned of broad cyber disruption. Expect more break-in and scam attempts; stronger logins like passkeys matter more."
+    "t": "The FBI warned that attackers now use ready-made AI hacking kits that can run with little human help, and that these tools keep spreading even after being removed from GitHub. Britain's spy chief, Blaise Metreweli of MI6, warned of broad cyber disruption and urged AI developers to open their systems to outside testing. Expect more break-in and scam attempts. Logins that use your phone or fingerprint instead of a password matter more than ever."
    },
    {
     "k": "Agents order, shops keep the till.",
-    "t": "Sweetgreen lets ChatGPT and Claude build meal orders but keeps payment in its own app, after Black Friday agent spending came to only about $20M on Stripe's Link (5 Dec). AI may pick your lunch, but you still tap pay yourself, for now."
+    "t": "Sweetgreen, a restaurant chain, now lets people build an order through ChatGPT or Claude. The customer still pays in Sweetgreen's own app, where saved cards and reward points work. A survey cited in the report found about a third of consumers comfortable letting AI tools use saved payment details, but only a small share of merchants have product data those tools can read easily. For now, AI can pick your lunch, but you still tap to pay yourself."
    },
    {
     "k": "Open models get cheaper to run.",
-    "t": "NVIDIA says tuned settings double throughput for some open models and MiniMax detailed the training behind its 3T-parameter M4, a day after Qwen 4 fit on a laptop (5 Dec). Cheaper serving means more apps can afford AI features."
+    "t": "NVIDIA, the chip maker, says tuning how AI models are served can speed up some open models by up to double, and by about 40% on average. MiniMax, a Chinese AI lab, explained how it trained M4, a very large model with 3 trillion parameters, the settings that define how it behaves. Cheaper running means more apps can afford AI features. Making existing models faster is becoming as important as building new ones."
    },
    {
     "k": "Engineers become editors.",
-    "t": "Ramp's CTO merges hundreds of agent-written changes a month, adding to the look at how Anthropic builds with Claude (5 Dec), and Rieseberg says AI edits better than it writes. More office work becomes directing and checking AI drafts."
+    "t": "Ramp, a company that makes business payment and spending tools, merges roughly 100 to 300 code changes a month, many written by AI agents, according to its CTO. Felix Rieseberg, who leads engineering on Claude's desktop apps at Anthropic, says AI is better at improving a draft than writing one from scratch. In both cases, people spend more time directing and checking AI work than typing it themselves. That shift is coming to office jobs well beyond software."
    }
   ],
   "top": [
