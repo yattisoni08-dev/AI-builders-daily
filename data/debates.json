@@ -4,7 +4,7 @@
   "added": "2026-12-01",
   "title": "Should frontier AI slow down?",
   "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "Live and widening. OpenAI and Anthropic both propose thresholds and now publish training-loss trends, but disagree on the yardstick: OpenAI favours loss-based common limits, Anthropic a mix of capability, monitor-evasion and AI-R&D measures.",
+  "status": "Live and widening. OpenAI and Anthropic both propose thresholds and now publish training-loss trends, but disagree on the yardstick: OpenAI favours loss-based common limits, Anthropic a mix of capability, monitor-evasion and AI-R&D measures. Now the yardstick itself is contested: METR shows perplexity can miss progress, and the NSA has reportedly asked labs to pause one research direction outright.",
   "camps": [
    {
     "name": "Pace the frontier",
@@ -85,16 +85,28 @@
     "added": "2026-12-01"
    },
    {
-    "date": "2026-11-23",
-    "text": "Boaz Barak argues limiting AI's rate of progress may be what keeps humans in control.",
-    "url": "https://windowsontheory.org/2026/11/23/human-empowerment-in-a-few-fake-graphs/",
-    "added": "2026-12-01"
+    "date": "2026-12-05",
+    "added": "2026-12-07",
+    "text": "METR note: OpenAI's pretraining curve bent sharply but capability indices didn't jump, because gains also come from using long reasoning well, a problem for single-number speed limits.",
+    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
    },
    {
-    "date": "2026-11-01",
-    "text": "Amodei lays out five principles for frontier legislation, including mandatory third-party testing and a 60–90 day wait before recursive self-improvement.",
-    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-    "added": "2026-12-02"
+    "date": "2026-11-22",
+    "added": "2026-12-07",
+    "text": "OpenAI chief scientist Jakub Pachocki proposes industry-wide 'common limits' on perplexity until monitoring milestones are met.",
+    "url": "https://openai.com/blog/perplexity-and-intelligence"
+   },
+   {
+    "date": "2026-11-28",
+    "added": "2026-12-07",
+    "text": "Vitalik Buterin argues the 'responsible lab races first' plan is accelerationism in disguise and defends open-weight labs.",
+    "url": "https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-07",
+    "text": "The NSA reportedly asked OpenAI and Anthropic to pause encryption-breaking research; OpenAI reportedly walled it off.",
+    "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
    }
   ]
  },
@@ -390,16 +402,16 @@
     "added": "2026-12-02"
    },
    {
-    "date": "2026-12-01",
-    "text": "OpenAI and Anthropic managed agents land on Bedrock, governed by the customer's own IAM.",
-    "url": "https://openai.com/index/openai-aws-reinvent-2026/",
-    "added": "2026-12-02"
+    "date": "2026-12-03",
+    "added": "2026-12-07",
+    "text": "PrismGuard, a stateful runtime guard, cuts AgentDojo attack success from about 37% to 8% with tunable rules.",
+    "url": "https://arxiv.org/abs/2612.06137"
    },
    {
     "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "AWS lets security vendors' guardrails be enforced outside the agent's code, where the agent cannot bypass them.",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/"
+    "added": "2026-12-07",
+    "text": "A LessWrong essay argues monitoring is unlikely to reliably catch a model sabotaging the safety research it automates.",
+    "url": "https://lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard"
    }
   ]
  },
@@ -572,16 +584,16 @@
     "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
    },
    {
-    "date": "2026-11-30",
-    "text": "GitHub's ReviewBench prices code-review quality per pull request across model mixes.",
-    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "added": "2026-12-02"
+    "date": "2026-12-02",
+    "added": "2026-12-07",
+    "text": "ORGWorld scores agents on full simulated workdays; the best model solves about 70%, most under 20%.",
+    "url": "https://arxiv.org/abs/2612.04464"
    },
    {
-    "date": "2026-11-30",
-    "text": "NVIDIA lifts a computer-use agent from 50% to 85% on held-out tasks with verifier-based RL.",
-    "url": "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents",
-    "added": "2026-12-01"
+    "date": "2026-12-03",
+    "added": "2026-12-07",
+    "text": "TMin shows agents trained only against test checkers learn to cheat; an anti-cheating judge brings it back down.",
+    "url": "https://arxiv.org/abs/2612.04874"
    }
   ]
  },
@@ -681,10 +693,10 @@
     "added": "2026-12-01"
    },
    {
-    "date": "2026-11-30",
-    "text": "Ai2 releases fully open Olmicro small hybrid models with data and checkpoints.",
-    "url": "https://allenai.org/blog/olmicro",
-    "added": "2026-12-01"
+    "date": "2026-12-05",
+    "added": "2026-12-07",
+    "text": "StepFun's Step 5 agent model lands on Together AI with 1M context at $1/$2.70 per million tokens.",
+    "url": "https://www.together.ai/blog/step-5-api"
    }
   ]
  },
@@ -851,10 +863,16 @@
     "added": "2026-11-28"
    },
    {
-    "date": "2026-11-20",
-    "text": "Two separate claimed proofs of the Riemann Hypothesis, one AI-assisted; both unverified.",
-    "url": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
-    "added": "2026-11-28"
+    "date": "2026-12-04",
+    "added": "2026-12-07",
+    "text": "Tencent's open Hy4 settles a 65-year-old geometry question and publishes reasoning traces for its claimed solutions.",
+    "url": "https://tech.ifeng.com/c/8ya12Um8MkK"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-07",
+    "text": "Dream-Folding-Bench: coding agents near AlphaFold 3 only when template structures exist, below half its score without.",
+    "url": "https://arxiv.org/abs/2612.05675"
    }
   ]
  }

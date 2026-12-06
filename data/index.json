@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-06T05:28:15+05:30",
+  "updated": "2026-12-07T05:26:05+05:30",
   "editions": [
+    {
+      "date": "2026-12-07",
+      "number": 10,
+      "headline": "US spy agency reportedly asked AI labs to halt code-breaking",
+      "count": 14
+    },
     {
       "date": "2026-12-06",
       "number": 9,
