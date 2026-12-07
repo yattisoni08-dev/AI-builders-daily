@@ -7,7 +7,7 @@
   "paras": [
    {
     "k": "A spy agency taps the brakes.",
-    "t": "The US National Security Agency reportedly asked OpenAI and Anthropic to pause AI research that could break encryption, the locks that protect bank logins and messages. It adds to the labs' own statement that their unreleased AI found weaknesses in that math (6 Dec) and the US call for faster security upgrades (3 Dec). OpenAI has reportedly walled off the work. For now, nothing changes for your phone or bank, but governments are starting to decide which problems AI should not be pointed at."
+    "t": "The US National Security Agency reportedly asked OpenAI and Anthropic to pause AI research that could break encryption, the locks that protect bank logins and messages. Later headlines (6 Dec) say it may tighten rules and has at times slowed new AI releases. It adds to the labs' own statement that their AI found weaknesses in that math (6 Dec). Nothing changes for your bank yet, but governments now decide which problems AI should not be pointed at."
    },
    {
     "k": "Labs argue over AI's speedometer.",
@@ -44,7 +44,7 @@
    "date": "2026-12-03",
    "cat": "labs",
    "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817",
-   "summary": "According to The New York Times, as relayed by Gizmodo, the US National Security Agency asked Anthropic and OpenAI in recent weeks to pause cryptography research before it reaches a point that can't be undone, and to keep any future work in small teams that coordinate with the agency. The Information reportedly says OpenAI told its researchers to steer clear of algorithmic problems that could break encryption and walled off that work. Gizmodo adds that earlier rumours of Anthropic 'cracking RSA' were overblown: the finding was a theoretical quantum attack, and RSA-2048 is reportedly not at immediate risk. These are press reports, not statements from the agency or the labs.",
+   "summary": "According to The New York Times, as relayed by Gizmodo, the US National Security Agency asked Anthropic and OpenAI in recent weeks to pause cryptography research before it reaches a point that can't be undone, and to keep any future work in small teams that coordinate with the agency. The Information reportedly says OpenAI told its researchers to steer clear of algorithmic problems that could break encryption and walled off that work. Gizmodo adds that earlier rumours of Anthropic 'cracking RSA' were overblown: the finding was a theoretical quantum attack, and RSA-2048 is reportedly not at immediate risk. These are press reports, not statements from the agency or the labs. Follow-up headlines on 6 Dec go further (based on the headline and search listing only): Reuters reports the NSA is weighing restrictions on AI-powered cryptography work, including security clearances, and asking Google as well; Axios reports the labs told the NSA they could plausibly crack current encryption with enough computing power, and that the agency at times slows new model releases.",
    "why": "Governments are starting to treat some AI research directions as too sensitive to pursue openly, which could shape what labs allow their models to work on. For builders handling payments or keys, the practical message is unchanged: plan the move to post-quantum encryption calmly rather than reacting to rumours.",
    "debates": [
     "ai-discovery",
