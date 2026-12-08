@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-08T05:35:07+05:30",
+  "updated": "2026-12-09T05:24:24+05:30",
   "editions": [
+    {
+      "date": "2026-12-09",
+      "number": 12,
+      "headline": "Anthropic bans using Claude to break encryption",
+      "count": 15
+    },
     {
       "date": "2026-12-08",
       "number": 11,

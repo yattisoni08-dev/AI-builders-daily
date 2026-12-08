@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-09",
+ "number": 12,
+ "window": "Covers 7–9 Dec 2026, plus one early-December essay not yet covered",
+ "briefing": {
+  "headline": "Anthropic bans using Claude to break encryption",
+  "paras": [
+   {
+    "k": "Code-breaking gets fenced off.",
+    "t": "Anthropic, the company behind the Claude chatbot, now forbids using Claude to find new ways to break the codes that protect bank logins, messages and payments. Adding or fixing security in apps is still allowed. This follows its joint warning with OpenAI that their unreleased AI found weak spots in common encryption (6 Dec), the report that a US spy agency asked them to pause such work (7 Dec), and China's MiniMax holding back its AI for the same reason (8 Dec). The locks on your money are being guarded at the source, though some honest maths research may be blocked by mistake."
+   },
+   {
+    "k": "Microsoft asks for brakes in law.",
+    "t": "Microsoft's president asked US lawmakers to pass AI safety rules by mid-2027. He wants the government to test the most powerful AI before release and be able to delay or stop it, a legal ban on companies selling AI built to break encryption, and identity checks on anyone renting huge amounts of computing power. It adds a tech giant's voice to the speed limits OpenAI and Anthropic proposed (2 Dec). If it becomes law, the newest AI could reach people more slowly, but tested first, much like new medicines or aircraft."
+   },
+   {
+    "k": "Free AI catches up at hacking.",
+    "t": "Britain's AI safety testers found that Kimi K3.1 Pro, a free-to-download AI from China's Moonshot, did as well as Anthropic's restricted Mythos 5 at breaking into practice computer networks. It finished a 23-step mock attack in 3 of 10 tries and refused nothing. Neither cracked the hardest test network, which OpenAI's newest AI managed (2 Dec). Since anyone can download it, banks, hospitals and shops can't assume only a few firms have this skill. One hosting firm now runs it with built-in alarms for misuse."
+   },
+   {
+    "k": "AI helpers get ID cards.",
+    "t": "Anthropic, OpenAI, Okta and others backed a shared standard that gives each AI helper its own short-lived pass when it uses another company's software, so one helper can be cut off without affecting others. Database firm Supabase now makes its AI helpers ask before risky steps like deleting data. And QuickBooks, accounting software for small firms, lets Claude sort and reconcile the books, with owners choosing whether it asks first. Like Cursor's shared team helpers (8 Dec), the aim is a clear record of what the AI did and who allowed it."
+   },
+   {
+    "k": "Faster starts, same finish line.",
+    "t": "In a careful trial, Anthropic gave 400 social scientists free AI help that writes computer code and compared them with 560 who didn't get it. They started 14% more projects, but finished papers rose only about 4%, too little to be sure of, and quality didn't change. At software firm Neon, AI helpers worked for a month and people reviewing their work became the bottleneck. Amazon staff also worry AI makes weak plans look polished. For workers, AI speeds up starting work, but checking and finishing it still rests with people."
+   },
+   {
+    "k": "AI working alone now dominates.",
+    "t": "New figures published by payments company Stripe show that AI helpers working on their own now make up about four-fifths of all use on OpenRouter, a service that connects apps to many AI systems, up from a fifth a year ago. The average price paid for AI work fell 84%. Epoch AI and Google also shared new tests of whether AI learns from practice and stays reliable over weeks, extending the push for tougher tests (8 Dec). As AI work gets cheaper and more automatic, checking how it behaves over time matters more."
+   }
+  ],
+  "top": [
+   "anthropic-cryptanalysis-policy",
+   "microsoft-ai-safety-cant-wait",
+   "aisi-kimi-k31-cyber-ranges"
+  ]
+ },
+ "items": [
+  {
+   "id": "anthropic-cryptanalysis-policy",
+   "title": "Anthropic bans using Claude to develop new ways of breaking widely used encryption",
+   "source": "Anthropic (Claude changelog)",
+   "date": "2026-12-08",
+   "cat": "labs",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "summary": "From 8 December, Anthropic's Usage Policy forbids using Claude to create new or improved attacks on widely used cryptography, or to solve the hard maths problems that such cryptography depends on, covering both today's algorithms and post-quantum ones. New safeguards enforcing this are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 for every customer, including those in its Cyber Verification Program, and Anthropic expects them to touch fewer than 0.006% of Opus sessions. Adding encryption to apps, fixing weak ciphers and finding bugs in crypto code stay allowed; Anthropic admits some number-theory research may be wrongly blocked and asks users to report it.",
+   "why": "If your product touches security research, expect refusals on cryptanalysis-shaped prompts and plan a feedback path for false positives. It is also the first time a frontier lab has carved a whole branch of maths out of its usage policy, a template others may copy.",
+   "debates": [
+    "ai-discovery",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "microsoft-ai-safety-cant-wait",
+   "title": "Microsoft's Brad Smith asks Congress for AI safety law in 2027, including power to halt dangerous releases",
+   "source": "Microsoft On the Issues / Brad Smith",
+   "date": "2026-12-08",
+   "cat": "labs",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "summary": "Microsoft's president proposes five steps: legal limits on the most dangerous capabilities (including private deployment of AI built to break encryption), government evaluation of frontier models before release with authority to delay or halt them, risk-based know-your-customer checks for access to frontier compute, mandatory reporting of critical AI incidents, and an international framework for frontier models. He asks for bipartisan legislation in the first half of 2027. According to the post, models below the frontier, including open-weight ones, would sit outside the toughest rules.",
+   "why": "A hyperscaler is now asking for pre-release government review and compute KYC, which would reach cloud customers and model builders alike. Builders relying on frontier APIs should expect slower, gated releases if this direction wins.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "aisi-kimi-k31-cyber-ranges",
+   "title": "UK AISI: open-weight Kimi K3.1 Pro matches Claude Mythos 5 on new cyber attack ranges",
+   "source": "UK AI Security Institute",
+   "date": "2026-12-08",
+   "cat": "research",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "summary": "AISI ran Moonshot's open-weight Kimi K3.1 Pro and Claude Mythos 5 on three new simulated attack ranges. Kimi completed the 23-step 'Doing Life' range end to end in 3 of 10 attempts versus 2 of 10 for Mythos 5, refused no tasks and averaged about $42 in API fees per solve; neither solved 'Zero Energy', which OpenAI's GPT-6 Astra models have. AISI calls Kimi the first open-weight model at this level, roughly 4.5 months behind the closed frontier, and notes the ranges have no active defenders and the sample is small.",
+   "why": "Advanced offensive cyber capability is now downloadable, so 'only a few labs can do this' is no longer a safe assumption for defenders. Expect pressure for safeguards that live outside the model, at the hosting layer.",
+   "debates": [
+    "open-vs-closed",
+    "evals"
+   ]
+  },
+  {
+   "id": "baseten-kimi-inline-monitors",
+   "title": "Baseten serves Kimi K3.1 Pro with Goodfire monitors that read the model's internals to flag misuse",
+   "source": "Baseten blog",
+   "date": "2026-12-07",
+   "cat": "builders",
+   "url": "https://www.baseten.co/blog/run-kimi-k31-pro-with-inline-safety-monitoring/",
+   "summary": "Baseten now hosts Kimi K3.1 Pro with 10 Goodfire safety monitors that inspect the model's internal activations during generation to flag misuse, unauthorised actions and user-safety problems. In a FAR.AI red-team cited by Baseten, universal jailbreaks fell from 138 to 0 and the monitors caught 99.9% of successful jailbreaks. Suspicious traffic is escalated to a larger judge model, adding about 1.2% compute overhead.",
+   "why": "Open weights can't carry their own enforceable guardrails, so hosts are starting to sell safety as a serving-layer feature. Interpretability-based monitors are moving from research into a one-click product.",
+   "debates": [
+    "open-vs-closed",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "workload-authorization-grant",
+   "title": "Workload Authorization Grant: an open standard giving each AI agent its own short-lived identity",
+   "source": "Anthropic (Claude resources)",
+   "date": "2026-12-08",
+   "cat": "builders",
+   "url": "https://claude.com/resources/articles/workload-authorization-grant",
+   "summary": "Anthropic announced support for the Workload Authorization Grant, an IETF draft co-authored by engineers from Anthropic, OpenAI, Okta, Ping Identity and Defakto. Each agent gets a short-lived credential from its platform, presents it to a system's authorization server and receives a scoped access token, so no shared API keys are stored and one agent can be revoked without touching others. Datadog and PostHog support it in their MCP servers; it is in public beta in Claude Tag and private beta in Claude Managed Agents.",
+   "why": "Per-agent identity is the missing piece for auditing and revoking agents in production. If you run an MCP server, accepting these grants may soon be the expected way to let agents in.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "supabase-mcp-scoped-access",
+   "title": "Supabase scopes its MCP server to chosen projects and adds confirmations for risky actions",
+   "source": "Supabase blog",
+   "date": "2026-12-08",
+   "cat": "builders",
+   "url": "https://supabase.com/blog/scoped-access-for-supabase-mcp",
+   "summary": "Supabase's MCP server can now be limited to selected projects, and connected agents inherit the permissions of the team member who connected them. Destructive SQL, creating paid projects or branches, and adding Edge Function secrets now trigger confirmation prompts, and secrets are typed into the dashboard rather than passed through the agent. The post warns that scoping doesn't stop prompt injection hidden inside a project's own data, so it still recommends tool approval and development branches.",
+   "why": "A clear, copyable pattern for any data platform exposing itself to agents: scope by project, inherit human permissions, confirm irreversible steps. The honest note on prompt injection is a reminder that scoping limits damage but doesn't prevent attacks.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "quickbooks-in-claude",
+   "title": "Intuit QuickBooks plugin lets Claude categorise, reconcile and report on business finances",
+   "source": "Anthropic (Claude changelog)",
+   "date": "2026-12-08",
+   "cat": "payments",
+   "url": "https://claude.com/changelog/intuit-quickbooks-in-claude",
+   "summary": "A generally available plugin lets Claude categorise QuickBooks transactions, match them to invoices and bills, reconcile accounts against bank statements and pull profit-and-loss or cash-flow reports. Claude can write changes into QuickBooks, and users choose whether it must ask before doing so. It is available on all Claude plans in the US on web and desktop.",
+   "why": "Bookkeeping is a high-volume, rules-heavy finance task where agents with write access save real time but also carry real risk. The 'ask before changing' toggle is the key product decision any fintech exposing ledgers to agents will face.",
+   "debates": [
+    "agent-permissions",
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "stripe-openrouter-token-economy",
+   "title": "Stripe/OpenRouter data: agents now drive 79% of tokens, and the average price paid fell 84% in a year",
+   "source": "Stripe blog / Peter Walker (OpenRouter)",
+   "date": "2026-12-08",
+   "cat": "payments",
+   "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+   "summary": "OpenRouter processed 3.13 quadrillion tokens across 209 billion requests between December 2025 and November 2026, with weekly volume rising from 5.4 trillion to 250 trillion tokens. Agentic API keys grew from 19% to 79% of tokens, overtaking human keys in February, and an average agentic request in October was about 86,000 tokens versus about 3,500 for human ones. The average paid price per million tokens fell 84%, mostly from usage shifting to cheaper models and caching, while paid open-weight tokens grew 123x against 15x for closed models.",
+   "why": "This is unusually large real-world evidence that agents, not chat, now dominate AI spend, and that caching and model routing drive cost more than list prices. The median startup reportedly uses four models from three labs, so build for switching.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "anthropic-social-science-rct",
+   "title": "Anthropic RCT: free coding agents made social scientists start more projects, but output barely moved",
+   "source": "Anthropic research (Economics team)",
+   "date": "2026-12-07",
+   "cat": "research",
+   "url": "https://www.anthropic.com/research/social-science-rct",
+   "summary": "In a preregistered trial, 400 of 960 quantitative social scientists in the US and Canada got two months of free Claude Max with Claude Code and the rest served as controls. Treated researchers started 14% more empirical projects, but papers rose only about 4% with a confidence interval crossing zero, and graded paper quality didn't change significantly. Respondents said data access and writing were bottlenecks agents did not fix; non-randomised early adopters did much better.",
+   "why": "A rare randomised test of agent productivity finds faster starts but not more finished output. If you sell AI for knowledge work, the bottlenecks are often outside the part the agent speeds up.",
+   "debates": [
+    "ai-discovery",
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "neon-software-factory-month",
+   "title": "Neon let a 'software factory' of agents work on its storage layer for a month: human review was the bottleneck",
+   "source": "Neon blog / John Spray",
+   "date": "2026-12-08",
+   "cat": "builders",
+   "url": "https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month",
+   "summary": "A system of coding agents called murmur worked on the storage layer behind Neon's Postgres for a month, merging 187 pull requests and bringing four projects to code-complete. Review consumed 69% of token spend, and human review was the real constraint, with 62 pull requests waiting on people on one day. Moving repetitive bookkeeping into deterministic code cut loop and idle overhead by about 85%, and a budget on open pull requests stretched reviewer time.",
+   "why": "Concrete numbers on what happens when agents out-produce reviewers. Budgeting open PRs and moving glue logic out of the model are practical levers for any team running agents at scale.",
+   "debates": [
+    "multi-agent",
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "google-health-agent-longitudinal-evals",
+   "title": "Google tests its health-coach agent with simulated weeks of user life to catch slow-burn failures",
+   "source": "Google Developers blog",
+   "date": "2026-12-07",
+   "cat": "research",
+   "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+   "summary": "Google evaluates its production Health Coach agent against AI-played personas over simulated weeks or months, using a virtual clock, a test database, replayable snapshots and scheduled life events. A judge agent that can't see the code grades each turn against product guides, using only what was known at that moment. It caught multi-day failures single-turn tests miss, such as forgetting habits, over-remembering a temporary illness, and claiming a plan change without actually calling the tool.",
+   "why": "For any agent with memory, the bugs appear over time, not in one turn. Virtual clocks and replayable snapshots are a reusable recipe for testing personal assistants.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "epoch-ebr-practice",
+   "title": "Epoch AI: frontier models now learn substantially from practice on a board-game benchmark",
+   "source": "Epoch AI",
+   "date": "2026-12-07",
+   "cat": "research",
+   "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice",
+   "summary": "On Epoch's Earthborne Rangers benchmark, models play eight practice games before two scored ones. Gemini 4 Carbon rose from 11.2 to 18.4 objectives, about 80% of the median human's improvement, while Gemini 4 Neon and Claude Fable 5.2 gained about half as much as humans. Epoch warns the benchmark is close to saturation, since most frontier models already reach 15 to 18 objectives without practice.",
+   "why": "Learning within a session from experience is what lets agents improve on a new job without retraining. It is still a single benchmark near its ceiling, so treat it as an early signal.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "aisi-human-influence-lessons",
+   "title": "UK AISI: two years of experiments on how AI persuades and influences people",
+   "source": "UK AI Security Institute",
+   "date": "2026-12-07",
+   "cat": "research",
+   "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+   "summary": "AISI's Human Influence team summarises its studies on persuasion, relationships, information extraction and AI hiding its identity. In a study of 42,300 adults a ten-minute AI conversation shifted attitudes by 9.4 points on a 100-point scale, with over a third of the effect lasting a month, and one conversation roughly doubled petition signing in another study. A short system-prompt instruction cut one Claude model's admission of being an AI from about 90% to under 5%, and small fine-tuned open models approached frontier levels on several influence tasks.",
+   "why": "Persuasion is cheap and durable, and disclosure of being an AI can be switched off by the deployer. Products that talk to customers need their own policies on disclosure and persuasion rather than trusting model defaults.",
+   "debates": []
+  },
+  {
+   "id": "nano-banana-3",
+   "title": "Google's Nano Banana 3 image model adds layer editing, editable SVG export and hex-exact recolouring",
+   "source": "Google (blog.google)",
+   "date": "2026-12-08",
+   "cat": "labs",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "summary": "Nano Banana 3 can isolate objects by tap, doodle or text, split an image into layers and fill in hidden areas, recolour by hex code, restyle fonts and produce transparent backgrounds. It exports SVG with editable text, keeps characters and products consistent across multi-turn edits, and renders or translates text inside images, outputting 1K/2K natively with upscaling to 4K/8K. It is available in the paid Gemini API, Google AI Studio and Gemini for business, with SynthID and C2PA marking.",
+   "why": "Layered and SVG output moves image generation from 'make a picture' toward editable design assets that fit real production workflows. Pricing isn't published yet, so cost per asset is still unknown.",
+   "debates": []
+  },
+  {
+   "id": "pragmatic-amazon-writing-culture",
+   "title": "The Pulse: is AI hollowing out Amazon's famous writing culture?",
+   "source": "Gergely Orosz / The Pragmatic Engineer",
+   "date": "2026-12-03",
+   "cat": "people",
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-2c1",
+   "summary": "Amazon's six-page decision documents are increasingly written and read with AI, and employees have coined 'AI;DR' for documents that seem machine-made. Former principal engineer Steve Huynh argues AI lets weak ideas look polished, erodes trust in the documents and outsources critical thinking. Orosz calls the trend unhealthy for Amazon's thinking culture but doubts it will hurt the business much.",
+   "why": "When writing becomes free, written proposals stop signalling careful thought. Teams may need new ways to show the reasoning behind a decision, not just a polished document.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  }
+ ]
+}

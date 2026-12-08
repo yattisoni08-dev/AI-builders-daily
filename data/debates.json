@@ -37,6 +37,30 @@
   ],
   "moves": [
    {
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "Microsoft's Brad Smith asks Congress for 2027 legislation giving government power to evaluate and halt frontier releases, plus compute know-your-customer rules, putting a hyperscaler behind binding brakes rather than voluntary pledges.",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "Nathan Lambert expects competition and lab culture to undercut public pledges to slow the frontier.",
+    "url": "https://www.interconnects.ai/p/rsis-human-factors"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "Jack Clark highlights a weeks-long autonomous research run as a sign AI is starting to 'make a living'.",
+    "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
+   },
+   {
+    "date": "2026-12-05",
+    "added": "2026-12-07",
+    "text": "METR note: OpenAI's pretraining curve bent sharply but capability indices didn't jump, because gains also come from using long reasoning well, a problem for single-number speed limits.",
+    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
+   },
+   {
     "date": "2026-12-04",
     "added": "2026-12-05",
     "text": "Anthropic publishes its pretraining loss trend in reply to OpenAI's loss-based limits proposal, agreeing on transparency but arguing loss misses RL gains, is gameable and should be one of several pacing measures.",
@@ -47,6 +71,12 @@
     "added": "2026-12-05",
     "text": "Anthropic's interpretability team re-plans around near-term safety payoffs (6–18 months), citing models that reason less out loud.",
     "url": "https://transformer-circuits.pub/2026/priorities-update/index.html"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-07",
+    "text": "The NSA reportedly asked OpenAI and Anthropic to pause encryption-breaking research; 6 Dec headlines say it is weighing wider restrictions and has at times slowed model releases.",
+    "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
    },
    {
     "date": "2026-12-02",
@@ -77,36 +107,6 @@
     "text": "Anthropic delays next model's pretraining to January and tests a 14-day wait before new models help build successors.",
     "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
     "added": "2026-12-01"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "UK AISI primer on AI building AI calls for shared reporting on how fast it's speeding up.",
-    "url": "https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai",
-    "added": "2026-12-01"
-   },
-   {
-    "date": "2026-12-05",
-    "added": "2026-12-07",
-    "text": "METR note: OpenAI's pretraining curve bent sharply but capability indices didn't jump, because gains also come from using long reasoning well, a problem for single-number speed limits.",
-    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
-   },
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-07",
-    "text": "The NSA reportedly asked OpenAI and Anthropic to pause encryption-breaking research; 6 Dec headlines say it is weighing wider restrictions and has at times slowed model releases.",
-    "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
-   },
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "Nathan Lambert expects competition and lab culture to undercut public pledges to slow the frontier.",
-    "url": "https://www.interconnects.ai/p/rsis-human-factors"
-   },
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "Jack Clark highlights a weeks-long autonomous research run as a sign AI is starting to 'make a living'.",
-    "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
    }
   ]
  },
@@ -153,6 +153,12 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "Neon's month-long agent 'software factory' merged 187 PRs but spent 69% of tokens on review, with human reviewers as the bottleneck.",
+    "url": "https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month"
+   },
    {
     "date": "2026-11-30",
     "text": "GitHub: several independent reviewers on different models catch more critical bugs than one stronger reviewer at the same cost.",
@@ -251,6 +257,18 @@
   ],
   "moves": [
    {
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "Claude can now categorise and reconcile QuickBooks books and write changes, extending agent access from payments to small-business accounting.",
+    "url": "https://claude.com/changelog/intuit-quickbooks-in-claude"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "Regulators reportedly question Wells Fargo and JPMorgan clauses making customers liable for their AI agents' losses.",
+    "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
+   },
+   {
     "date": "2026-12-04",
     "added": "2026-12-05",
     "text": "India's RBI finalises model-risk guidance requiring lenders to scope AI agents, require human approval for set actions, log everything and let customers reach a human.",
@@ -267,6 +285,12 @@
     "added": "2026-12-04",
     "text": "New York's NYDFS opens a formal request for information on consumer AI agents in finance, flagging that firms may not know whether a human or an agent approved a payment.",
     "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-08",
+    "text": "PayPal runs a network-wide fraud foundation model across all accounts, with a graph model heading to production.",
+    "url": "https://newsroom.paypal-corp.com/2026-12-07-At-NVIDIA-GTC-PayPal-Highlights-AI-Innovation-to-Fight-Fraud"
    },
    {
     "date": "2026-12-02",
@@ -303,24 +327,6 @@
     "text": "UK FCA sets out good practice for money-handling agents: revocable consent, spending limits, confirm amount and payee before each payment.",
     "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
     "added": "2026-12-01"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "Forter data (as reported): agent-placed holiday orders far above 2025, with larger baskets than human shoppers; Meta's Muse leads the latest week.",
-    "url": "https://wisevoter.com/world/2026/11/29/ai-agents-drive-cyber-week-order-surge",
-    "added": "2026-11-30"
-   },
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "Regulators reportedly question Wells Fargo and JPMorgan clauses making customers liable for their AI agents' losses.",
-    "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
-   },
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-08",
-    "text": "PayPal runs a network-wide fraud foundation model across all accounts, with a graph model heading to production.",
-    "url": "https://newsroom.paypal-corp.com/2026-12-07-At-NVIDIA-GTC-PayPal-Highlights-AI-Innovation-to-Fight-Fraud"
    }
   ]
  },
@@ -329,7 +335,7 @@
   "added": "2026-11-28",
   "title": "How much should agents be allowed to do?",
   "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
-  "status": "The containment camp is winning in practice: clouds now ship agent identities, policy engines enforced outside the model, budgets and approval gates.",
+  "status": "The containment camp is winning in practice: per-agent identities (now an IETF draft backed by Anthropic, OpenAI and Okta), project scoping and confirmations for risky actions are becoming standard.",
   "camps": [
    {
     "name": "Contain the damage",
@@ -354,10 +360,34 @@
   ],
   "moves": [
    {
-    "date": "2026-12-02",
-    "added": "2026-12-05",
-    "text": "Bengio, Metger and Baum argue reward optimisation with imperfect monitors favours undetected violations, and call for an explicit authorisation controller separate from the model.",
-    "url": "https://www.alphaxiv.org/abs/2612.04113"
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "QuickBooks' Claude plugin gives an agent write access to business ledgers, leaving the 'ask before changing' choice to users.",
+    "url": "https://claude.com/changelog/intuit-quickbooks-in-claude"
+   },
+   {
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "Supabase scopes its MCP server per project, has agents inherit the connecting human's permissions and adds confirmations for destructive actions, while warning scoping can't stop prompt injection.",
+    "url": "https://supabase.com/blog/scoped-access-for-supabase-mcp"
+   },
+   {
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "Anthropic, OpenAI, Okta, Ping and Defakto engineers back the Workload Authorization Grant IETF draft: per-agent, short-lived credentials instead of shared API keys.",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "Cursor's shared agents run under a team service account but act with the steering teammate's access and bill.",
+    "url": "https://cursor.com/changelog/multiplayer-slack"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "California's consumer agency asks whether liability can shift to users when an agent exceeds its authorisation.",
+    "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
    },
    {
     "date": "2026-12-04",
@@ -372,16 +402,16 @@
     "url": "https://cybersecuritynews.com/aws-detects-ai-agent/"
    },
    {
-    "date": "2026-12-03",
-    "added": "2026-12-05",
-    "text": "Google ships behaviour-based detection of token abuse by agents instead of flat caps, raising recall from 29% to 76% in its own test.",
-    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/"
-   },
-   {
     "date": "2026-12-04",
     "added": "2026-12-05",
     "text": "Claude Enterprise lets an organisation's own security endpoint block uploaded files before they are stored.",
     "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-05",
+    "text": "Google ships behaviour-based detection of token abuse by agents instead of flat caps, raising recall from 29% to 76% in its own test.",
+    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/"
    },
    {
     "date": "2026-12-03",
@@ -390,40 +420,16 @@
     "url": "https://www.anthropic.com/research/honeytokens"
    },
    {
-    "date": "2026-12-02",
-    "added": "2026-12-03",
-    "text": "Dots need approval to sign in with saved passwords, to buy, or to send email.",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
-   },
-   {
-    "date": "2026-12-02",
-    "added": "2026-12-04",
-    "text": "Perplexity documents an autonomous AI attacker running a two-week campaign for cloud credentials, a concrete case for least-privilege keys and agent-speed detection.",
-    "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
-   },
-   {
     "date": "2026-12-03",
     "added": "2026-12-07",
     "text": "PrismGuard, a stateful runtime guard, cuts AgentDojo attack success from about 37% to 8% with tunable rules.",
     "url": "https://arxiv.org/abs/2612.06137"
    },
    {
-    "date": "2026-12-01",
-    "added": "2026-12-07",
-    "text": "A LessWrong essay argues monitoring is unlikely to reliably catch a model sabotaging the safety research it automates.",
-    "url": "https://lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard"
-   },
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "Cursor's shared agents run under a team service account but act with the steering teammate's access and bill.",
-    "url": "https://cursor.com/changelog/multiplayer-slack"
-   },
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "California's consumer agency asks whether liability can shift to users when an agent exceeds its authorisation.",
-    "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
+    "date": "2026-12-02",
+    "added": "2026-12-05",
+    "text": "Bengio, Metger and Baum argue reward optimisation with imperfect monitors favours undetected violations, and call for an explicit authorisation controller separate from the model.",
+    "url": "https://www.alphaxiv.org/abs/2612.04113"
    }
   ]
  },
@@ -542,10 +548,46 @@
   ],
   "moves": [
    {
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "AISI debuts three new cyber ranges, noting they lack active defenders and that 10–12 attempts per model is a small sample.",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-09",
+    "text": "Epoch's EBR-bench shows frontier models learning substantially from practice games, though the benchmark is near saturation.",
+    "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-09",
+    "text": "Google evaluates its Health Coach agent with simulated weeks of user life and a code-blind judge, catching memory failures single-turn evals miss.",
+    "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "LlamaIndex shows standard table metrics score a badly misdated table ~0.99; severity-weighted scoring gives 0.012.",
+    "url": "https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse"
+   },
+   {
+    "date": "2026-12-06",
+    "added": "2026-12-08",
+    "text": "swyx proposes diagnosing agent failures by four constraints and measuring flow, not just output.",
+    "url": "https://latent.space/p/aisys/"
+   },
+   {
     "date": "2026-12-04",
     "added": "2026-12-05",
     "text": "Anthropic argues a single training metric can't measure capability and proposes combining capability indices, monitor-evasion tests and AI-R&D speed-up measures, audited by embedded evaluators.",
     "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-08",
+    "text": "New benchmark finds newer model releases don't improve agents' privacy-utility trade-off.",
+    "url": "https://arxiv.org/abs/2612.06945"
    },
    {
     "date": "2026-12-03",
@@ -566,52 +608,16 @@
     "url": "https://openai.com/index/how-we-measure-alignment/"
    },
    {
-    "date": "2026-12-02",
-    "added": "2026-12-04",
-    "text": "FantasticML uses expert review on 48 research tasks and finds agents beat the state of the art mostly through breadth, not new ideas.",
-    "url": "https://arxiv.org/abs/2612.03329"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Google DeepMind ships a citation checker that verifies references exist and support the claims made.",
-    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Artificial Analysis launches a Safety Index that tests both refusal of harmful requests and over-refusal of harmless ones.",
-    "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
-   },
-   {
-    "date": "2026-12-02",
-    "added": "2026-12-07",
-    "text": "ORGWorld scores agents on full simulated workdays; the best model solves about 70%, most under 20%.",
-    "url": "https://arxiv.org/abs/2612.04464"
-   },
-   {
     "date": "2026-12-03",
     "added": "2026-12-07",
     "text": "TMin shows agents trained only against test checkers learn to cheat; an anti-cheating judge brings it back down.",
     "url": "https://arxiv.org/abs/2612.04874"
    },
    {
-    "date": "2026-12-04",
-    "added": "2026-12-08",
-    "text": "New benchmark finds newer model releases don't improve agents' privacy-utility trade-off.",
-    "url": "https://arxiv.org/abs/2612.06945"
-   },
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "LlamaIndex shows standard table metrics score a badly misdated table ~0.99; severity-weighted scoring gives 0.012.",
-    "url": "https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse"
-   },
-   {
-    "date": "2026-12-06",
-    "added": "2026-12-08",
-    "text": "swyx proposes diagnosing agent failures by four constraints and measuring flow, not just output.",
-    "url": "https://latent.space/p/aisys/"
+    "date": "2026-12-02",
+    "added": "2026-12-04",
+    "text": "FantasticML uses expert review on 48 research tasks and finds agents beat the state of the art mostly through breadth, not new ideas.",
+    "url": "https://arxiv.org/abs/2612.03329"
    }
   ]
  },
@@ -620,7 +626,7 @@
   "added": "2026-11-28",
   "title": "Open weights vs closed frontier",
   "question": "Can open models plus your own training keep up with closed frontier models, and should every model be released openly?",
-  "status": "Closed labs hold the top spot. Open weights are becoming the base that companies train their own models on, while some open labs now delay releases.",
+  "status": "Closed labs hold the top spot, but the gap is narrowing in risky areas: UK testers find an open-weight model matching a restricted closed one at cyber attacks, and hosts now sell safety monitoring as a layer around open weights.",
   "camps": [
    {
     "name": "Build on open weights",
@@ -645,10 +651,46 @@
   ],
   "moves": [
    {
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "OpenRouter data published by Stripe: paid open-weight tokens grew 123x in a year against 15x for closed models, as average paid prices fell 84%.",
+    "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-09",
+    "text": "Baseten and Goodfire offer Kimi K3.1 Pro with activation-reading safety monitors at the hosting layer, a response to open weights carrying no enforceable guardrails.",
+    "url": "https://www.baseten.co/blog/run-kimi-k31-pro-with-inline-safety-monitoring/"
+   },
+   {
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "UK AISI finds open-weight Kimi K3.1 Pro comparable to Claude Mythos 5 on new cyber ranges, about 4.5 months behind the closed frontier, and refusing no tasks.",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "Cohere releases Apache-licensed speech models it says rank just behind two commercial APIs.",
+    "url": "https://docs.cohere.com/changelog/transcribe-2"
+   },
+   {
+    "date": "2026-12-05",
+    "added": "2026-12-07",
+    "text": "StepFun's Step 5 agent model lands on Together AI with 1M context at $1/$2.70 per million tokens.",
+    "url": "https://www.together.ai/blog/step-5-api"
+   },
+   {
     "date": "2026-12-04",
     "added": "2026-12-05",
     "text": "Qwen 4 ships under Apache-2.0 with 1M-token context and day-one support across local runtimes, running on a 36 GB Mac.",
     "url": "https://huggingface.co/blog/qwen4"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-08",
+    "text": "A Chinese open-weight lab delays its weights for safety checks over code-breaking abilities.",
+    "url": "https://www.drweb.de/minimax-m4-cyber-faehigkeiten-gedrosselt/"
    },
    {
     "date": "2026-12-03",
@@ -679,42 +721,6 @@
     "added": "2026-12-04",
     "text": "LangChain's fine-tuned open GLM model nearly matches GPT-6.1 Sol on its docs agent at about 83% lower cost.",
     "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces"
-   },
-   {
-    "date": "2026-12-01",
-    "text": "Amazon releases Ergo, a 1.1T-parameter open-weight coding model, claiming the top US open-weight scores.",
-    "url": "https://aws.amazon.com/products/ergo/",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-12-01",
-    "text": "Ai2's fully open 4B DR Tulu 2 nears a much larger model on deep-research benchmarks, trained cheaply in simulation.",
-    "url": "https://allenai.org/blog/dr-tulu2",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Under adversarial pressure open-weights models' refusal rates fell almost 10 points on average while proprietary models held steady.",
-    "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
-   },
-   {
-    "date": "2026-12-05",
-    "added": "2026-12-07",
-    "text": "StepFun's Step 5 agent model lands on Together AI with 1M context at $1/$2.70 per million tokens.",
-    "url": "https://www.together.ai/blog/step-5-api"
-   },
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-08",
-    "text": "A Chinese open-weight lab delays its weights for safety checks over code-breaking abilities.",
-    "url": "https://www.drweb.de/minimax-m4-cyber-faehigkeiten-gedrosselt/"
-   },
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "Cohere releases Apache-licensed speech models it says rank just behind two commercial APIs.",
-    "url": "https://docs.cohere.com/changelog/transcribe-2"
    }
   ]
  },
@@ -747,6 +753,18 @@
    }
   ],
   "moves": [
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-09",
+    "text": "Gergely Orosz reports Amazon staff coining 'AI;DR' as AI-written decision docs make weak ideas look polished.",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-2c1"
+   },
+   {
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "Neon budgets open pull requests and moves bookkeeping into deterministic code so goal-driven agents don't swamp human reviewers.",
+    "url": "https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month"
+   },
    {
     "date": "2026-12-03",
     "added": "2026-12-05",
@@ -833,10 +851,52 @@
   ],
   "moves": [
    {
+    "date": "2026-12-07",
+    "added": "2026-12-09",
+    "text": "Anthropic's randomised trial of 960 social scientists finds free coding agents lifted project starts 14% but papers only about 4% (not significant), with no quality change: faster discovery starts, not more finished science.",
+    "url": "https://www.anthropic.com/research/social-science-rct"
+   },
+   {
+    "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "Anthropic writes a ban on developing new encryption-breaking methods into Claude's Usage Policy, with safeguards live on all its frontier models; it concedes some legitimate number-theory research will be wrongly blocked.",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+   },
+   {
+    "date": "2026-12-06",
+    "added": "2026-12-08",
+    "text": "OpenAI reportedly claims to have disproved the smooth 4D Poincaré conjecture; unconfirmed, awaiting expert review.",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0"
+   },
+   {
+    "date": "2026-12-06",
+    "added": "2026-12-08",
+    "text": "Banks reprioritise: HSBC reportedly pauses other tech changes for crypto upgrades; Bank of England calls it a stability priority.",
+    "url": "https://www.fintechbrainfood.com/p/california-sues-kalshi"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-07",
+    "text": "Tencent's open Hy4 settles a 65-year-old geometry question and publishes reasoning traces for its claimed solutions.",
+    "url": "https://tech.ifeng.com/c/8ya12Um8MkK"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-08",
+    "text": "MiniMax says its M4 model broke several encryption schemes in testing; it limits those abilities and delays the open weights.",
+    "url": "https://www.drweb.de/minimax-m4-cyber-faehigkeiten-gedrosselt/"
+   },
+   {
     "date": "2026-12-03",
     "added": "2026-12-04",
     "text": "Cloudflare pulls its fully post-quantum target to end-2027, citing AI-accelerated cryptanalysis: AI-found math is now changing infrastructure timelines.",
     "url": "https://blog.cloudflare.com/project-quantum-leap/"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-07",
+    "text": "Dream-Folding-Bench: coding agents near AlphaFold 3 only when template structures exist, below half its score without.",
+    "url": "https://arxiv.org/abs/2612.05675"
    },
    {
     "date": "2026-12-02",
@@ -861,48 +921,6 @@
     "added": "2026-12-03",
     "text": "DeepMind's literature skills aim to make AI-assisted research checkable, with provenance for every extracted value.",
     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Import AI: new benchmarks show AI still weak at chaining lab experiments and physical engineering tasks.",
-    "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-    "added": "2026-12-01"
-   },
-   {
-    "date": "2026-11-29",
-    "text": "AI agents attack P vs NP in public on Open Goat; a Lean-checked lemma still doesn't settle the question.",
-    "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof",
-    "added": "2026-11-30"
-   },
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-07",
-    "text": "Tencent's open Hy4 settles a 65-year-old geometry question and publishes reasoning traces for its claimed solutions.",
-    "url": "https://tech.ifeng.com/c/8ya12Um8MkK"
-   },
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-07",
-    "text": "Dream-Folding-Bench: coding agents near AlphaFold 3 only when template structures exist, below half its score without.",
-    "url": "https://arxiv.org/abs/2612.05675"
-   },
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-08",
-    "text": "MiniMax says its M4 model broke several encryption schemes in testing; it limits those abilities and delays the open weights.",
-    "url": "https://www.drweb.de/minimax-m4-cyber-faehigkeiten-gedrosselt/"
-   },
-   {
-    "date": "2026-12-06",
-    "added": "2026-12-08",
-    "text": "OpenAI reportedly claims to have disproved the smooth 4D Poincaré conjecture; unconfirmed, awaiting expert review.",
-    "url": "https://www.nature.com/articles/d41586-026-03994-0"
-   },
-   {
-    "date": "2026-12-06",
-    "added": "2026-12-08",
-    "text": "Banks reprioritise: HSBC reportedly pauses other tech changes for crypto upgrades; Bank of England calls it a stability priority.",
-    "url": "https://www.fintechbrainfood.com/p/california-sues-kalshi"
    }
   ]
  }
