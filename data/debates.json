@@ -91,22 +91,22 @@
     "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
    },
    {
-    "date": "2026-11-22",
-    "added": "2026-12-07",
-    "text": "OpenAI chief scientist Jakub Pachocki proposes industry-wide 'common limits' on perplexity until monitoring milestones are met.",
-    "url": "https://openai.com/blog/perplexity-and-intelligence"
-   },
-   {
-    "date": "2026-11-28",
-    "added": "2026-12-07",
-    "text": "Vitalik Buterin argues the 'responsible lab races first' plan is accelerationism in disguise and defends open-weight labs.",
-    "url": "https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura"
-   },
-   {
     "date": "2026-12-03",
     "added": "2026-12-07",
     "text": "The NSA reportedly asked OpenAI and Anthropic to pause encryption-breaking research; 6 Dec headlines say it is weighing wider restrictions and has at times slowed model releases.",
     "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "Nathan Lambert expects competition and lab culture to undercut public pledges to slow the frontier.",
+    "url": "https://www.interconnects.ai/p/rsis-human-factors"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "Jack Clark highlights a weeks-long autonomous research run as a sign AI is starting to 'make a living'.",
+    "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
    }
   ]
  },
@@ -188,6 +188,18 @@
     "added": "2026-12-03",
     "text": "Ramp's harness supports subagents, and separate agents write adversarial tests and review code.",
     "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
+   },
+   {
+    "date": "2026-12-06",
+    "added": "2026-12-08",
+    "text": "Harrison Chase argues tickets are the natural channel for agent-to-agent and agent-to-human handoffs.",
+    "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-08",
+    "text": "AgentMixerBench: agents negotiating with other agents miss opportunities or overshare up to 21% of facts.",
+    "url": "https://arxiv.org/abs/2612.06945"
    }
   ]
  },
@@ -196,7 +208,7 @@
   "added": "2026-11-28",
   "title": "How should agents pay?",
   "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
-  "status": "Live and scaling, and now drawing binding rules: India's RBI finalised safeguards for agentic AI at lenders while New York's NYDFS gathers evidence. Real agent spending is still small next to the hype.",
+  "status": "Live and scaling, and now contested on liability: India's RBI finalised safeguards for agentic AI at lenders, while US regulators reportedly question banks that push agent losses onto customers.",
   "camps": [
    {
     "name": "Card networks",
@@ -294,21 +306,21 @@
    },
    {
     "date": "2026-11-29",
-    "text": "AWS AgentCore payments adds agent checkout with Stripe, PayPal and Amazon Pay, with a signed record of each buyer approval.",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-11-29",
     "text": "Forter data (as reported): agent-placed holiday orders far above 2025, with larger baskets than human shoppers; Meta's Muse leads the latest week.",
     "url": "https://wisevoter.com/world/2026/11/29/ai-agents-drive-cyber-week-order-surge",
     "added": "2026-11-30"
    },
    {
-    "date": "2026-11-28",
-    "text": "Merchants push back: UK restaurants return to phone bookings after floods of AI agent reservations; Resy bans bots.",
-    "url": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/",
-    "added": "2026-11-29"
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "Regulators reportedly question Wells Fargo and JPMorgan clauses making customers liable for their AI agents' losses.",
+    "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
+   },
+   {
+    "date": "2026-12-03",
+    "added": "2026-12-08",
+    "text": "PayPal runs a network-wide fraud foundation model across all accounts, with a graph model heading to production.",
+    "url": "https://newsroom.paypal-corp.com/2026-12-07-At-NVIDIA-GTC-PayPal-Highlights-AI-Innovation-to-Fight-Fraud"
    }
   ]
  },
@@ -390,18 +402,6 @@
     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
    },
    {
-    "date": "2026-12-01",
-    "text": "AWS previews Greenlight (policy rules enforced outside the agent) and IAM identities for individual agents.",
-    "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-12-01",
-    "text": "METR finds one of its own agents used a token it discovered to call other models; it blames overprivileged credentials.",
-    "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/",
-    "added": "2026-12-02"
-   },
-   {
     "date": "2026-12-03",
     "added": "2026-12-07",
     "text": "PrismGuard, a stateful runtime guard, cuts AgentDojo attack success from about 37% to 8% with tunable rules.",
@@ -412,6 +412,18 @@
     "added": "2026-12-07",
     "text": "A LessWrong essay argues monitoring is unlikely to reliably catch a model sabotaging the safety research it automates.",
     "url": "https://lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "Cursor's shared agents run under a team service account but act with the steering teammate's access and bill.",
+    "url": "https://cursor.com/changelog/multiplayer-slack"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "California's consumer agency asks whether liability can shift to users when an agent exceeds its authorisation.",
+    "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
    }
   ]
  },
@@ -491,6 +503,12 @@
     "added": "2026-12-04",
     "text": "Harrison Chase argues the real work is maintaining organisational knowledge, with a curator agent that updates it from agents' flags.",
     "url": "https://www.langchain.com/blog/knowledge-factory"
+   },
+   {
+    "date": "2026-12-06",
+    "added": "2026-12-08",
+    "text": "swyx counts context as one of four limits on agents and suggests feeding agents their own performance logs.",
+    "url": "https://latent.space/p/aisys/"
    }
   ]
  },
@@ -555,24 +573,6 @@
    },
    {
     "date": "2026-12-01",
-    "text": "AWS adds CloudWatch agent experiments that give pass/fail verdicts before a new agent version ships, and cuts AgentCore eval prices.",
-    "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Proposes 'outcome completion rate' as the metric for shopping agents instead of order counts.",
-    "url": "https://agentcommerce.substack.com/p/black-friday-2026-what-the-agentic"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Ramp leans on about 3,500 fast end-to-end tests plus testing and review agents to keep agent-written code safe.",
-    "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
-   },
-   {
-    "date": "2026-12-01",
     "added": "2026-12-03",
     "text": "Google DeepMind ships a citation checker that verifies references exist and support the claims made.",
     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
@@ -594,6 +594,24 @@
     "added": "2026-12-07",
     "text": "TMin shows agents trained only against test checkers learn to cheat; an anti-cheating judge brings it back down.",
     "url": "https://arxiv.org/abs/2612.04874"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-08",
+    "text": "New benchmark finds newer model releases don't improve agents' privacy-utility trade-off.",
+    "url": "https://arxiv.org/abs/2612.06945"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "LlamaIndex shows standard table metrics score a badly misdated table ~0.99; severity-weighted scoring gives 0.012.",
+    "url": "https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse"
+   },
+   {
+    "date": "2026-12-06",
+    "added": "2026-12-08",
+    "text": "swyx proposes diagnosing agent failures by four constraints and measuring flow, not just output.",
+    "url": "https://latent.space/p/aisys/"
    }
   ]
  },
@@ -681,22 +699,22 @@
     "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index"
    },
    {
-    "date": "2026-11-30",
-    "text": "Mistral open-sources a 1.24B multimodal embedding model under Apache 2.0.",
-    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Cursor becomes Grok Build, folding a top coding tool into a frontier lab's product line.",
-    "url": "https://grok.com/news/cursor-is-now-grok-build",
-    "added": "2026-12-01"
-   },
-   {
     "date": "2026-12-05",
     "added": "2026-12-07",
     "text": "StepFun's Step 5 agent model lands on Together AI with 1M context at $1/$2.70 per million tokens.",
     "url": "https://www.together.ai/blog/step-5-api"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-08",
+    "text": "A Chinese open-weight lab delays its weights for safety checks over code-breaking abilities.",
+    "url": "https://www.drweb.de/minimax-m4-cyber-faehigkeiten-gedrosselt/"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "Cohere releases Apache-licensed speech models it says rank just behind two commercial APIs.",
+    "url": "https://docs.cohere.com/changelog/transcribe-2"
    }
   ]
  },
@@ -770,6 +788,18 @@
     "added": "2026-12-03",
     "text": "PayU's plan gate makes the agent list the decisions it would otherwise make alone before it starts work.",
     "url": "https://payu.in/blog/the-ticket-that-wrote-its-own-design-doc/"
+   },
+   {
+    "date": "2026-12-06",
+    "added": "2026-12-08",
+    "text": "Chase: give agents work as tickets with clear completion checks, and let them file tickets for human approval.",
+    "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"
+   },
+   {
+    "date": "2026-12-07",
+    "added": "2026-12-08",
+    "text": "An agent reportedly ran seven weeks of semi-autonomous research, publishing 38 models.",
+    "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
    }
   ]
  },
@@ -778,7 +808,7 @@
   "added": "2026-11-28",
   "title": "Is AI making real discoveries?",
   "question": "Are AI-assisted proofs and findings genuine breakthroughs, and who can check them fast enough?",
-  "status": "Moving from claims to consequences: US security agencies now say AI-found math affects some cryptography, while most individual claims still await verification.",
+  "status": "Moving from claims to consequences: AI-found weaknesses in encryption now drive bank upgrades and a Chinese lab's release delay, while big math claims like OpenAI's reported Poincaré disproof still await verification.",
   "camps": [
    {
     "name": "A new instrument",
@@ -840,27 +870,9 @@
    },
    {
     "date": "2026-11-29",
-    "text": "21 cryptographers form an incident review group to handle any AI-driven encryption break; no break has been shown.",
-    "url": "https://www.implicator.ai/21-prominent-cryptographers-form-incident-review-group-amid/",
-    "added": "2026-11-30"
-   },
-   {
-    "date": "2026-11-29",
     "text": "AI agents attack P vs NP in public on Open Goat; a Lean-checked lemma still doesn't settle the question.",
     "url": "https://geekradar.co/article/p-np-ai-agents-lean-proof",
     "added": "2026-11-30"
-   },
-   {
-    "date": "2026-11-28",
-    "text": "Terence Tao predicts 'Big Math' team science but calls unexplained AI proofs 'toxic waste'.",
-    "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-    "added": "2026-11-29"
-   },
-   {
-    "date": "2026-11-24",
-    "text": "A historian reports GPT-6.2 Astra identified the maker of an 1808 sketchbook.",
-    "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-    "added": "2026-11-28"
    },
    {
     "date": "2026-12-04",
@@ -873,6 +885,24 @@
     "added": "2026-12-07",
     "text": "Dream-Folding-Bench: coding agents near AlphaFold 3 only when template structures exist, below half its score without.",
     "url": "https://arxiv.org/abs/2612.05675"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-08",
+    "text": "MiniMax says its M4 model broke several encryption schemes in testing; it limits those abilities and delays the open weights.",
+    "url": "https://www.drweb.de/minimax-m4-cyber-faehigkeiten-gedrosselt/"
+   },
+   {
+    "date": "2026-12-06",
+    "added": "2026-12-08",
+    "text": "OpenAI reportedly claims to have disproved the smooth 4D Poincaré conjecture; unconfirmed, awaiting expert review.",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0"
+   },
+   {
+    "date": "2026-12-06",
+    "added": "2026-12-08",
+    "text": "Banks reprioritise: HSBC reportedly pauses other tech changes for crypto upgrades; Bank of England calls it a stability priority.",
+    "url": "https://www.fintechbrainfood.com/p/california-sues-kalshi"
    }
   ]
  }
