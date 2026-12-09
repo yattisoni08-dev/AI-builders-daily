@@ -18,16 +18,16 @@
     "t": "Britain's AI safety testers found that Kimi K3.1 Pro, a free-to-download AI from China's Moonshot, did as well as Anthropic's restricted Mythos 5 at breaking into practice computer networks. It finished a 23-step mock attack in 3 of 10 tries and refused nothing. Neither cracked the hardest test network, which OpenAI's newest AI managed (2 Dec). Since anyone can download it, banks, hospitals and shops can't assume only a few firms have this skill. One hosting firm now runs it with built-in alarms for misuse."
    },
    {
-    "k": "AI helpers get ID cards.",
-    "t": "Anthropic, OpenAI, Okta and others backed a shared standard that gives each AI helper its own short-lived pass when it uses another company's software, so one helper can be cut off without affecting others. Database firm Supabase now makes its AI helpers ask before risky steps like deleting data. And QuickBooks, accounting software for small firms, lets Claude sort and reconcile the books, with owners choosing whether it asks first. Like Cursor's shared team helpers (8 Dec), the aim is a clear record of what the AI did and who allowed it."
+    "k": "AI agents get ID cards.",
+    "t": "Anthropic, OpenAI, Okta and others backed a shared standard that gives each AI agent its own short-lived pass when it uses another company's software. AI agents are programs that carry out tasks for you on their own, such as paying a bill or editing a file. With the standard, one agent can be cut off without affecting others. Supabase now makes its agents ask before risky steps like deleting data. QuickBooks lets Claude sort and reconcile small-business books, with owners choosing whether it asks first."
    },
    {
     "k": "Faster starts, same finish line.",
-    "t": "In a careful trial, Anthropic gave 400 social scientists free AI help that writes computer code and compared them with 560 who didn't get it. They started 14% more projects, but finished papers rose only about 4%, too little to be sure of, and quality didn't change. At software firm Neon, AI helpers worked for a month and people reviewing their work became the bottleneck. Amazon staff also worry AI makes weak plans look polished. For workers, AI speeds up starting work, but checking and finishing it still rests with people."
+    "t": "In a careful trial, Anthropic gave 400 social scientists free AI help that writes computer code and compared them with 560 who didn't get it. They started 14% more projects, but finished papers rose only about 4%, too little to be sure of, and quality didn't change. At software firm Neon, AI agents worked for a month and people reviewing their work became the bottleneck. Amazon staff also worry AI makes weak plans look polished. For workers, AI speeds up starting work, but checking and finishing it still rests with people."
    },
    {
-    "k": "AI working alone now dominates.",
-    "t": "New figures published by payments company Stripe show that AI helpers working on their own now make up about four-fifths of all use on OpenRouter, a service that connects apps to many AI systems, up from a fifth a year ago. The average price paid for AI work fell 84%. Epoch AI and Google also shared new tests of whether AI learns from practice and stays reliable over weeks, extending the push for tougher tests (8 Dec). As AI work gets cheaper and more automatic, checking how it behaves over time matters more."
+    "k": "AI agents now dominate.",
+    "t": "New figures published by payments company Stripe show that AI agents working on their own now make up about four-fifths of all use on OpenRouter, a service that connects apps to many AI systems, up from a fifth a year ago. The average price paid for AI work fell 84%. Epoch AI and Google also shared new tests of whether AI learns from practice and stays reliable over weeks, extending the push for tougher tests (8 Dec). As AI work gets cheaper and more automatic, checking how it behaves over time matters more."
    }
   ],
   "top": [
