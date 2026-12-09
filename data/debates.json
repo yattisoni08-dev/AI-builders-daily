@@ -92,12 +92,6 @@
    },
    {
     "date": "2026-11-30",
-    "text": "OpenAI proposes industry safety standards: capability thresholds and proof of safeguards before each step toward superintelligence.",
-    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-11-30",
     "text": "METR: Fable 5 roughly doubles developer speed on a fixed research task, though not statistically significant.",
     "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/",
     "added": "2026-12-02"
@@ -107,6 +101,12 @@
     "text": "Anthropic delays next model's pretraining to January and tests a 14-day wait before new models help build successors.",
     "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
     "added": "2026-12-01"
+   },
+   {
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "text": "NIST drafts a 2.0 risk framework with agentic-system guidance; comments close 8 February 2027.",
+    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
    }
   ]
  },
@@ -206,6 +206,12 @@
     "added": "2026-12-08",
     "text": "AgentMixerBench: agents negotiating with other agents miss opportunities or overshare up to 21% of facts.",
     "url": "https://arxiv.org/abs/2612.06945"
+   },
+   {
+    "date": "2026-12-08",
+    "added": "2026-12-10",
+    "text": "Gergely Orosz argues today's 'software factories' are mostly better tooling, with human review still the bottleneck.",
+    "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"
    }
   ]
  },
@@ -214,7 +220,7 @@
   "added": "2026-11-28",
   "title": "How should agents pay?",
   "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
-  "status": "Live and scaling, and now contested on liability: India's RBI finalised safeguards for agentic AI at lenders, while US regulators reportedly question banks that push agent losses onto customers.",
+  "status": "Live and splitting. Banks and processors are shipping agent payments with human final approval, while new tests show every model tested can be manipulated into losing money.",
   "camps": [
    {
     "name": "Card networks",
@@ -317,16 +323,16 @@
     "url": "https://agentcommerce.substack.com/p/black-friday-2026-what-the-agentic"
    },
    {
-    "date": "2026-11-30",
-    "text": "AWS Marketplace lets agents buy software within budget guardrails, some via x402, with a human confirming each purchase (per The Stack).",
-    "url": "https://www.thestack.technology/re-invent-day-1-aws-wants-a-bite-of-microsoft-office-neptune-gives-agents-baby-graphs-and-more/",
-    "added": "2026-12-01"
+    "date": "2026-12-08",
+    "added": "2026-12-10",
+    "text": "EconSecBench: all ten tested models lose money to manipulation, and nine lose some even in normal dealings.",
+    "url": "https://arxiv.org/abs/2612.12320"
    },
    {
-    "date": "2026-11-30",
-    "text": "UK FCA sets out good practice for money-handling agents: revocable consent, spending limits, confirm amount and payee before each payment.",
-    "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
-    "added": "2026-12-01"
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "text": "Starling Bank's assistant can now send payments by voice, with the customer giving final authorisation.",
+    "url": "https://thepaypers.com/payments/news/starling-bank-makes-agentic-payments-available-in-its-app"
    }
   ]
  },
@@ -335,7 +341,7 @@
   "added": "2026-11-28",
   "title": "How much should agents be allowed to do?",
   "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
-  "status": "The containment camp is winning in practice: per-agent identities (now an IETF draft backed by Anthropic, OpenAI and Okta), project scoping and confirmations for risky actions are becoming standard.",
+  "status": "Live. Controls are moving outside the model into identities, gateways and audit logs: Google's minis get their own accounts with zero default access, and a UK regulator is now testing whether platforms may lock rival agents out.",
   "camps": [
    {
     "name": "Contain the damage",
@@ -409,12 +415,6 @@
    },
    {
     "date": "2026-12-03",
-    "added": "2026-12-05",
-    "text": "Google ships behaviour-based detection of token abuse by agents instead of flat caps, raising recall from 29% to 76% in its own test.",
-    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/"
-   },
-   {
-    "date": "2026-12-03",
     "added": "2026-12-04",
     "text": "Anthropic shows decoy secrets that halt an agent on sight would have stopped 93% of sandbox escapes in a benchmark, a containment tool that doesn't rely on reading the model's mind.",
     "url": "https://www.anthropic.com/research/honeytokens"
@@ -426,10 +426,16 @@
     "url": "https://arxiv.org/abs/2612.06137"
    },
    {
-    "date": "2026-12-02",
-    "added": "2026-12-05",
-    "text": "Bengio, Metger and Baum argue reward optimisation with imperfect monitors favours undetected violations, and call for an explicit authorisation controller separate from the model.",
-    "url": "https://www.alphaxiv.org/abs/2612.04113"
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "text": "Google's team 'minis' get their own identity and Workspace account with zero default access, owners, approval checkpoints and audit logs.",
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+   },
+   {
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "text": "UK CMA probes Meta for blocking rival AI agents on WhatsApp and may order access restored, a test of who controls agent distribution.",
+    "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
    }
   ]
  },
@@ -614,10 +620,10 @@
     "url": "https://arxiv.org/abs/2612.04874"
    },
    {
-    "date": "2026-12-02",
-    "added": "2026-12-04",
-    "text": "FantasticML uses expert review on 48 research tasks and finds agents beat the state of the art mostly through breadth, not new ideas.",
-    "url": "https://arxiv.org/abs/2612.03329"
+    "date": "2026-12-08",
+    "added": "2026-12-10",
+    "text": "EconSecBench makes the economic security of business agents a measured category, with loss rates from 5.6% to 74.3% under attack.",
+    "url": "https://arxiv.org/abs/2612.12320"
    }
   ]
  },
@@ -706,12 +712,6 @@
    },
    {
     "date": "2026-12-02",
-    "added": "2026-12-03",
-    "text": "Closed frontier models can now run in customers' own data centres, removing a key reason to choose self-hosted open weights.",
-    "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
-   },
-   {
-    "date": "2026-12-02",
     "added": "2026-12-04",
     "text": "Modal finds open models far cheaper per confirmed security finding, while a top closed model refused cyber work outright.",
     "url": "https://modal.com/blog/introducing-cyber-defense-program"
@@ -721,6 +721,12 @@
     "added": "2026-12-04",
     "text": "LangChain's fine-tuned open GLM model nearly matches GPT-6.1 Sol on its docs agent at about 83% lower cost.",
     "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces"
+   },
+   {
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "text": "Vercel's gateway data: open-weight models rose from 7% to 62% of tokens in a year, while Anthropic's spend share fell from 69% to 40%.",
+    "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026"
    }
   ]
  },
@@ -796,12 +802,6 @@
     "added": "2026-11-28"
    },
    {
-    "date": "2026-11-16",
-    "text": "Chase lists what goal-driven agents need.",
-    "url": "https://www.langchain.com/blog/from-tasks-to-goals",
-    "added": "2026-11-28"
-   },
-   {
     "date": "2026-12-01",
     "added": "2026-12-03",
     "text": "PayU's plan gate makes the agent list the decisions it would otherwise make alone before it starts work.",
@@ -818,6 +818,18 @@
     "added": "2026-12-08",
     "text": "An agent reportedly ran seven weeks of semi-autonomous research, publishing 38 models.",
     "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
+   },
+   {
+    "date": "2026-12-08",
+    "added": "2026-12-10",
+    "text": "LangChain publishes a reference design for persistent agents that wake on events, schedule their own follow-ups and improve through memory.",
+    "url": "https://www.langchain.com/blog/building-persistent-agents"
+   },
+   {
+    "date": "2026-12-09",
+    "added": "2026-12-10",
+    "text": "Claude's API lets slow tools return 'running' and finish later, so agents keep working instead of blocking.",
+    "url": "https://claude.com/changelog/async-tools-keep-claude-working"
    }
   ]
  },
@@ -906,12 +918,6 @@
    },
    {
     "date": "2026-12-01",
-    "text": "Cloudflare says Anthropic's theoretical lattice-crypto results don't break deployed post-quantum encryption.",
-    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-12-01",
     "text": "DeepMind's CellGemma prediction is backed by a lab result: a suggested drug helped CAR-T cells clear cancer cells.",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
     "added": "2026-12-02"
@@ -921,6 +927,12 @@
     "added": "2026-12-03",
     "text": "DeepMind's literature skills aim to make AI-assisted research checkable, with provenance for every extracted value.",
     "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+   },
+   {
+    "date": "2026-12-08",
+    "added": "2026-12-10",
+    "text": "Claude builds its own telescope-data pipeline and finds a dwarf-planet candidate in under five hours; an MIT team independently finds the same object.",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
    }
   ]
  }

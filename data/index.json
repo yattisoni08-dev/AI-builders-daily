@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-09T05:24:24+05:30",
+  "updated": "2026-12-10T05:26:46+05:30",
   "editions": [
+    {
+      "date": "2026-12-10",
+      "number": 13,
+      "headline": "Google gives businesses AI helpers with their own work accounts",
+      "count": 15
+    },
     {
       "date": "2026-12-09",
       "number": 12,
