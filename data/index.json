@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-10T05:26:46+05:30",
+  "updated": "2026-12-11T05:40:00+05:30",
   "editions": [
+    {
+      "date": "2026-12-11",
+      "number": 14,
+      "headline": "Anthropic says AI may be speeding up its own progress",
+      "count": 15
+    },
     {
       "date": "2026-12-10",
       "number": 13,

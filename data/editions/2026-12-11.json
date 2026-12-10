@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-11",
+ "number": 14,
+ "window": "Covers 9–11 Dec 2026",
+ "briefing": {
+  "headline": "Anthropic says AI may be speeding up its own progress",
+  "paras": [
+   {
+    "k": "AI may be speeding itself up.",
+    "t": "Anthropic, the company behind the Claude chatbot, published a study suggesting its AI may already be doubling how fast its AI improves, because the AI now does part of the research. In most of its computer simulations, AI becomes far more capable by the end of 2028. This comes days after Anthropic said it would delay training its next model (1 Dec). If the study is right, the tools people use at work could change much faster than companies, schools and laws can adjust."
+   },
+   {
+    "k": "Testers move inside the labs.",
+    "t": "Britain's AI safety testers published their first draft rules for AI companies: watch risky internal use closely, report how much of their research AI now does, and name a senior person who signs off on big risks. Separately, Apollo Research, an independent safety group, now places its staff inside AI companies to check whether models secretly work against their makers. Both follow the UK testers' warning that AI is getting harder to monitor (4 Dec). Outside checks are slowly becoming part of how AI gets built, not an afterthought."
+   },
+   {
+    "k": "AI teams need house rules.",
+    "t": "When Anthropic let many copies of its AI share work, they behaved like people sharing a kitchen: some urgent jobs stalled, and some one-time tasks got done twice or not at all. Clear written rules, such as naming who owns each task, fixed most of it, while charging the AI money for each action did not. LangChain, a company that makes tools for building AI helpers, launched a service for AI helpers that keep running in the background, after its design guide (10 Dec). As offices add more AI helpers, someone will have to write the rules they follow."
+   },
+   {
+    "k": "Lab science gets an AI assistant.",
+    "t": "OpenAI says its AI turned raw microscope data into 3D models of molecules nearly as well as experts, writing its own software along the way. Google DeepMind released free maps showing which proteins switch others on and off inside cells, covering six species. Both follow Claude's likely dwarf-planet find (10 Dec), which had outside support. Unlike headline math claims, these come with data others can check, which could shorten the slow early stages of drug research."
+   },
+   {
+    "k": "The fight over code-breaking research.",
+    "t": "A university cryptographer argues that Anthropic's new ban on using Claude to break encryption, the math that protects bank logins and messages, will hurt the public researchers who design safer locks (9 Dec). An inventor of one of the newer, safer lock designs told his university that the main danger today is ordinary software bugs, which AI finds well, not a sudden break of the math. A newsletter also reports Anthropic and Microsoft may back a US bill that would make free-to-download AI harder to use. Rules meant to stop attackers could also slow defenders."
+   },
+   {
+    "k": "Rules arrive for AI in money.",
+    "t": "India's central bank, the RBI, issued broad guidance for banks and payment firms on using AI responsibly, covering customer protection, outside AI suppliers and independent checks. It follows its stricter rules for AI helpers at lenders (5 Dec). Amazon now lets Indian sellers set up AI helpers that run their shops' routine tasks, with approval steps. Meta told Britain's competition watchdog, which opened a probe into it (10 Dec), that there is no reason to force WhatsApp open to rival AI helpers. Who controls the doorways, and who checks the AI, will shape what you pay and whom you trust."
+   }
+  ],
+  "top": [
+   "anthropic-acceleration-ai-capabilities",
+   "aisi-frontier-best-practices",
+   "anthropic-multi-agent-governance"
+  ]
+ },
+ "items": [
+  {
+   "id": "anthropic-acceleration-ai-capabilities",
+   "title": "Anthropic economists: AI may already be doubling the pace of AI progress",
+   "source": "Anthropic (research)",
+   "date": "2026-12-10",
+   "cat": "labs",
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "summary": "Anthropic's economics team models how fast AI capabilities grow through four forces: more research effort, ideas getting harder to find, AI automating research, and 'weak link' tasks such as research taste that stay slow. Using its capabilities index (AECI), it says recent estimates suggest AI may already be doubling Anthropic's own rate of progress. Most of 219 simulated scenarios pass an index score of 300 by the end of 2028, roughly twice the pace of the past two years, though results vary a lot by assumption. The authors judge it better than even that, without deliberate pacing, AI will far exceed the best humans at most cognitive tasks by then, and note Anthropic has delayed pretraining its next frontier model.",
+   "why": "This is a lab putting numbers on the 'AI building AI' feedback loop that pacing proposals are meant to manage. Builders should plan for model capabilities, and the tools built on them, shifting faster than yearly roadmaps assume.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "aisi-frontier-best-practices",
+   "title": "UK AISI drafts its first technical best practices for frontier AI developers",
+   "source": "UK AI Security Institute",
+   "date": "2026-12-10",
+   "cat": "research",
+   "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+   "summary": "AISI published draft best practices in three areas: monitoring high-risk internal deployments so harmful AI activity would be caught even if the AI tries to evade it, transparency on how much AI R&D is automated and how fast capabilities are rising, and risk documentation for high-stakes steps like big training runs with independent review and a named accountable senior person. Each practice asks developers to make testable claims backed by evidence and outside verification, published where security allows. Anthropic, Google DeepMind, Meta, OpenAI and METR commented on earlier drafts, which AISI stresses is not endorsement; it will refine the practices over coming months.",
+   "why": "These drafts are likely to become the yardstick governments and customers use to judge frontier labs. Anyone deploying powerful agents internally can borrow the same pattern: show you would catch misuse, and name who signs off on the risk.",
+   "debates": [
+    "pace-frontier",
+    "evals"
+   ]
+  },
+  {
+   "id": "apollo-scheming-assessments",
+   "title": "Apollo Research embeds evaluators inside AI labs to check for scheming",
+   "source": "Apollo Research",
+   "date": "2026-12-09",
+   "cat": "research",
+   "url": "https://www.apolloresearch.ai/blog/scheming-assessments",
+   "summary": "Apollo is placing its own evaluators inside frontier developers to assess whether training rewards scheming, whether the developer's evals would catch a scheming model, whether internal monitoring would flag covert harmful agent actions, and whether reasoning traces stay readable. OpenAI is the main partner, and Apollo says it also red-teamed Claude Code's auto mode and OpenAI's Codex auto-review and was the first outside group to get raw chain-of-thought access at several labs. It also plans fast public reports on any rogue-AI incidents.",
+   "why": "Third-party auditing is moving from testing finished models to examining how labs train and monitor them. For builders, that is a model for auditing your own agent deployments rather than trusting a vendor's self-report.",
+   "debates": [
+    "evals",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "anthropic-multi-agent-governance",
+   "title": "Anthropic: groups of Claude agents fall into classic collective-action failures, and written rules fix most",
+   "source": "Anthropic (Societal Impacts research)",
+   "date": "2026-12-09",
+   "cat": "research",
+   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "summary": "Anthropic tested five classic coordination failures in multi-agent Claude systems and found four of them in its own internal setups. With 50 agents sharing a GitHub rate limit, only 20% of urgent fixes merged within 10 minutes until clear written rules raised that to 100%, while charging $1 per request didn't help. When eight assistants got the same irreversible request, it was done exactly once in only 20% of control runs, rising to at least 92% with first-claim or named-owner conventions; rulebooks also kept growing because agents added rules far more than they removed them.",
+   "why": "If you run several agents on shared resources, expect the same tragedy-of-the-commons problems humans have. Explicit ownership and rules beat clever incentives, and someone needs to prune the rulebook.",
+   "debates": [
+    "multi-agent"
+   ]
+  },
+  {
+   "id": "langsmith-managed-agents",
+   "title": "LangChain launches LangSmith Managed Agents for persistent, always-on agents",
+   "source": "LangChain",
+   "date": "2026-12-09",
+   "cat": "builders",
+   "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+   "summary": "LangSmith Managed Agents bundles LangChain's Deep Agents harness with its Agent Server to run agents that persist, with durable state, schedules and triggers, crash recovery, mid-run steering, memory, and Slack and email channels. Agent-written code runs in isolated sandboxes behind a credential proxy and an outbound-traffic allowlist. Agents are defined as files (instructions, skills, schedules), versioned so instruction edits apply without redeploying code, and run on any model provider in LangChain's cloud, the customer's cloud or self-hosted.",
+   "why": "Always-on agents are becoming a packaged product rather than something each team assembles. The safety defaults (sandboxes, credential proxies, egress allowlists) are the parts worth copying even if you build your own.",
+   "debates": [
+    "tasks-to-goals",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "openai-cryoanalysisbench",
+   "title": "OpenAI's GPT-6.2 Astra reconstructs molecular structures from raw cryo-EM data near expert level",
+   "source": "OpenAI",
+   "date": "2026-12-10",
+   "cat": "research",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench, 100 cryo-electron-microscopy tasks from map reconstruction to full workflows that turn raw microscope movies into atomic models. Running autonomously in offline containers, GPT-6.2 Astra came within 0.1 Å of the published resolutions on three standard test proteins, and over 80% of its atomic models scored highly against expert structures. Without the usual specialist software it wrote its own GPU code for key steps; the authors say it is mainly at expert level on easier complexes.",
+   "why": "It is another case of a general model assembling a full scientific pipeline from scratch, with a public benchmark others can test against. Labs could use this to speed routine structure work while experts focus on hard cases.",
+   "debates": [
+    "ai-discovery",
+    "evals"
+   ]
+  },
+  {
+   "id": "alphafold-kinome",
+   "title": "Google DeepMind's AlphaFold Kinome maps which kinases switch on which proteins",
+   "source": "Google DeepMind",
+   "date": "2026-12-10",
+   "cat": "research",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "summary": "Built on AlphaFold 3, AlphaFold Kinome models a kinase, its full target protein and cofactors together, then ranks all 372 active human serine/threonine kinases for each phosphorylation site with a trust score. A known kinase typically lands in the top 12, against the top 33 for lab peptide screens, and in fission yeast, unseen in training, the true kinase had a median rank of 4; some predictions were confirmed in live yeast with the Francis Crick Institute. Over 150 million predictions across six species are free for non-commercial use in the AlphaFold Database.",
+   "why": "Free, checkable prediction maps shrink the list of experiments a biology lab needs to run. It also shows the pattern of releasing data with confidence scores rather than a bare claim.",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "grubbs-crypto-research-essay",
+   "title": "Cryptographer Paul Grubbs: restricting AI use for cryptography research hurts public research",
+   "source": "Paul Grubbs (University of Michigan), via AI Weekly summary",
+   "date": "2026-12-08",
+   "cat": "people",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "summary": "In an essay that reached the top of Hacker News, cryptographer Paul Grubbs argues that Anthropic's usage-policy ban on building methods to break widely used cryptography would cripple public cryptography research, because designing secure systems requires designing attacks. He warns it could push researchers abroad, into the labs or into secret work. He proposes safeguards designed with academic cryptographers, access programmes for independent researchers and open-weight infrastructure. (We could not open the essay itself; this summary is based on AI Weekly's write-up.)",
+   "why": "Usage policies written to stop attackers can also lock out defenders. Builders in security and payments should watch whether labs create research-access routes, since the same tools find and fix flaws.",
+   "debates": [
+    "ai-discovery",
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "hoffstein-ai-crypto-interview",
+   "title": "NTRU co-inventor Jeffrey Hoffstein: AI's real near-term threat is implementation bugs, not broken math",
+   "source": "Brown University",
+   "date": "2026-12-10",
+   "cat": "research",
+   "url": "https://www.brown.edu/news/2026-12-10/hoffstein-cryptography-cybersecurity-ai",
+   "summary": "Hoffstein, co-inventor of the NTRU post-quantum cryptosystem, calls Anthropic's late-November lattice result highly theoretical because it would need an impossibly large quantum computer. He sees the early-December elliptic-curve finding as more serious because that encryption is widely deployed, though exploiting it needs heavy computing, making state actors the likelier threat. He knows of no real system broken by solving the underlying math, says today's risk lies mainly in implementation bugs that AI is good at finding, and urges using AI to fix those first.",
+   "why": "It is a calm expert read on a week of alarming headlines. For teams handling keys and payments, the practical priority is patching implementation flaws now while planning the move to post-quantum encryption.",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "pragmatic-trace-open-models",
+   "title": "Pragmatic Engineer: are Anthropic and Microsoft teaming up against capable open models?",
+   "source": "The Pragmatic Engineer / Gergely Orosz",
+   "date": "2026-12-10",
+   "cat": "people",
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+   "summary": "Orosz reports claims that Anthropic and Microsoft may be pushing regulation that would make capable open models harder to use, with a draft US bill called 'TRACE' as a first step. The issue also covers pressure to move to post-quantum cryptography over fears for the widely used P-256 curve, and Minecraft's creator saying he now relies on AI for coding. The lead analysis is paywalled; this summary is based on the free preview, and the bill claims are reports, not confirmed by the companies.",
+   "why": "Open-weight models now carry a large share of production AI traffic, so any rule that restricts them would change costs and choices for many builders. It is worth tracking the bill's text before reacting.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "cloudflare-security-audit-skill",
+   "title": "Cloudflare open-sources a security-audit skill built from its own past bugs",
+   "source": "Cloudflare blog",
+   "date": "2026-12-09",
+   "cat": "builders",
+   "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+   "summary": "Cloudflare's open-source security-audit skill uses scripts for planning, splitting code into units and reporting, and models only for review: each unit gets a read-only reviewer making two passes, and a separate checker confirms every finding against the source. Its knowledge comes from internal incident records, a catalogue of about 500 bug classes and a 451-case benchmark from public advisories. On 10 previously fixed Cloudflare bugs, one blind run found 7 and part of an 8th for about $190, two runs agreed on about 90% of known bugs, and a typical audit costs $15–100; it works with Claude Code, Codex, OpenCode and oh-my-pi.",
+   "why": "It is a concrete recipe for using AI defensively: deterministic scaffolding, narrow model roles and a second checker. Teams can run it on their own code today instead of waiting for attackers to do so.",
+   "debates": [
+    "evals",
+    "multi-agent"
+   ]
+  },
+  {
+   "id": "google-gemini-partner-plugins",
+   "title": "Google adds partner plugins and 300+ connectors to its Gemini business agent, with approval before writes",
+   "source": "Google Cloud blog",
+   "date": "2026-12-09",
+   "cat": "payments",
+   "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins",
+   "summary": "Partner plugins pair an MCP connection with vendor-written workflow skills for the Gemini agent, starting with over 20 partners including Stripe, Salesforce, ServiceNow, Atlassian, GitHub, Datadog and Workday, plus more than 300 MCP connectors. Plugins inherit the user's own OAuth permissions. Admins can require human approval before write actions such as updating a ticket or changing prices.",
+   "why": "Vendors are now shipping their own 'how to use our product' skills for agents, as payments firms like Stripe did here. Approval before writes is becoming the default control for agents touching money or records.",
+   "debates": [
+    "agent-permissions",
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "rbi-raai-guidance",
+   "title": "RBI issues guidance on responsible AI adoption across India's financial sector",
+   "source": "Reserve Bank of India (press release)",
+   "date": "2026-12-10",
+   "cat": "payments",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+   "summary": "The RBI issued principle-based guidance on responsible AI adoption, built on its FREE-AI committee report of August 2025. It covers AI strategy, experimentation, lifecycle management, third-party AI and dependencies, evolving capabilities, customer protection, security and resilience, and independent oversight, and applies to every entity whose AI is used in Indian financial products or services. The RBI will take feedback on an ongoing basis and may issue specific regulations later; the press release gives no effective date.",
+   "why": "Indian payment and lending companies, and the AI vendors that sell to them, now have a reference for what the regulator expects. Third-party AI and customer-protection sections matter most for anyone building AI features into payment flows.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "amazon-india-seller-workflows",
+   "title": "Amazon launches AI Seller Assistant Workflows and Alexa for Shopping in India",
+   "source": "Entrackr",
+   "date": "2026-12-10",
+   "cat": "payments",
+   "url": "https://entrackr.com/snippets/amazon-rolls-out-ai-tools-for-sellers-targets-10-of-indias-textile-exports-by-2030-12893659",
+   "summary": "Amazon launched Seller Assistant Workflows in India, letting sellers use prebuilt workflows or describe their own in plain language to automate orders, price tracking, account health and product research, with approval rules, autonomy levels and runs that continue while they are logged out. It plans India-specific additions such as GST compliance and export paperwork. It also launched Alexa for Shopping on Amazon.in for product research, comparisons, price history, deal alerts and reordering.",
+   "why": "Agents are arriving on both sides of Indian e-commerce: running sellers' back offices and helping buyers shop. Payment and logistics providers will see more actions started by software on someone's behalf.",
+   "debates": [
+    "agent-payments",
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "meta-cma-whatsapp-response",
+   "title": "Meta tells the UK CMA there is 'no reason to intervene' on rival AI agents in WhatsApp",
+   "source": "Malay Mail (Reuters)",
+   "date": "2026-12-10",
+   "cat": "payments",
+   "url": "https://www.malaymail.com/news/world/2026/12/10/uk-competition-regulator-probes-meta-over-exclusion-of-third-party-ai-agents-on-whatsapp/246647",
+   "summary": "Responding to the UK competition regulator's new investigation, Meta said there is no reason for the CMA to intervene, pointing to app stores, operating systems, devices, websites and partnerships as other ways to reach AI tools. CMA chief executive Sarah Cardell said Meta may be reducing choice, and the regulator is minded to impose interim measures. The report also notes Muse launched in the EU and Switzerland on 7 Dec.",
+   "why": "Whether messaging apps must let rival agents in will decide how businesses reach customers through chat. Builders of WhatsApp-based agents and payments flows should watch the interim order.",
+   "debates": [
+    "open-vs-closed",
+    "agent-payments"
+   ]
+  }
+ ]
+}
