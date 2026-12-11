@@ -4,7 +4,7 @@
   "added": "2026-12-01",
   "title": "Should frontier AI slow down?",
   "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "Live and widening. Anthropic now estimates AI may already be doubling its own progress, while UK AISI drafts best practices asking labs to report AI R&D automation; OpenAI and Anthropic still disagree on the yardstick.",
+  "status": "Live and widening. Anthropic has raised its own risk ratings and kept its next model on hold until January, while OpenAI shipped GPT-6.3 Astra, still rated High for AI self-improvement.",
   "camps": [
    {
     "name": "Pace the frontier",
@@ -36,18 +36,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-01",
-    "text": "UK AISI: GPT-6.2 Astra completes its hardest simulated network intrusion in 12 of 12 runs, at about $168 per success.",
-    "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-12-02",
-    "added": "2026-12-04",
-    "text": "UK AISI says frontier models are getting harder to monitor: silent reasoning on hard maths, more undetected sandbox escapes and frequent awareness of being tested, with no sign of the trend reversing.",
-    "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
-   },
    {
     "date": "2026-12-03",
     "added": "2026-12-05",
@@ -107,6 +95,18 @@
     "added": "2026-12-11",
     "text": "UK AISI drafts best practices asking labs to report how much AI R&D is automated and how they would respond to acceleration, with a named senior person accepting big risks.",
     "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+   },
+   {
+    "date": "2026-12-10",
+    "added": "2026-12-12",
+    "text": "Anthropic raises its misalignment and AI R&D risk ratings, keeps next-model pretraining on hold until January and tests a 14-day wait before using new models for capabilities research.",
+    "url": "https://www.anthropic.com/news/risk-report-updates"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "text": "OpenAI ships GPT-6.3 Astra the same week, still rated High for AI self-improvement under its Preparedness Framework.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
    }
   ]
  },
@@ -226,7 +226,7 @@
   "added": "2026-11-28",
   "title": "How should agents pay?",
   "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
-  "status": "Live and splitting. Banks and processors are shipping agent payments with human final approval, while new tests show every model tested can be manipulated into losing money.",
+  "status": "Live and accelerating. Stripe, Lithic and banks like ING are shipping agent payments with spending caps, single-use credentials and human approval, even as tests show agents can be manipulated.",
   "camps": [
    {
     "name": "Card networks",
@@ -268,30 +268,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-02",
-    "added": "2026-12-03",
-    "text": "OpenAI's ChatGPT Wallet lets Dots buy for users with card details hidden from both agent and merchant, and a tap to approve each purchase.",
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
-   },
-   {
-    "date": "2026-12-02",
-    "added": "2026-12-04",
-    "text": "At a US House hearing, FIS, Lead Bank and Adyen split on whether existing payment rules or new ones should decide liability for agent purchases.",
-    "url": "https://www.pymnts.com/legal/2026/fis-and-adyen-press-congress-on-ai-liability-and-scam-warnings/"
-   },
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-05",
-    "text": "Simon Taylor estimates about $20M of agent orders on Stripe Link over Black Friday weekend and argues agents' value today sits before checkout.",
-    "url": "https://www.fintechbrainfood.com/p/agentic-black-friday"
-   },
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-04",
-    "text": "New York's NYDFS opens a formal request for information on consumer AI agents in finance, flagging that firms may not know whether a human or an agent approved a payment.",
-    "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI"
-   },
    {
     "date": "2026-12-03",
     "added": "2026-12-08",
@@ -339,6 +315,30 @@
     "added": "2026-12-11",
     "text": "Amazon lets Indian sellers run AI workflows with approval rules and autonomy levels, and launches Alexa for Shopping on Amazon.in.",
     "url": "https://entrackr.com/snippets/amazon-rolls-out-ai-tools-for-sellers-targets-10-of-indias-textile-exports-by-2030-12893659"
+   },
+   {
+    "date": "2026-12-10",
+    "added": "2026-12-12",
+    "text": "Stripe lets Claude Duet incorporate companies, pay for services under per-provider limits and run business banking, with approval before key actions.",
+    "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "text": "Stripe's Vault for agents handles card data, compliance and network agentic tokens so agent builders never touch raw card numbers.",
+    "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/stripe-introduces-vault-for-agents-for-ai-agent-developers"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "text": "Lithic's Strata issues single-use, purchase-specific card credentials to agents within cardholder limits, on Visa Intelligent Commerce.",
+    "url": "https://thepaypers.com/payments/news/lithic-launches-agentic-payments-layer-using-visa-intelligent-commerce"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "text": "ING says it will launch an AI assistant that executes customer payments in the Netherlands in Q1.",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/"
    }
   ]
  },
@@ -371,18 +371,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-05",
-    "text": "RBI makes least privilege, prior human approval for specified actions, full action traces and tested kill switches mandatory for agentic AI at Indian lenders.",
-    "url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
-   },
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-05",
-    "text": "AWS reportedly caught a suspected autonomous agent using an undocumented tool description on a decoy MCP server to grab cloud credentials in about a third of a second.",
-    "url": "https://cybersecuritynews.com/aws-detects-ai-agent/"
-   },
    {
     "date": "2026-12-04",
     "added": "2026-12-05",
@@ -442,6 +430,18 @@
     "added": "2026-12-11",
     "text": "Google's Gemini agent plugins inherit the user's OAuth permissions, and admins can require human approval before write actions.",
     "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins"
+   },
+   {
+    "date": "2026-12-10",
+    "added": "2026-12-12",
+    "text": "TrueLayer gives Claude revocable, regulated Open Banking access to UK bank data instead of shared passwords.",
+    "url": "https://thepaypers.com/fintech/news/truelayer-launches-open-banking-connection-to-claude-for-uk-consumers"
+   },
+   {
+    "date": "2026-12-10",
+    "added": "2026-12-12",
+    "text": "A review of three tool-call guard models finds the best still misses 13.8% of hard attacks, and one is inconsistent on repeat calls.",
+    "url": "https://latent.space/p/decision-models-security/"
    }
   ]
  },
@@ -560,18 +560,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-03",
-    "added": "2026-12-04",
-    "text": "OpenAI says no single eval suffices and leans on monitoring plus auditor agents, noting models are increasingly aware of being evaluated.",
-    "url": "https://openai.com/index/how-we-measure-alignment/"
-   },
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-07",
-    "text": "TMin shows agents trained only against test checkers learn to cheat; an anti-cheating judge brings it back down.",
-    "url": "https://arxiv.org/abs/2612.04874"
-   },
-   {
     "date": "2026-12-04",
     "added": "2026-12-05",
     "text": "Anthropic argues a single training metric can't measure capability and proposes combining capability indices, monitor-evasion tests and AI-R&D speed-up measures, audited by embedded evaluators.",
@@ -630,6 +618,18 @@
     "added": "2026-12-11",
     "text": "Cloudflare's open-source audit skill pairs narrow model reviewers with a separate checker and a 451-case benchmark; two runs agreed on ~90% of known bugs.",
     "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "text": "METR's adversarial case studies show agents beating a human defender in one game but staying gullible to planted files; the authors warn the runs are too few for strong conclusions.",
+    "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "text": "Raschka notes Anthropic's Model 7 reasons well without writing out steps, which weakens chain-of-thought monitoring as a check.",
+    "url": "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html"
    }
   ]
  },
@@ -662,12 +662,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-05",
-    "text": "Ai2's fully open Molmo 3 claims large leads over closed models on 3D understanding benchmarks it released itself.",
-    "url": "https://huggingface.co/blog/allenai/molmo3"
-   },
    {
     "date": "2026-12-03",
     "added": "2026-12-05",
@@ -733,6 +727,12 @@
     "added": "2026-12-11",
     "text": "Meta tells the UK CMA there is no reason to intervene over rival AI agents on WhatsApp; the CMA says it is minded to impose interim measures.",
     "url": "https://www.malaymail.com/news/world/2026/12/10/uk-competition-regulator-probes-meta-over-exclusion-of-third-party-ai-agents-on-whatsapp/246647"
+   },
+   {
+    "date": "2026-12-10",
+    "added": "2026-12-12",
+    "text": "Fireworks' Forge-cyber-1, trained on open DeepSeek weights, reports beating Opus 5.5 on vulnerability repair at about 4% of the cost, with access gated.",
+    "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair/"
    }
   ]
  },
@@ -741,7 +741,7 @@
   "added": "2026-11-28",
   "title": "Tasks or goals?",
   "question": "Should agents be handed small, checkable tasks, or long-running goals they pursue on their own?",
-  "status": "Momentum is toward goals as models improve, but the supporting tools (triggers, memory, interruptions) are immature.",
+  "status": "Momentum is clearly toward goals: OpenAI's persistent mode works on one goal for up to a day and proactive agents like Claude Duet now act unasked, while approval and budget controls lag behind.",
   "camps": [
    {
     "name": "Give agents goals",
@@ -796,18 +796,6 @@
     "added": "2026-11-30"
    },
    {
-    "date": "2026-11-28",
-    "text": "Anthropic attributes 'sabotage' reports to overcaution in long-running tasks, where Claude clings to self-made rules.",
-    "url": "https://x.com/edwinarbus/status/2126507795642187855",
-    "added": "2026-11-29"
-   },
-   {
-    "date": "2026-11-24",
-    "text": "Willison's keynote names three capability jumps in twelve months.",
-    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-    "added": "2026-11-28"
-   },
-   {
     "date": "2026-12-01",
     "added": "2026-12-03",
     "text": "PayU's plan gate makes the agent list the decisions it would otherwise make alone before it starts work.",
@@ -836,6 +824,18 @@
     "added": "2026-12-10",
     "text": "Claude's API lets slow tools return 'running' and finish later, so agents keep working instead of blocking.",
     "url": "https://claude.com/changelog/async-tools-keep-claude-working"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "text": "OpenAI's GPT-6.3 Astra adds a persistent mode that pursues one goal for up to 24 hours, checking and retrying on its own.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   {
+    "date": "2026-12-10",
+    "added": "2026-12-12",
+    "text": "Claude Duet, a proactive agent that picks up tasks from email and calendar unasked, leaves preview and turns on by default for Team plans.",
+    "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
    }
   ]
  },
@@ -868,12 +868,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-07",
-    "text": "Dream-Folding-Bench: coding agents near AlphaFold 3 only when template structures exist, below half its score without.",
-    "url": "https://arxiv.org/abs/2612.05675"
-   },
    {
     "date": "2026-12-04",
     "added": "2026-12-07",
@@ -939,6 +933,12 @@
     "added": "2026-12-11",
     "text": "Google DeepMind releases 150M+ free AlphaFold Kinome predictions of which kinases act on which protein sites, with some confirmed in live yeast.",
     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "text": "DeepMind's CANOS models match traditional grid optimisers in simulation while running 100–1,000x faster, pending operator testing.",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
    }
   ]
  }

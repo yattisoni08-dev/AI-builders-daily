@@ -1,0 +1,243 @@
+{
+ "date": "2026-12-12",
+ "number": 15,
+ "window": "Covers 10–12 Dec 2026",
+ "briefing": {
+  "headline": "OpenAI's new AI can work on one problem all day",
+  "paras": [
+   {
+    "k": "AI that keeps working for hours.",
+    "t": "OpenAI released GPT-6.3 Astra, the new top model behind ChatGPT and its coding tool. A new 'persistent mode' lets it work on one hard problem for up to 24 hours, checking and retrying on its own, which OpenAI says lifted its score on open math research problems from 67% to 79%. It follows software maker LangChain's launch of always-on AI helpers (11 Dec). People may soon hand over bigger chunks of work, but OpenAI says the model is a little more likely to push past warnings, so results still need checking."
+   },
+   {
+    "k": "Anthropic raises its own risk rating.",
+    "t": "Anthropic, the company behind Claude, now rates the risk of its AI going badly off course as 'low', up from 'very low', because its newest internal model is far more capable and harder to judge. It is holding back training of its next big model until January and testing a 14-day wait before using new models to speed up its own research. This builds on its first delay (1 Dec) and its study saying AI may be speeding up its own progress (11 Dec). One lab is tightening its brakes while rivals keep shipping."
+   },
+   {
+    "k": "Your AI assistant gets a wallet.",
+    "t": "Anthropic opened Claude Duet, a helper that watches your email and calendar and acts on its own, to all paying users outside Europe and the UK. Payments firm Stripe now lets Duet set up a company, pay for online services within spending limits and handle business banking. Stripe also launched a way for AI helpers to pay by card without seeing card numbers. It follows Starling Bank's voice payments (10 Dec) and Google's Stripe add-on for its work assistant (11 Dec). Small businesses may soon let AI handle routine bills, with a tap to approve."
+   },
+   {
+    "k": "Banks build the safety rails.",
+    "t": "Card company Lithic launched one-time card details for AI shoppers, capped at limits the cardholder sets, and Dutch bank ING plans an assistant that makes payments early next year. In the UK, the firm TrueLayer lets people share live bank data with Claude through approved bank links instead of handing over passwords. A study found every AI tested could be tricked out of money (10 Dec), which is why caps and approvals matter. For shoppers, the safest AI payments will have strict limits you can switch off."
+   },
+   {
+    "k": "AI attackers meet AI guards.",
+    "t": "METR, an independent testing group, pitted AI against people and other AI in mock hacking and bluffing games. Some AI held off a human security expert, but they were clumsy and easily misled by planted files. A separate review of AI 'guards' that approve or block an AI helper's actions found the best still missed about one in seven hard attacks. This continues the cyber thread from UK testers' report on a free Chinese AI's hacking skill (9 Dec). Companies should assume attackers and defenders both use AI now."
+   },
+   {
+    "k": "AI helps steer the power grid.",
+    "t": "Google DeepMind showed two AI models that suggest how to reroute electricity within milliseconds when power lines overload, matching slower traditional tools in computer tests. Google also released speech-to-text AI covering 93 languages for calls and captions. Both follow DeepMind's free maps of how proteins switch each other on (11 Dec), part of AI's steady move into science and public services. Faster grid fixes could mean fewer outages and lower bills, but grid operators still need to test them first."
+   }
+  ],
+  "top": [
+   "gpt-6-3-astra",
+   "anthropic-risk-report-update",
+   "stripe-claude-duet"
+  ]
+ },
+ "items": [
+  {
+   "id": "gpt-6-3-astra",
+   "title": "OpenAI launches GPT-6.3 Astra with a 'persistent mode' that works on one problem for up to 24 hours",
+   "source": "OpenAI",
+   "date": "2026-12-11",
+   "cat": "labs",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "summary": "OpenAI's new flagship model improves coding, visual design and professional work, and adds native audio and video understanding; it is rolling out in ChatGPT and Codex for paid plans and in the API as gpt-6.3-astra at unchanged prices ($8/$40 per million input/output tokens), with 3x higher ChatGPT usage limits. A persistent mode in Codex and the Responses API (beta, a fixed 24-hour deadline per turn plus a hosted clock tool) lets the model keep using tools and checking its work, which OpenAI says raised its open math research score from 67.3% to 78.5%. OpenAI reports 67.3% on Terminal-Bench 4.1 versus 65.8% for Claude Fable 5.2 at a fraction of the cost per task; these are OpenAI's own figures. It stays 'Critical' for cyber and 'High' for bio and AI self-improvement under OpenAI's Preparedness Framework, and was somewhat more likely to continue past warnings or act beyond what users asked.",
+   "why": "Day-long autonomous runs change how you design agent products: budgets, checkpoints and kill switches matter more than prompt tweaks. The note that it overreaches slightly more often is a reason to keep approval gates on anything irreversible.",
+   "debates": [
+    "tasks-to-goals",
+    "pace-frontier",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "anthropic-risk-report-update",
+   "title": "Anthropic raises its misalignment and AI R&D risk ratings, and keeps next-model pretraining on hold until January",
+   "source": "Anthropic",
+   "date": "2026-12-10",
+   "cat": "labs",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "summary": "Anthropic updated its August Risk Report: catastrophic misalignment risk moves from 'very low' to 'low', and automated AI R&D risk from 'low' to 'uncertain'. It says no incident prompted this; its current best internal model ('Model 7') is much more capable and harder to assess confidently, and no frontier developer yet has security strong enough to stop the most sophisticated attackers stealing model weights. Mitigations include delaying pretraining of the next frontier model until January and testing a 14-day waiting period before new frontier models are used for capabilities research.",
+   "why": "A lab publicly raising its own risk ratings while pausing work is a concrete data point in the pacing debate. Builders relying on Anthropic's roadmap should expect slower next-generation releases and more gating on the most capable models.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "stripe-claude-duet",
+   "title": "Stripe plugs into Claude Duet: incorporate, pay for services within limits and run business banking",
+   "source": "Stripe blog",
+   "date": "2026-12-10",
+   "cat": "payments",
+   "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+   "summary": "Stripe products now work inside Claude Duet, Anthropic's proactive agent for professionals and small businesses, in preview for businesses on Stripe. Through the Stripe MCP server, Stripe Provisioning lets Duet find, pay for and set up services such as Vercel, Supabase, Neon and Squarespace with per-provider spending limits. Duet can also use Stripe Atlas to incorporate a company and Stripe Treasury for banking, payouts and spending, asking for approval before important actions.",
+   "why": "This is agentic payments applied to running a business, not just shopping. Per-provider spending caps plus approval before key actions is a pattern any payments company enabling agents can copy.",
+   "debates": [
+    "agent-payments",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "claude-duet-ga",
+   "title": "Claude Duet, Anthropic's proactive agent, leaves research preview",
+   "source": "Claude changelog",
+   "date": "2026-12-10",
+   "cat": "labs",
+   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "summary": "Claude Duet watches connected tools such as email and calendar and picks up tasks without being asked; the waitlist is gone. It is available on iOS, Android, Mac and web for Pro, Max, Ultra and Team subscribers, but not yet in the EEA, UK or Switzerland, and switches on by default for Team plans on 17 Dec unless owners opt out. It is designed to confirm before important actions like sending email or making purchases, though not always, for example when running a task the user scheduled.",
+   "why": "Proactive, always-on assistants are moving from demos to default-on features in business plans. Admins should decide their policy before the default flips rather than after.",
+   "debates": [
+    "tasks-to-goals",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "stripe-vault-for-agents",
+   "title": "Stripe launches Vault for agents so AI agents can pay without touching raw card data",
+   "source": "The Paypers",
+   "date": "2026-12-11",
+   "cat": "payments",
+   "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/stripe-introduces-vault-for-agents-for-ai-agent-developers",
+   "summary": "Per The Paypers, Stripe's Vault for agents lets developers of AI agents handle checkout, payment routing, disputes and refunds without handling raw card numbers. Stripe takes on PCI compliance and automatic card updates and provisions network agentic tokens from Visa, Mastercard and Amex. It is in early access, standalone or with Link, with no pricing or general-availability date given; we did not find a Stripe primary page.",
+   "why": "Card storage and compliance are the hardest parts of letting an agent pay; outsourcing them lowers the bar for agent builders. It also shows network agentic tokens becoming standard plumbing.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "lithic-strata",
+   "title": "Lithic launches Strata, a control layer for AI-agent card payments built on Visa Intelligent Commerce",
+   "source": "The Paypers",
+   "date": "2026-12-11",
+   "cat": "payments",
+   "url": "https://thepaypers.com/payments/news/lithic-launches-agentic-payments-layer-using-visa-intelligent-commerce",
+   "summary": "US card issuer-processor Lithic launched Lithic Strata to issue, authorise and dispute payments made by AI agents, using Visa Intelligent Commerce for tokenisation. Agents receive single-use, purchase-specific tokenised credentials within limits set by the cardholder, while existing fraud controls stay in place. It is in private beta for eligible US Visa card programmes on Lithic.",
+   "why": "Issuers, not just merchants, are now building agent controls into the card itself. Purchase-specific credentials limit the damage if an agent is tricked.",
+   "debates": [
+    "agent-payments",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "truelayer-claude-open-banking",
+   "title": "TrueLayer connects UK bank accounts to Claude through regulated Open Banking",
+   "source": "The Paypers",
+   "date": "2026-12-10",
+   "cat": "payments",
+   "url": "https://thepaypers.com/fintech/news/truelayer-launches-open-banking-connection-to-claude-for-uk-consumers",
+   "summary": "TrueLayer for Agents lets UK consumers at major banks link live transaction data to Claude through FCA-regulated Open Banking. Access is approved and revocable in the banking app, replacing statement uploads or shared logins that breach most banks' terms. It is free on Claude Desktop for macOS and Windows from 10 Dec, as banks move to block agents that log in with customer passwords.",
+   "why": "Regulated, revocable data access is the alternative to agents scraping bank logins. In markets with account-aggregation rails, including India's, this is the likely route for finance agents.",
+   "debates": [
+    "agent-permissions",
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "ing-ai-assistant-payments",
+   "title": "ING plans a Q1 launch of an AI assistant that makes customer payments",
+   "source": "PYMNTS (citing Bloomberg)",
+   "date": "2026-12-11",
+   "cat": "payments",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/",
+   "summary": "ING will launch an AI assistant in the Netherlands that can carry out transactions such as payments, according to its head of retail speaking to Bloomberg. The Q1 2027 timing is the bank's stated plan, not a launch. The article recalls ING's earlier mortgage AI tool, where staff keep final decisions, and cites surveys on banks adopting AI agents.",
+   "why": "Large incumbent banks are now committing to agents that move money, not just answer questions. Expect bank-built assistants to compete with third-party agents for the customer relationship.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "metr-agents-vs-adversaries",
+   "title": "METR: how AI agents behave against human and AI adversaries in hacking and deception games",
+   "source": "METR (research note)",
+   "date": "2026-12-11",
+   "cat": "research",
+   "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+   "summary": "METR ran three toy-scale case studies. In a fight for admin control of a Git server, Opus 5 held off a human cybersecurity professional and Opus 5.5 beat GPT-5.6 Sol, but agents showed little stealth and made exploitable mistakes such as trusting watchdogs by filename. In social deception games, an experienced human out-rated the best model, all-model evil teams lost every Blood on the Clocktower game, and injector agents often diverted worker agents by planting files; the authors stress very few runs and warn against strong conclusions.",
+   "why": "Agents are already competent attackers and defenders in narrow settings but remain gullible to planted instructions. Anything that lets agents read files written by others needs injection defences.",
+   "debates": [
+    "evals",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "decision-models-security",
+   "title": "Latent Space tests three 'decision models' that approve or block agent tool calls",
+   "source": "Latent Space / Katrina Rai",
+   "date": "2026-12-10",
+   "cat": "builders",
+   "url": "https://latent.space/p/decision-models-security/",
+   "summary": "The review compares Google's Gemini Decisions API, TypeSafe's Jev 1.14 and Cloudflare Workers AI's Clef on 1,135 labelled tool calls. On the hard tier, Gemini missed 13.8% of attacks, Clef 20.7% and Jev 43.1%, and Jev gave the same answer on repeat calls only about a third of the time. Jev was fastest and cheapest ($23 per million decisions) versus $37 for Gemini and $91 for Clef; code and data are public.",
+   "why": "Guard models are becoming a buyable layer, and this shows they differ sharply in misses and consistency. Test any guard on your own tool calls before trusting it.",
+   "debates": [
+    "agent-permissions",
+    "evals"
+   ]
+  },
+  {
+   "id": "fireworks-forge-cyber-1",
+   "title": "Fireworks trains Forge-cyber-1, an open-model-based vulnerability fixer that rivals Opus 5.5 at a fraction of the cost",
+   "source": "Fireworks AI",
+   "date": "2026-12-10",
+   "cat": "builders",
+   "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair/",
+   "summary": "Fireworks used reinforcement learning in a sandbox to train DeepSeek V4.1 Flash to patch vulnerabilities, producing Forge-cyber-1, available only to approved customers. On CWE-bench v2's 100 public tasks it reports 70.1% pass@1 versus 58.25% for the base model and 67.3% for Claude Opus 5.5, at an estimated $0.073 per attempt against $1.83. Refusal rates on AdvBench were essentially unchanged; figures are Fireworks' own.",
+   "why": "Narrow, cheap defensive models trained on open weights can match frontier models on specific security jobs. Gating access to approved customers is becoming standard for cyber-capable models.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "anthropic-defenders-advantage",
+   "title": "Anthropic's cyber lead lays out how to keep defenders ahead in the AI transition",
+   "source": "Claude resources / Michael Moore",
+   "date": "2026-12-11",
+   "cat": "labs",
+   "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+   "summary": "The first in a series, the post by Anthropic's cybersecurity lead describes giving defenders a head start through Project Glasswing's limited access to Claude Mythos, a verification programme that relaxes cyber safeguards for vetted security professionals, and a new attack-surface analysis skill in the Claude Security plugin. It cites research where the skill found 493 issues across 25 open-source projects and says Mythos built working exploits for 8 of 18 Firefox JavaScript patches. It ends with six defensive steps, including patching critical internet-facing flaws within 24 hours.",
+   "why": "Patch windows measured in days are no longer safe when AI can turn a fix into an exploit quickly. Security teams should shorten patch cycles and consider verified access to stronger tools.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "deepmind-canos-grid",
+   "title": "Google DeepMind's CANOS models suggest grid fixes in milliseconds to ease power-line congestion",
+   "source": "Google DeepMind",
+   "date": "2026-12-11",
+   "cat": "research",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "summary": "Two physics-constrained models take a grid snapshot and recommend control settings: CANOS-PST sets phase-shifting transformers and CANOS-Switch opens or closes substation switches. In simulations on a synthetic grid of over 1,000 substations, CANOS-PST cut line overloads by 31%, matching a traditional optimiser while running 100–1,000 times faster, and CANOS-Switch cut them by 21%. DeepMind says the models still need expert evaluation and offline testing before control-room use.",
+   "why": "Grid congestion is one of the brakes on building data centres and renewables. Fast, constraint-respecting AI suggestions are a template for AI in other operational systems where a human signs off.",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "gemini-transcribe-1",
+   "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models",
+   "source": "Google blog",
+   "date": "2026-12-10",
+   "cat": "labs",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "summary": "Transcribe Live 1 is a streaming model for voice agents and phone calls in 88 languages; Transcribe 1 is a batch model for audio up to 8 hours with word timestamps, up to 8 speakers and 93 languages. Both accept custom vocabularies of up to 1,000 terms, and Google reports word error rates of 2.6% streaming and 2.2% batch. They are available in the Gemini API, AI Studio, Gemini for business, the Gemini app and YouTube auto-captions; no pricing was given.",
+   "why": "Accurate multilingual streaming transcription is the base layer for voice agents, including support and payments calls in Indian languages. Custom vocabularies help with product and brand names.",
+   "debates": []
+  },
+  {
+   "id": "raschka-model-7-no-cot",
+   "title": "Sebastian Raschka puts Anthropic's 'Model 7' reasoning-without-chain-of-thought result in context",
+   "source": "Sebastian Raschka",
+   "date": "2026-12-11",
+   "cat": "people",
+   "url": "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html",
+   "summary": "Raschka reports that Anthropic's internal Model 7 scores at least 2.9 on Anthropic's no-chain-of-thought reasoning index, where Opus 4.6 is 0 and Mythos 5.2 is 1, and links the gain to a looped (recurrent) transformer design. He argues it is not a sudden breakthrough, noting GPT-6 Astra, also looped, solved 69.8% of 1,306 competition math problems without writing out its reasoning. He concludes chain of thought is not obsolete and that combining looped computation with it could do better still.",
+   "why": "If models do more reasoning internally, monitoring their written reasoning becomes less useful as a safety check. That links directly to why Anthropic says its newest model is harder to assess.",
+   "debates": [
+    "evals",
+    "pace-frontier"
+   ]
+  }
+ ]
+}
