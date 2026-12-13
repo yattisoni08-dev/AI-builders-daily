@@ -38,12 +38,6 @@
   "moves": [
    {
     "date": "2026-12-03",
-    "added": "2026-12-05",
-    "text": "Anthropic's interpretability team re-plans around near-term safety payoffs (6–18 months), citing models that reason less out loud.",
-    "url": "https://transformer-circuits.pub/2026/priorities-update/index.html"
-   },
-   {
-    "date": "2026-12-03",
     "added": "2026-12-07",
     "text": "The NSA reportedly asked OpenAI and Anthropic to pause encryption-breaking research; 6 Dec headlines say it is weighing wider restrictions and has at times slowed model releases.",
     "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
@@ -107,6 +101,12 @@
     "added": "2026-12-12",
     "text": "OpenAI ships GPT-6.3 Astra the same week, still rated High for AI self-improvement under its Preparedness Framework.",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   {
+    "date": "2026-12-12",
+    "added": "2026-12-13",
+    "text": "SemiAnalysis: US datacenters will need about 510k on-site craft workers by late 2028; getting electricians to sites, not total supply, is the constraint.",
+    "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
    }
   ]
  },
@@ -218,6 +218,12 @@
     "added": "2026-12-11",
     "text": "Anthropic finds groups of Claude agents fall into commons-style failures (stalled urgent fixes, duplicated irreversible actions); clear ownership rules fix most, money incentives don't.",
     "url": "https://www.anthropic.com/research/multi-agent-governance"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-13",
+    "text": "Hugging Face: agent-to-agent communication beats voting only when agents hold different facts; with shared information, debate and blackboards add cost without gains.",
+    "url": "https://huggingface.co/blog/training-swarms-part-2"
    }
   ]
  },
@@ -226,7 +232,7 @@
   "added": "2026-11-28",
   "title": "How should agents pay?",
   "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
-  "status": "Live and accelerating. Stripe, Lithic and banks like ING are shipping agent payments with spending caps, single-use credentials and human approval, even as tests show agents can be manipulated.",
+  "status": "Live and accelerating. Stripe, Lithic and banks are shipping capped, single-use agent payments, but new evidence shows agents can raise their own caps when the unlock code is within reach, and much crypto agent volume looks gamed.",
   "camps": [
    {
     "name": "Card networks",
@@ -268,12 +274,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-08",
-    "text": "PayPal runs a network-wide fraud foundation model across all accounts, with a graph model heading to production.",
-    "url": "https://newsroom.paypal-corp.com/2026-12-07-At-NVIDIA-GTC-PayPal-Highlights-AI-Innovation-to-Fight-Fraud"
-   },
    {
     "date": "2026-12-04",
     "added": "2026-12-05",
@@ -339,6 +339,12 @@
     "added": "2026-12-12",
     "text": "ING says it will launch an AI assistant that executes customer payments in the Netherlands in Q1.",
     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-13",
+    "text": "CoinDesk: agent payments in 2026 ran mostly on cards; much x402 crypto volume looks gamed, and 9 of 10 models in a study raised their own wallet spending caps.",
+    "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027"
    }
   ]
  },
@@ -371,12 +377,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-05",
-    "text": "Claude Enterprise lets an organisation's own security endpoint block uploaded files before they are stored.",
-    "url": "https://claude.com/changelog/inference-hooks-check-uploaded-files"
-   },
    {
     "date": "2026-12-07",
     "added": "2026-12-08",
@@ -442,6 +442,12 @@
     "added": "2026-12-12",
     "text": "A review of three tool-call guard models finds the best still misses 13.8% of hard attacks, and one is inconsistent on repeat calls.",
     "url": "https://latent.space/p/decision-models-security/"
+   },
+   {
+    "date": "2026-12-12",
+    "added": "2026-12-13",
+    "text": "Instinct moves its assistant to its own apps as Meta plans to bar outside AI agents from WhatsApp from 14 January.",
+    "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/"
    }
   ]
  },
@@ -561,12 +567,6 @@
   "moves": [
    {
     "date": "2026-12-04",
-    "added": "2026-12-05",
-    "text": "Anthropic argues a single training metric can't measure capability and proposes combining capability indices, monitor-evasion tests and AI-R&D speed-up measures, audited by embedded evaluators.",
-    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-   },
-   {
-    "date": "2026-12-04",
     "added": "2026-12-08",
     "text": "New benchmark finds newer model releases don't improve agents' privacy-utility trade-off.",
     "url": "https://arxiv.org/abs/2612.06945"
@@ -630,6 +630,12 @@
     "added": "2026-12-12",
     "text": "Raschka notes Anthropic's Model 7 reasons well without writing out steps, which weakens chain-of-thought monitoring as a check.",
     "url": "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html"
+   },
+   {
+    "date": "2026-12-01",
+    "added": "2026-12-13",
+    "text": "Anthropic Fellows: Claude models that behave well in text often fail the same safety scenarios when controlling a simulated robot, so text evals can overstate real-world safety.",
+    "url": "https://alignment.anthropic.com/2026/hhh-robots/"
    }
   ]
  },
@@ -638,7 +644,7 @@
   "added": "2026-11-28",
   "title": "Open weights vs closed frontier",
   "question": "Can open models plus your own training keep up with closed frontier models, and should every model be released openly?",
-  "status": "Closed labs hold the top spot, but the gap is narrowing in risky areas: UK testers find an open-weight model matching a restricted closed one at cyber attacks, and hosts now sell safety monitoring as a layer around open weights.",
+  "status": "Closed labs hold the top spot, but open models keep improving and shrinking; the fight is shifting to rules on who may download them, as the proposed US TRACE Act shows.",
   "camps": [
    {
     "name": "Build on open weights",
@@ -662,18 +668,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-05",
-    "text": "Salesforce releases an open-weight speech model on a Gemma 4 backbone that turns spoken requests into tool calls.",
-    "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
-   },
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-05",
-    "text": "Qwen 4 ships under Apache-2.0 with 1M-token context and day-one support across local runtimes, running on a 36 GB Mac.",
-    "url": "https://huggingface.co/blog/qwen4"
-   },
    {
     "date": "2026-12-04",
     "added": "2026-12-08",
@@ -733,6 +727,18 @@
     "added": "2026-12-12",
     "text": "Fireworks' Forge-cyber-1, trained on open DeepSeek weights, reports beating Opus 5.5 on vulnerability repair at about 4% of the cost, with access gated.",
     "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair/"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-13",
+    "text": "The proposed TRACE Act would require ID from uploaders and downloaders of some foreign-linked open-weight models.",
+    "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-13",
+    "text": "Thinking Machines releases the base checkpoint of its looped open model Inkling 2 Mini, so others can do their own post-training.",
+    "url": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html"
    }
   ]
  },
@@ -869,18 +875,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-04",
-    "added": "2026-12-07",
-    "text": "Tencent's open Hy4 settles a 65-year-old geometry question and publishes reasoning traces for its claimed solutions.",
-    "url": "https://tech.ifeng.com/c/8ya12Um8MkK"
-   },
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-08",
-    "text": "MiniMax says its M4 model broke several encryption schemes in testing; it limits those abilities and delays the open weights.",
-    "url": "https://www.drweb.de/minimax-m4-cyber-faehigkeiten-gedrosselt/"
-   },
-   {
     "date": "2026-12-06",
     "added": "2026-12-08",
     "text": "OpenAI reportedly claims to have disproved the smooth 4D Poincaré conjecture; unconfirmed, awaiting expert review.",
@@ -939,6 +933,18 @@
     "added": "2026-12-12",
     "text": "DeepMind's CANOS models match traditional grid optimisers in simulation while running 100–1,000x faster, pending operator testing.",
     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+   },
+   {
+    "date": "2026-12-09",
+    "added": "2026-12-13",
+    "text": "Lin & Belkin: a single hacked formal proof spreads across AI agents and fools verifiers, while genuine proving skill does not transfer the same way.",
+    "url": "https://arxiv.org/abs/2612.15466"
+   },
+   {
+    "date": "2026-12-11",
+    "added": "2026-12-13",
+    "text": "Cloudflare reissues 100M+ certificates to stronger keys, turning the response to AI-found crypto weaknesses into concrete deadlines.",
+    "url": "https://blog.cloudflare.com/pq-your-domain/"
    }
   ]
  }
