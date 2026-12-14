@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-15",
+ "number": 18,
+ "window": "Covers 13–15 Dec 2026 (people's blogs and essays: last 14 days)",
+ "briefing": {
+  "headline": "ChatGPT can now use your Mac while you watch",
+  "paras": [
+   {
+    "k": "AI starts working your computer.",
+    "t": "OpenAI's new Skydive lets ChatGPT watch a Mac's screen as live video and click, type and switch apps while you watch, which OpenAI says is over ten times faster than before. Google made its Gemini helper's Agent tab free in the US and three other countries, to run errands across email, calendar and the web, even phoning businesses. That follows Google giving business AI helpers their own work accounts (10 Dec). Chores like filing and booking can now be handed off, so checking the helper's work becomes part of the job."
+   },
+   {
+    "k": "AI helpers reach the checkout.",
+    "t": "Google's free helper can pay with Google Pay in the US. MoneyHash, a Dubai payments company, announced a service that lets AI helpers browse a shop's stock, get spending limits the customer approved in advance, and pay (a company announcement, early access only). It comes a day after Estonia's LHV bank let AI helpers prepare payments that customers approve (14 Dec). For shoppers, setting limits is becoming as normal as setting a PIN; for shops, being readable by AI buyers is part of selling."
+   },
+   {
+    "k": "A regulator keeps WhatsApp open.",
+    "t": "Britain's competition watchdog ordered Meta to keep letting outside AI helpers work on WhatsApp while it investigates, five days after opening its inquiry (10 Dec). Meta could be fined up to 5% of its global sales if it breaks the order. One rival helper, Instinct, had already started moving to its own apps (13 Dec). Which AI helper you can use inside apps you already rely on may now be decided partly by regulators, which affects choice and prices."
+   },
+   {
+    "k": "Who decides when AI is safe?",
+    "t": "Anthropic's boss, Dario Amodei, told US TV he wants an industry-wide slowdown, after his company paused training its next AI system (12 Dec). Britain's prime minister said US tech leaders agreed to help build global rules with independent safety checks, though nothing is binding. Dean Ball, writing on OpenAI's site, suggests required insurance, so insurers price the risk. This builds on a call for shared audit standards (14 Dec). Outside checks would make 'this AI is safe' mean something you can trust."
+   },
+   {
+    "k": "Grading AI is still unreliable.",
+    "t": "Google engineers found that the standard automatic grader for a travel-booking AI missed broken bookings and changed its verdict on 7 of 24 cases when simply run again. Researcher Eugene Yan showed one AI scoring anywhere from 58% to 72% depending on who did the grading. LangChain likewise judged its AI by real outcomes (14 Dec). Treat any 'scores 70%' claim with care: businesses need to test AI on their own work before trusting it."
+   },
+   {
+    "k": "Cheaper AI, and new road signs.",
+    "t": "Chinese lab DeepSeek upgraded its low-cost AI model, which it says now handles long tasks on a computer far better, at the same price. Google proposed open rules so AI helpers can find online tools and other helpers, with ID checks to block impostors. Anthropic opened tools for companies to control which add-ons staff's Claude can use. After a fast, cheap free model arrived (14 Dec), capable AI keeps getting cheaper, so the hard part is controlling what it may touch."
+   }
+  ],
+  "top": [
+   "openai-skydive-computer-use",
+   "google-gemini-free-agent-tab",
+   "cma-whatsapp-interim-order"
+  ]
+ },
+ "items": [
+  {
+   "id": "openai-skydive-computer-use",
+   "title": "OpenAI launches Skydive, real-time computer use inside the ChatGPT Mac app",
+   "source": "OpenAI",
+   "date": "2026-12-14",
+   "cat": "labs",
+   "url": "https://openai.com/index/meet-skydive/",
+   "summary": "Skydive streams a live video feed of the Mac desktop, plus the user's voice, to ChatGPT instead of working from a loop of screenshots, so it can click, type and move between apps while the user watches and redirects it. OpenAI claims responses are 17x faster on the Default tier and 26x on Fastest than ChatGPT's earlier computer use with GPT-6.1 Terra, with similar OSWorld 2.1 accuracy and average task time falling from about 11 minutes to about 2. It is rolling out to Pro users outside the EEA, UK and Switzerland and to Business Premium users, drawing on existing usage limits; safeguards include real-time checks, a pause of a few seconds before sending messages or permanently deleting files, and handing control back when the user moves the mouse.",
+   "why": "Computer use is moving from a slow demo to something fast enough for everyday desktop work, which opens up apps that have no API. Builders of desktop software should assume an agent may be driving their UI and design confirmations that a human can see and interrupt.",
+   "debates": [
+    "agent-permissions",
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "google-gemini-free-agent-tab",
+   "title": "Google makes its Gemini agent free for consumers, with Google Pay checkout and a multitasking Gemini Live",
+   "source": "Google / Josh Woodward",
+   "date": "2026-12-14",
+   "cat": "labs",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "summary": "A new Agent tab in the Gemini app runs ongoing tasks across Gmail, Calendar, Drive and the web, such as morning rundowns, flagging unpaid invoices and double-bookings, tracking deals, checking out with Google Pay (US only) and phoning businesses. Web tasks run in isolated virtual machines on Google Cloud, and the agent is free in the US, Canada, Australia and South Korea, with more countries planned for early 2027. In a companion post, Google says Gemini Live can now run several tasks in parallel, keep working after the phone is locked and ask before sending email or editing shared documents.",
+   "why": "A free, general-purpose agent with payment and phone abilities sets a consumer baseline that paid assistants must beat. Merchants and service businesses should expect more orders and calls to arrive through agents rather than people.",
+   "debates": [
+    "tasks-to-goals",
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "deepseek-v4-1-flash-1214",
+   "title": "DeepSeek updates V4.1-Flash with parallel tool calls and much stronger computer use",
+   "source": "DeepSeek (API updates)",
+   "date": "2026-12-14",
+   "cat": "labs",
+   "url": "https://api-docs.deepseek.com/updates",
+   "summary": "DeepSeek replaced V4.1-Flash with the 1214 checkpoint on its web app, mobile app and API under the same model name and unchanged pricing, and says it was trained on a mix of NVIDIA and Huawei Ascend 950DT chips. DeepSeek-reported scores include 61.1 on Terminal-Bench 4.1 and 83.3 on OSWorld V2.1, with coding-agent scores run inside the Claude Code framework; VentureBeat reports this is up from 39.2 and 74.9 for the previous checkpoint and that the weights are MIT-licensed. The update adds parallel tool calls and longer-horizon computer use, supported in DeepSeek's own harness, Codex, Claude Code and OpenCode.",
+   "why": "The most-used model on OpenRouter just got a large agentic upgrade at the same low price, which keeps pressure on closed-model pricing. All scores are vendor-reported, so test on your own tasks before switching.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "cma-whatsapp-interim-order",
+   "title": "UK CMA orders Meta to keep rival AI agents working on WhatsApp during its probe",
+   "source": "UK Competition and Markets Authority",
+   "date": "2026-12-14",
+   "cat": "builders",
+   "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+   "summary": "Five days after opening an abuse-of-dominance investigation, the CMA imposed interim measures requiring Meta to let third-party AI agents keep operating on WhatsApp on the terms that applied before the probe began. The regulator is concerned Meta may be shutting out rivals while giving its own agent, Muse, prominent placement. Breaching the order can bring fines of up to 5% of worldwide turnover, plus daily penalties.",
+   "why": "It is the first regulator order that protects AI agents' access to a dominant messaging platform. Teams building assistants on top of big platforms now have a precedent that cutting them off can be challenged, at least in the UK.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "claude-plugins-api-ga",
+   "title": "Anthropic's Plugins API for Claude Enterprise is generally available",
+   "source": "Anthropic (Claude changelog)",
+   "date": "2026-12-14",
+   "cat": "builders",
+   "url": "https://claude.com/changelog/plugins-api-is-generally-available",
+   "summary": "Eligible Claude Enterprise organisations can now manage plugins from their own tools and release pipelines: list and publish plugins and versions, pin the version members receive, set who can use each plugin, download a version's files for review and check a Git marketplace before connecting it. It needs an Enterprise Admin API key with plugin read and write scopes, and the example given is a pipeline that rolls members back to an earlier version. The API reference notes that response values for content scans change format when the beta header is dropped, which may break string comparisons on upgrade.",
+   "why": "Company-wide agent extensions are becoming software that is released, pinned and rolled back like any other dependency. That makes it practical for IT teams to govern what their staff's AI can do.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "claude-home-screen-widgets",
+   "title": "Claude can now build custom phone Home Screen widgets from a description",
+   "source": "Anthropic (Claude resources)",
+   "date": "2026-12-14",
+   "cat": "labs",
+   "url": "https://claude.com/resources/articles/make-widgets",
+   "summary": "In a beta for Pro, Max and Ultra plans, users describe a widget and Claude builds it for iPhone, iPad (iOS 26.4+) or Android 12+. Each widget can pull from one connected app or approved websites and can call Claude itself, for example to summarise meeting notes, refreshing roughly every 15 to 60 minutes even when the app is closed and pausing after seven days without the app being opened. Widgets count toward plan limits, can't be shared yet, and most health and finance connectors are not supported.",
+   "why": "Small personal software made on demand is reaching the phone's home screen. Apps whose value is a glanceable number or list now compete with widgets users can make themselves.",
+   "debates": []
+  },
+  {
+   "id": "dean-ball-ai-insurance",
+   "title": "Dean Ball: mandatory insurance could pace frontier AI better than regulators",
+   "source": "OpenAI (Intelligence Age series) / Dean Ball",
+   "date": "2026-12-14",
+   "cat": "people",
+   "url": "https://openai.com/index/is-insurance-the-answer/",
+   "summary": "Ball argues that required insurance is a middle path between self-regulation and drug-style pre-approval, because insurers have money at stake in pricing risk accurately. He proposes that the largest developers insure against losing control of frontier agents in internal deployments, with insurers underwriting on testing, security, alignment and monitoring checked by independent assessors, and a refusal to insure acting as a brake. He also suggests a mutual insurance pool that requires sharing safety research and limits on assessor staff holding AI equity, while conceding insurance does not address misuse, labour effects or democracy; the post says these are his views, not necessarily OpenAI's.",
+   "why": "Insurance is a concrete mechanism for turning safety claims into prices, which would reach deployers too. Builders selling into regulated industries may meet insurer questionnaires before they meet regulators.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "amodei-60-minutes",
+   "title": "Dario Amodei on 60 Minutes calls for an industry-wide AI slowdown and a 'circuit-breaker'",
+   "source": "CBS News",
+   "date": "2026-12-13",
+   "cat": "labs",
+   "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+   "summary": "Anthropic's CEO repeated that the company delayed training its next model by six weeks and called for an industry-wide slowdown and a circuit-breaker to keep AI development at a pace humans can follow. He said researchers do not fully understand how the models work and that, if improving AI proved fundamentally unsafe, stopping might be the right choice. He disputed a colleague's estimate of a greater than 10% chance of AI killing humanity within a decade, saying the aim is close to zero risk at each step (aired 13 Dec US time).",
+   "why": "A lab leader is now arguing on prime-time TV for limits that would apply to his rivals. If a coordinated slowdown gains support, release schedules that builders plan around could stretch.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "burnham-miami-ai-safety",
+   "title": "UK PM Burnham says US AI leaders backed building global consensus on AI guardrails",
+   "source": "ITV News",
+   "date": "2026-12-14",
+   "cat": "research",
+   "url": "https://www.itv.com/news/2026-12-14/burnham-met-ai-leaders-in-miami-ahead-of-g20-summit-no-10-says",
+   "summary": "Ahead of the G20 summit in Miami, UK Prime Minister Andy Burnham met Sam Altman, Tim Cook, Marc Benioff and Anthropic's head of global affairs, and Downing Street said the companies agreed to help build international consensus on the UK's plans for AI guardrails. Reuters-based coverage says the proposal centres on human oversight, transparency and independent verification, so companies would no longer grade their own safety, with the UK AI Security Institute in a central role. The agreement is preliminary and not binding; a longer-term compact is due under the UK's 2027 G20 presidency.",
+   "why": "Independent verification is becoming the common thread in government plans. Labs, and eventually companies deploying their models, should expect outside testing to become a condition of operating in some markets.",
+   "debates": [
+    "pace-frontier",
+    "evals"
+   ]
+  },
+  {
+   "id": "google-ard-ai-catalog",
+   "title": "Google proposes AI Catalog and ARD, open specs for agents to discover tools and other agents safely",
+   "source": "Google Developers Blog / Junjie Bu, Alan Blount",
+   "date": "2026-12-14",
+   "cat": "builders",
+   "url": "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+   "summary": "AI Catalog lets a site publish a machine-readable inventory at a well-known address, and Agentic Resource Discovery (ARD) builds on it with search manifests, runtime queries and referrals, indexing agent plugins, skills, MCP servers and A2A agents. Google says ARD was co-developed with Microsoft and GitHub and co-authored by Cisco, with support claimed from SAP, AWS, Snowflake and Hugging Face. The post requires trust controls such as proof of namespace ownership, signed provenance and keeping discovery separate from permission to act.",
+   "why": "Agents need a directory to find tools, and a directory without identity checks is an attack surface. If this spreads, publishing a signed catalog file may become as routine for agent-facing services as a sitemap is for search.",
+   "debates": [
+    "context-engineering",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "google-adk-custom-graders",
+   "title": "Google: built-in AI graders missed broken bookings and flip-flopped; custom graders fixed it",
+   "source": "Google Developers Blog / Dima Melnyk, Naveksha Sood",
+   "date": "2026-12-14",
+   "cat": "builders",
+   "url": "https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/",
+   "summary": "Using a sample travel-concierge agent and 24 simulated bookings (19 with failures), the authors show the generic task-success grader caught 13 to 18 of the 19 broken sessions across runs and changed its verdict on 7 of 24 sessions between identical reruns. They built four custom graders, mixing code checks and rubric-based AI judges, and calibrated them against a human expert's labels until all 20 held-out grades matched. After four prompt fixes, the share of runs passing every check rose from 21% to 72%, though the authors caution the sample is small.",
+   "why": "Off-the-shelf judges are noisy on domain tasks. A few code checks plus a calibrated rubric are a cheap way to get grades you can trust before tuning prompts.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "eugeneyan-neurips-keynote",
+   "title": "Eugene Yan's NeurIPS keynote: single eval scores hide grader errors, noise and cost",
+   "source": "Eugene Yan",
+   "date": "2026-12-12",
+   "cat": "people",
+   "url": "https://eugeneyan.com/speaking/neurips-2026",
+   "summary": "Yan shows the same web agent scoring 61.3% with human graders, 71.8% with one AI judge and 58.3% with another, and 23 runs of one benchmark ranging from 57.9% to 76.8%. He proposes reliability bars measured by passing every one of several repeats: about 80% for assistants, 95% for supervised work and 99.5% for autonomous use. He also argues evals should count human review and rework, citing a GDPval example where a task cost about $360 for an expert alone and about $402 with an AI once review was added.",
+   "why": "Headline benchmark numbers can swing by double digits on grading choices alone. Teams should report repeat-pass reliability and total cost including human time, not one average.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "moneyhash-a-stream",
+   "title": "MoneyHash launches a-stream so AI agents can browse, get consent and pay through merchants' existing providers",
+   "source": "MoneyHash (press release via ACCESS Newswire)",
+   "date": "2026-12-14",
+   "cat": "payments",
+   "url": "https://finance.yahoo.com/technology/ai/articles/moneyhash-launches-stream-infrastructure-connecting-135000288.html",
+   "summary": "Dubai-based payment orchestrator MoneyHash announced a-stream, which has three parts: a real-time agent-readable catalogue of products, prices and stock; pre-approved spending with limits and an expiry; and payments routed through the merchant's existing providers. It is in limited early access for selected enterprise merchants, with connections to public AI agents rolling out through pilot partners. This is a company press release with no usage figures.",
+   "why": "Orchestrators are packaging catalogue, consent and payment into one agent-ready layer, so merchants don't have to rebuild checkout for each AI assistant. The consent piece mirrors the capped, time-limited approvals banks are adopting.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "apify-agentic-commerce",
+   "title": "Apify's CEO on agentic commerce: paying developers per result, x402 and machine payments",
+   "source": "Latent Space / swyx with Jan Čurn",
+   "date": "2026-12-08",
+   "cat": "payments",
+   "url": "https://latent.space/p/apify/",
+   "summary": "Apify, a marketplace of web-scraping and automation tools called Actors, says it paid developers more than $2M in October, about four times a year earlier. The episode demos an agent paying per result for an event-scraping tool and discusses x402 and the Machine Payments Protocol for agent payments. Čurn also recounts how a three-digit invoice numbering scheme once capped Apify at 1,000 invoices a day.",
+   "why": "Agents buying tools per call is one of the first real agent-payment markets. Billing systems built for monthly invoices need per-result pricing and machine-friendly payment rails.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "cbi-ai-fintech-attack",
+   "title": "India's CBI arrests three over an alleged AI-enabled cyberattack on a fintech",
+   "source": "MediaNama / Azdhan Basha",
+   "date": "2026-12-14",
+   "cat": "payments",
+   "url": "https://www.medianama.com/2026/12/223-cbi-ai-cyberattack-fintech/",
+   "summary": "The Central Bureau of Investigation searched sites in nine states and arrested three people over an alleged AI-enabled attack on an unnamed fintech that caused losses of over Rs 26 crore, and froze a crypto wallet. It says the three acted as a mule-account aggregator, a handler and an end beneficiary. MediaNama lists earlier reported losses at PayU and Razorpay and in non-bank lenders; the 'AI-enabled' label is the agency's allegation.",
+   "why": "Indian payment firms are now facing attacks that investigators attribute to AI tooling. Fraud and security teams should assume faster, automated probing of their systems and mule networks.",
+   "debates": []
+  }
+ ]
+}

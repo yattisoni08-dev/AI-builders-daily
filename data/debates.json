@@ -4,7 +4,7 @@
   "added": "2026-12-01",
   "title": "Should frontier AI slow down?",
   "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "Live and widening. Anthropic has raised its own risk ratings and kept its next model on hold until January, while OpenAI shipped GPT-6.3 Astra, still rated High for AI self-improvement.",
+  "status": "Live and widening. Amodei is now publicly calling for an industry-wide slowdown while rivals ship; proposals for outside checks range from independent verification (UK) to mandatory insurance (Dean Ball).",
   "camps": [
    {
     "name": "Pace the frontier",
@@ -36,18 +36,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-05",
-    "text": "Anthropic publishes its pretraining loss trend in reply to OpenAI's loss-based limits proposal, agreeing on transparency but arguing loss misses RL gains, is gameable and should be one of several pacing measures.",
-    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
-   },
-   {
-    "date": "2026-12-05",
-    "added": "2026-12-07",
-    "text": "METR note: OpenAI's pretraining curve bent sharply but capability indices didn't jump, because gains also come from using long reasoning well, a problem for single-number speed limits.",
-    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
-   },
    {
     "date": "2026-12-07",
     "added": "2026-12-08",
@@ -103,10 +91,22 @@
     "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
    },
    {
-    "date": "2026-12-04",
-    "added": "2026-12-14",
-    "text": "Miles Brundage: frontier audits need government-backed standards on risk thresholds and controls, not company-written policies.",
-    "url": "https://forum.effectivealtruism.org/posts/9CeTu5Qn6mk8LMhyy/we-re-making-frontier-ai-auditing-unnecessarily-complicated"
+    "date": "2026-12-13",
+    "added": "2026-12-15",
+    "text": "Dario Amodei on 60 Minutes calls for an industry-wide slowdown and a 'circuit-breaker'.",
+    "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "Dean Ball, on OpenAI's site, proposes mandatory insurance so insurers price frontier risk and can refuse cover.",
+    "url": "https://openai.com/index/is-insurance-the-answer/"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "UK PM Burnham says US AI leaders agreed to help build consensus on guardrails with independent verification (non-binding).",
+    "url": "https://www.itv.com/news/2026-12-14/burnham-met-ai-leaders-in-miami-ahead-of-g20-summit-no-10-says"
    }
   ]
  },
@@ -275,18 +275,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "Regulators reportedly question Wells Fargo and JPMorgan clauses making customers liable for their AI agents' losses.",
-    "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
-   },
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-09",
-    "text": "Claude can now categorise and reconcile QuickBooks books and write changes, extending agent access from payments to small-business accounting.",
-    "url": "https://claude.com/changelog/intuit-quickbooks-in-claude"
-   },
-   {
     "date": "2026-12-08",
     "added": "2026-12-10",
     "text": "EconSecBench: all ten tested models lose money to manipulation, and nine lose some even in normal dealings.",
@@ -345,6 +333,18 @@
     "added": "2026-12-14",
     "text": "Estonian bank LHV lets any MCP assistant draft payments, but customers sign in the bank's own app; Naver plans its Bird shopping agent.",
     "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "MoneyHash announces a-stream: agent-readable catalogue, pre-approved spending limits, and payment through merchants' existing providers (press release).",
+    "url": "https://finance.yahoo.com/technology/ai/articles/moneyhash-launches-stream-infrastructure-connecting-135000288.html"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "Google's free Gemini agent can check out with Google Pay in the US.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
    }
   ]
  },
@@ -353,7 +353,7 @@
   "added": "2026-11-28",
   "title": "How much should agents be allowed to do?",
   "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
-  "status": "Live. Controls are moving outside the model into identities, gateways and audit logs: Google's minis get their own accounts with zero default access, and a UK regulator is now testing whether platforms may lock rival agents out.",
+  "status": "Live. Controls are moving outside the model and into law: OpenAI's Skydive keeps a human able to interrupt, and the UK CMA has ordered Meta to keep rival agents on WhatsApp.",
   "camps": [
    {
     "name": "Contain the damage",
@@ -377,24 +377,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "California's consumer agency asks whether liability can shift to users when an agent exceeds its authorisation.",
-    "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
-   },
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-09",
-    "text": "QuickBooks' Claude plugin gives an agent write access to business ledgers, leaving the 'ask before changing' choice to users.",
-    "url": "https://claude.com/changelog/intuit-quickbooks-in-claude"
-   },
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-09",
-    "text": "Supabase scopes its MCP server per project, has agents inherit the connecting human's permissions and adds confirmations for destructive actions, while warning scoping can't stop prompt injection.",
-    "url": "https://supabase.com/blog/scoped-access-for-supabase-mcp"
-   },
    {
     "date": "2026-12-08",
     "added": "2026-12-09",
@@ -448,6 +430,24 @@
     "added": "2026-12-14",
     "text": "LHV's design: assistants can read and prepare but never execute; every payment needs strong authentication and proposals expire.",
     "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "OpenAI's Skydive lets ChatGPT drive a Mac in real time, with a pause before sends and deletes and control returning when the user moves the mouse.",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "UK CMA orders Meta to keep rival AI agents on WhatsApp during its probe, the first order protecting agents' platform access.",
+    "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "Google's AI Catalog and ARD specs separate an agent finding a tool from being allowed to use it, with signed provenance.",
+    "url": "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/"
    }
   ]
  },
@@ -533,6 +533,12 @@
     "added": "2026-12-08",
     "text": "swyx counts context as one of four limits on agents and suggests feeding agents their own performance logs.",
     "url": "https://latent.space/p/aisys/"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "Google's ARD and AI Catalog give agents a standard, signed way to discover tools, skills and other agents on a site.",
+    "url": "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/"
    }
   ]
  },
@@ -541,7 +547,7 @@
   "added": "2026-11-28",
   "title": "Evals: how do you know an agent works?",
   "question": "What should we measure: benchmark scores, merge-ready output, or task reliability on your own product?",
-  "status": "Shifting from public leaderboards toward product-specific evals, monitoring and auditor agents, as labs and AISI warn models increasingly recognise tests.",
+  "status": "Shifting toward product-specific, calibrated evals: Google and Eugene Yan show generic graders and single scores swing widely, and governments are pushing independent verification of labs.",
   "camps": [
    {
     "name": "Product-level evals",
@@ -565,18 +571,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-08",
-    "text": "New benchmark finds newer model releases don't improve agents' privacy-utility trade-off.",
-    "url": "https://arxiv.org/abs/2612.06945"
-   },
-   {
-    "date": "2026-12-06",
-    "added": "2026-12-08",
-    "text": "swyx proposes diagnosing agent failures by four constraints and measuring flow, not just output.",
-    "url": "https://latent.space/p/aisys/"
-   },
    {
     "date": "2026-12-07",
     "added": "2026-12-09",
@@ -636,6 +630,18 @@
     "added": "2026-12-14",
     "text": "LangChain uses online evals on task completion and friction to route requests between models, cutting cost per thread 42%.",
     "url": "https://www.langchain.com/blog/second-frontier-of-intelligence"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "Google: a generic AI grader flipped 7 of 24 verdicts on rerun; calibrated custom graders matched a human expert.",
+    "url": "https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/"
+   },
+   {
+    "date": "2026-12-12",
+    "added": "2026-12-15",
+    "text": "Eugene Yan's NeurIPS keynote: the same agent scores 58–72% depending on grader; report repeat-pass reliability and human review cost.",
+    "url": "https://eugeneyan.com/speaking/neurips-2026"
    }
   ]
  },
@@ -668,12 +674,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-05",
-    "added": "2026-12-07",
-    "text": "StepFun's Step 5 agent model lands on Together AI with 1M context at $1/$2.70 per million tokens.",
-    "url": "https://www.together.ai/blog/step-5-api"
-   },
    {
     "date": "2026-12-07",
     "added": "2026-12-09",
@@ -739,6 +739,12 @@
     "added": "2026-12-14",
     "text": "Raschka maps how US and Chinese open models borrow architecture from each other, as TRACE Act access limits are debated.",
     "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "DeepSeek's V4.1-Flash-1214 adds parallel tool calls and big vendor-reported computer-use gains at unchanged low prices.",
+    "url": "https://api-docs.deepseek.com/updates"
    }
   ]
  },
@@ -796,12 +802,6 @@
     "added": "2026-12-01"
    },
    {
-    "date": "2026-11-29",
-    "text": "Simon Willison: typing code is fading; the engineer's job is now judgement and managing agents.",
-    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-    "added": "2026-11-30"
-   },
-   {
     "date": "2026-12-01",
     "added": "2026-12-03",
     "text": "PayU's plan gate makes the agent list the decisions it would otherwise make alone before it starts work.",
@@ -842,6 +842,12 @@
     "added": "2026-12-12",
     "text": "Claude Duet, a proactive agent that picks up tasks from email and calendar unasked, leaves preview and turns on by default for Team plans.",
     "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-15",
+    "text": "Google makes its Gemini agent free in four countries for ongoing errands, from invoice tracking to phoning businesses.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
    }
   ]
  },

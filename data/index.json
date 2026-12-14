@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-14T05:36:11+05:30",
+  "updated": "2026-12-15T05:28:55+05:30",
   "editions": [
+    {
+      "date": "2026-12-15",
+      "number": 18,
+      "headline": "ChatGPT can now use your Mac while you watch",
+      "count": 15
+    },
     {
       "date": "2026-12-14",
       "number": 17,
