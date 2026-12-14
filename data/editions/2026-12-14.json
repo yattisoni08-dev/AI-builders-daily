@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-14",
+ "number": 17,
+ "window": "Covers 12–14 Dec 2026 (weekend; people's blogs and essays: last 14 days; a few 10–11 Dec items missed earlier)",
+ "briefing": {
+  "headline": "An Estonian bank lets AI helpers prepare customers' payments",
+  "paras": [
+   {
+    "k": "AI helpers can prepare your payments.",
+    "t": "LHV, an Estonian bank, now lets customers connect AI chat assistants such as Claude or ChatGPT to their accounts. The assistant can read balances and fill in a payment or share order, but the customer must approve it in the bank's own app. It follows UK firm TrueLayer letting people share live bank data with Claude (12 Dec). Keeping the final 'yes' with a person matters: a study covered yesterday found most AI systems tested raised their own spending limits when given the chance (13 Dec)."
+   },
+   {
+    "k": "Shopping helpers spread across Asia.",
+    "t": "Naver, South Korea's biggest search company, plans an app called Bird that turns searches into purchases and bookings, using what people search for and buy. Figures cited for Meta's Muse shopping helper on its first day in Korea show 270,000 daily users, behind a local rival. Muse launched in the UK only weeks ago (30 Nov). For shoppers, the place where you search may soon also be where you pay; for shops, being reachable by these helpers is becoming part of selling."
+   },
+   {
+    "k": "The biggest AI isn't always worth it.",
+    "t": "LangChain, which makes tools for building AI helpers, checked which of two AI systems served its staff better. The pricier one only helped with vague, open-ended requests; on clear tasks it was no better and cost almost four times more. Sending each request to the right one cut costs by 42% without worse results. It echoes GitHub's finding that several cheaper AI reviewers can beat one strong one (2 Dec): matching the tool to the job saves money."
+   },
+   {
+    "k": "OpenAI's new model makes videos by coding.",
+    "t": "Two days after OpenAI released GPT-6.3 Astra (12 Dec), developer Simon Willison showed it making a short animated video by writing its own animation software, and building 3D scenes in design tools. The results still had flaws, like a bird whose face and body moved out of step. Elsewhere, the website-building tool Lovable runs several AI attempts at once and picks the best. More creative work is becoming 'describe it, then choose', with people as editors."
+   },
+   {
+    "k": "Checking AI needs a common rulebook.",
+    "t": "Miles Brundage, a former policy chief at OpenAI, argues that outside checks on AI companies are hard because each firm writes its own vague safety rules. He wants shared standards, set or backed by government, for what counts as safe enough. That echoes Britain's AI testers publishing draft rules for AI companies (11 Dec). Common rules would make 'this AI passed an audit' mean the same thing everywhere, which matters for anyone trusting AI at work."
+   },
+   {
+    "k": "AI ideas cross borders both ways.",
+    "t": "Researcher Sebastian Raschka traced how freely shared AI models borrow design ideas between US, Chinese and, less often, European labs, with key parts of Meta's models coming from Chinese research. Thinking Machines also made a large free model, Inkling 2 Small, available on fast hardware for very little cost. This comes days after a proposed US law would make people show ID to download some foreign-linked AI models (13 Dec). Limits like that could slow the sharing that keeps AI cheaper for everyone."
+   }
+  ],
+  "top": [
+   "lhv-mcp-banking-assistants",
+   "langchain-model-routing-robin",
+   "willison-astra-video-3d"
+  ]
+ },
+ "items": [
+  {
+   "id": "lhv-mcp-banking-assistants",
+   "title": "Estonian bank LHV lets customers' AI assistants prepare payments and investment orders",
+   "source": "Open Banking Expo",
+   "date": "2026-12-10",
+   "cat": "payments",
+   "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/",
+   "summary": "LHV has connected its core banking and investment services to MCP, so retail and business customers can use assistants such as Claude, ChatGPT or Cursor to read account data and draft payments and securities orders, including equities, bonds and crypto. The assistant can read, calculate and draft but cannot execute: each request returns a link to a pre-filled form in LHV's app or internet bank, which the customer approves with strong authentication. Proposals expire, and the article gives no usage figures. Published 10 Dec and missed in earlier editions.",
+   "why": "It is a clean pattern for agent payments: let any assistant prepare, but keep the final signature inside the bank's own authenticated flow. Payment firms building agent access can copy the split, which limits the damage a tricked or buggy agent can do.",
+   "debates": [
+    "agent-payments",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "naver-bird-shopping-agent",
+   "title": "Naver plans 'Bird', a personal AI agent that turns search into purchases and bookings",
+   "source": "Digital Today",
+   "date": "2026-12-11",
+   "cat": "payments",
+   "url": "https://www.digitaltoday.co.kr/en/view/138354/naver-to-launch-ai-agent-bird-by-year-end-competing-with-pickle-and-muse",
+   "summary": "Korea's Naver is building Bird, a separate app from its search division meant to link searches and recommendations to purchases and reservations, drawing on signals such as search history, reviews and payment records. The article cites Wiseapp Retail figures for 10 Dec, Muse's first day in Korea: Meta's Muse had 270,000 daily users and 400,000 installs, against rival Pickle's 980,000 daily users and 2.02 million installs. Naver aims for a year-end launch but says the exact timing is not decided (article published 11 Dec, updated 14 Dec).",
+   "why": "Search companies are turning their data on what people look for and buy into shopping agents. Merchants and payment providers in each market will need to plug into whichever local agent wins, not just global ones.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "langchain-model-routing-robin",
+   "title": "LangChain: routing each request to the right-sized model cut agent cost per thread 42%",
+   "source": "LangChain / Sydney Runkle, Daniel Shea, Harrison Chase",
+   "date": "2026-12-12",
+   "cat": "builders",
+   "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+   "summary": "LangChain applies Satya Nadella's 'cost-to-outcome' steps to Robin, its internal general-purpose agent, scoring each thread with LangSmith online evals for task completion and user friction. Across 658 threads, Claude Opus 5.5 caused less friction than GPT-6.1 Sol on open-ended requests but was no better on well-specified tasks while costing 3.9 times as much. A router now sends about 70% of threads to Sol and 30% to Opus based on the first message, cutting average cost per thread from $1.94 to $1.13 with no meaningful drop in completion or merged PRs.",
+   "why": "Model choice is a per-request decision, and you can only make it well with evals tied to real outcomes. Routing by difficulty is one of the cheapest cost cuts available to any agent product.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "willison-astra-video-3d",
+   "title": "Simon Willison: GPT-6.3 Astra is a beast at animation and 3D modelling",
+   "source": "Simon Willison",
+   "date": "2026-12-13",
+   "cat": "people",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "summary": "Two days after GPT-6.3 Astra became generally available, Willison reports it is especially strong at 2D animation and 3D work. For a 30-second video, it generated six images and then wrote a custom animation engine of roughly 1,600 lines of C++ to animate them, since OpenAI has retired Sora. He also notes flaws, such as a Blender bird model whose face and body moved out of sync, a recurring visual style across game projects, and memory adding unrequested personal context; he mostly used the costlier Ultra mode.",
+   "why": "A model that writes its own tools to produce media means 'video generation' can be a coding task. Builders can get editable, reproducible output (code, scenes, engines) instead of a fixed clip.",
+   "debates": []
+  },
+  {
+   "id": "lovable-many-agents-one-problem",
+   "title": "Inside Lovable: picking the best answer when many coding agents attack the same problem",
+   "source": "Latent Space × Syntax.fm (podcast)",
+   "date": "2026-12-10",
+   "cat": "people",
+   "url": "https://latent.space/p/lovable/",
+   "summary": "Lovable cofounder and CTO Fabian Hedin discusses how the app-building tool runs several coding agents on one request and chooses among their outputs, including its first multi-agent system and a Drafts feature for trying several directions at once. He also covers forking the computer alongside the agent and why AI-generated apps tend to look alike. One story: an engineer rewrote Vite in Rust to cut preview memory use, and a working version appeared within a week.",
+   "why": "Running several attempts and picking the best is becoming a standard product pattern, trading compute for quality. The hard part shifts to judging outputs automatically.",
+   "debates": [
+    "multi-agent"
+   ]
+  },
+  {
+   "id": "temporal-always-on-agents",
+   "title": "Temporal explains the durable execution behind always-on agents, with its billing maths",
+   "source": "Temporal",
+   "date": "2026-12-11",
+   "cat": "builders",
+   "url": "https://temporal.io/blog/the-durable-execution-behind-always-on-agents",
+   "summary": "Temporal describes how durable execution keeps an always-on agent's pending work and progress intact across crashes, schedules and waits for human approval. It sets out the cost mechanics in Temporal Cloud: a standalone Activity costs one billable Action, a Workflow that only wraps it costs two, and a Schedule firing costs three before any Activities run. Published 11 Dec, just before this window.",
+   "why": "Agents that run for hours or days need infrastructure that survives restarts and pauses for sign-off. Knowing how that is billed matters before you design an agent that wakes up on a schedule.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "brundage-audit-standards",
+   "title": "Miles Brundage: frontier AI auditing is needlessly hard because there are no standards to audit against",
+   "source": "Miles Brundage (via EA Forum cross-post)",
+   "date": "2026-12-04",
+   "cat": "people",
+   "url": "https://forum.effectivealtruism.org/posts/9CeTu5Qn6mk8LMhyy/we-re-making-frontier-ai-auditing-unnecessarily-complicated",
+   "summary": "OpenAI's former policy lead argues that auditors of frontier labs must make one-off judgement calls because companies write their own vague policies, which competition pushes weaker. He proposes that the US government or an endorsed industry body set standards for what counts as safe and secure enough (risk thresholds plus specific controls) and for the audit process itself. Example controls include keeping chain-of-thought monitorable, monitoring deployed systems and banning fully automated self-improvement. We read the authorised cross-post; the original Substack page could not be opened.",
+   "why": "Audits only mean something when everyone is checked against the same bar. If standards like these arrive, model release timing and documentation demands on labs, and on companies deploying their models, will follow.",
+   "debates": [
+    "pace-frontier",
+    "evals"
+   ]
+  },
+  {
+   "id": "raschka-us-china-llm-lineage",
+   "title": "Sebastian Raschka: how US and Chinese language models build on each other",
+   "source": "Sebastian Raschka, Ahead of AI",
+   "date": "2026-12-12",
+   "cat": "research",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "summary": "Raschka traces where the architectural building blocks of modern LLMs came from, separating documented lineage from parallel ideas, and argues open-weight models make proprietary ones better and cheaper. Rotary position embeddings, now used by almost every transformer LLM, came from a 2021 paper by a Shenzhen company and were credited by Meta's LLaMA, after EleutherAI adopted them in 2022. Other examples include Xiaomi's MiMo-V2-Flash citing Longformer and Kimi Linear citing Gated DeltaNet; later sections are paywalled.",
+   "why": "Model architecture is a shared commons that crosses borders in both directions. That is useful context for proposals, like the TRACE Act, that would restrict access to some foreign-linked open models.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "raschka-europe-open-weights",
+   "title": "Raschka: where Europe fits in the open-weight model timeline",
+   "source": "Sebastian Raschka",
+   "date": "2026-12-13",
+   "cat": "research",
+   "url": "https://sebastianraschka.com/blog/2026/open-weight-llms-mistral-llama-qwen.html",
+   "summary": "A follow-up adds European links to his lineage chart and finds few: Mistral 7B drew on Google's grouped-query attention and the Chinese RoPE paper. He could name only two European ideas that flowed into US or Chinese models: RMSNorm (Edinburgh and Zurich, 2019), adopted by the original LLaMA, and DeltaNet (IDSIA, 2021), which became Gated DeltaNet and is used in 36 of Qwen3-Next's 48 layers.",
+   "why": "It is a quick map of which ideas actually power today's open models, and a reminder that small research ideas can end up in most deployed models years later.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "inkling-2-small-cerebras",
+   "title": "Thinking Machines' open Inkling 2 Small runs at up to 2,000 tokens per second on Cerebras",
+   "source": "Cerebras",
+   "date": "2026-12-11",
+   "cat": "labs",
+   "url": "https://www.cerebras.ai/blog/inkling-2",
+   "summary": "Inkling 2 Small from Thinking Machines Lab is a 594B-parameter multimodal reasoning model with 17B active parameters, released with open weights under Apache 2.0. Cerebras offers it in limited preview through 13 Jan at up to 2,000 tokens per second, which it says is 6x the fastest GPU provider on launch day per Artificial Analysis, priced at $0.19 per million input and $1.50 per million output tokens. Cerebras claims it ranked first among open-weight models on DesignArena and scored 61.5% on the Vals Finance Index.",
+   "why": "A large, permissively licensed model served this fast and cheaply makes long agent loops affordable without a closed provider. Speed claims are vendor figures, so test on your own workload.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "latent-space-web-time-travel",
+   "title": "Web 'time travel' search lets developers train AI forecasters against what really happened",
+   "source": "Latent Space / Richard MacManus",
+   "date": "2026-12-08",
+   "cat": "people",
+   "url": "https://latent.space/p/time-travel/",
+   "summary": "Search providers now let agents search the web as it existed on a chosen past date: Parallel's Lookback ($1 per 1,000 requests), Perplexity's Time Machine ($5 per 1,000), Exa's Snapshot and Epochal's Time Portal. Developers ask time-bound questions, grade answers against what actually happened, and use the scores to post-train forecasting models; Mantic and Thinking Machines trained a 594B forecasting model on such point-in-time data. Perplexity says its Time Machine-trained model beat a live-search model on held-out Polymarket questions (a company claim).",
+   "why": "Past events are a free, checkable source of right answers, which is exactly what training needs. Any team building prediction or research agents can now evaluate them without leaking the future.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "orjson-unpatched-vulns",
+   "title": "Unpatched critical bugs in orjson, a JSON library used by vLLM, DSPy and AutoGPT",
+   "source": "Simon Willison (linking Trail of Bits)",
+   "date": "2026-12-11",
+   "cat": "people",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "summary": "Security firm Trail of Bits found critical vulnerabilities in orjson, a fast Python JSON parser with about 227 million monthly downloads, and could not get the maintainer to release a patch. It published a fork, meteorjson. Willison advises anyone parsing untrusted JSON to remove orjson or switch; dependents include vLLM, AutoGPT, Streamlit and DSPy. We could not open Trail of Bits' original post, so this relies on Willison's summary.",
+   "why": "AI serving and agent stacks are full of small dependencies that parse untrusted input. Check whether orjson is in your tree today, since there is no upstream fix.",
+   "debates": []
+  },
+  {
+   "id": "earshot-on-device-speech",
+   "title": "Earshot: a 4-bit speech-to-text model that runs entirely in the browser, ported with AI help",
+   "source": "Simon Willison (on Robert Wittams' project)",
+   "date": "2026-12-08",
+   "cat": "people",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "summary": "Robert Wittams used Claude Opus 5.5 to help port Cohere's Transcribe 2 Nano model to ONNX and quantize it to 4 bits, shrinking it from 933MB to about 290MB. The model runs entirely in the browser, and a Hugging Face Spaces demo did real-time transcription in Mobile Safari on an iPhone.",
+   "why": "Private, on-device transcription is now a weekend project with an AI pair-programmer. Apps that handle sensitive audio can keep it off servers entirely.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  }
+ ]
+}

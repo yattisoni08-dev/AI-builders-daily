@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-13T05:32:50+05:30",
+  "updated": "2026-12-14T05:36:11+05:30",
   "editions": [
+    {
+      "date": "2026-12-14",
+      "number": 17,
+      "headline": "An Estonian bank lets AI helpers prepare customers' payments",
+      "count": 13
+    },
     {
       "date": "2026-12-13",
       "number": 16,

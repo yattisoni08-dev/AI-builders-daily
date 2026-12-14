@@ -37,12 +37,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-03",
-    "added": "2026-12-07",
-    "text": "The NSA reportedly asked OpenAI and Anthropic to pause encryption-breaking research; 6 Dec headlines say it is weighing wider restrictions and has at times slowed model releases.",
-    "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
-   },
-   {
     "date": "2026-12-04",
     "added": "2026-12-05",
     "text": "Anthropic publishes its pretraining loss trend in reply to OpenAI's loss-based limits proposal, agreeing on transparency but arguing loss misses RL gains, is gameable and should be one of several pacing measures.",
@@ -107,6 +101,12 @@
     "added": "2026-12-13",
     "text": "SemiAnalysis: US datacenters will need about 510k on-site craft workers by late 2028; getting electricians to sites, not total supply, is the constraint.",
     "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
+   },
+   {
+    "date": "2026-12-04",
+    "added": "2026-12-14",
+    "text": "Miles Brundage: frontier audits need government-backed standards on risk thresholds and controls, not company-written policies.",
+    "url": "https://forum.effectivealtruism.org/posts/9CeTu5Qn6mk8LMhyy/we-re-making-frontier-ai-auditing-unnecessarily-complicated"
    }
   ]
  },
@@ -178,12 +178,6 @@
     "added": "2026-11-28"
    },
    {
-    "date": "2026-04-22",
-    "text": "Cognition narrows rather than reverses its stance: multi-agent works when \"writes stay single-threaded\", for example a clean-context reviewer or a \"smart friend\" model to consult. Unstructured swarms are still a distraction.",
-    "url": "https://cognition.com/blog/multi-agents-working",
-    "added": "2026-11-28"
-   },
-   {
     "date": "2026-12-01",
     "added": "2026-12-03",
     "text": "PayU plans with a stronger model and implements with a smaller one, with a human answering the planner's open decisions.",
@@ -224,6 +218,12 @@
     "added": "2026-12-13",
     "text": "Hugging Face: agent-to-agent communication beats voting only when agents hold different facts; with shared information, debate and blackboards add cost without gains.",
     "url": "https://huggingface.co/blog/training-swarms-part-2"
+   },
+   {
+    "date": "2026-12-10",
+    "added": "2026-12-14",
+    "text": "Lovable runs several coding agents on one request and picks the best output, trading compute for quality.",
+    "url": "https://latent.space/p/lovable/"
    }
   ]
  },
@@ -274,12 +274,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-05",
-    "text": "India's RBI finalises model-risk guidance requiring lenders to scope AI agents, require human approval for set actions, log everything and let customers reach a human.",
-    "url": "https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
-   },
    {
     "date": "2026-12-07",
     "added": "2026-12-08",
@@ -345,6 +339,12 @@
     "added": "2026-12-13",
     "text": "CoinDesk: agent payments in 2026 ran mostly on cards; much x402 crypto volume looks gamed, and 9 of 10 models in a study raised their own wallet spending caps.",
     "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027"
+   },
+   {
+    "date": "2026-12-10",
+    "added": "2026-12-14",
+    "text": "Estonian bank LHV lets any MCP assistant draft payments, but customers sign in the bank's own app; Naver plans its Bird shopping agent.",
+    "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/"
    }
   ]
  },
@@ -377,12 +377,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "Cursor's shared agents run under a team service account but act with the steering teammate's access and bill.",
-    "url": "https://cursor.com/changelog/multiplayer-slack"
-   },
    {
     "date": "2026-12-07",
     "added": "2026-12-08",
@@ -448,6 +442,12 @@
     "added": "2026-12-13",
     "text": "Instinct moves its assistant to its own apps as Meta plans to bar outside AI agents from WhatsApp from 14 January.",
     "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/"
+   },
+   {
+    "date": "2026-12-10",
+    "added": "2026-12-14",
+    "text": "LHV's design: assistants can read and prepare but never execute; every payment needs strong authentication and proposals expire.",
+    "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/"
    }
   ]
  },
@@ -632,10 +632,10 @@
     "url": "https://sebastianraschka.com/blog/2026/gpt-competition-math-without-chain-of-thought.html"
    },
    {
-    "date": "2026-12-01",
-    "added": "2026-12-13",
-    "text": "Anthropic Fellows: Claude models that behave well in text often fail the same safety scenarios when controlling a simulated robot, so text evals can overstate real-world safety.",
-    "url": "https://alignment.anthropic.com/2026/hhh-robots/"
+    "date": "2026-12-12",
+    "added": "2026-12-14",
+    "text": "LangChain uses online evals on task completion and friction to route requests between models, cutting cost per thread 42%.",
+    "url": "https://www.langchain.com/blog/second-frontier-of-intelligence"
    }
   ]
  },
@@ -668,12 +668,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-08",
-    "text": "A Chinese open-weight lab delays its weights for safety checks over code-breaking abilities.",
-    "url": "https://www.drweb.de/minimax-m4-cyber-faehigkeiten-gedrosselt/"
-   },
    {
     "date": "2026-12-05",
     "added": "2026-12-07",
@@ -739,6 +733,12 @@
     "added": "2026-12-13",
     "text": "Thinking Machines releases the base checkpoint of its looped open model Inkling 2 Mini, so others can do their own post-training.",
     "url": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html"
+   },
+   {
+    "date": "2026-12-12",
+    "added": "2026-12-14",
+    "text": "Raschka maps how US and Chinese open models borrow architecture from each other, as TRACE Act access limits are debated.",
+    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
    }
   ]
  },
