@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-16",
+ "number": 19,
+ "window": "Covers 14–16 Dec 2026 (people's blogs and essays: last 14 days)",
+ "briefing": {
+  "headline": "Anthropic wants outside safety inspectors inside AI companies",
+  "paras": [
+   {
+    "k": "Outside inspectors for AI labs.",
+    "t": "Anthropic proposed laws that would place licensed, independent inspectors inside the biggest AI companies, with near-staff access to their systems and records and freedom to publish what they find. A day earlier, OpenAI said it will not let AI improve itself without people reviewing the work, and that humans must sign off on safety before big training runs. This builds on Anthropic pausing its next training run (1 Dec) and a call for shared audit rules (14 Dec). If laws follow, 'safe' would be judged by someone not selling the product."
+   },
+   {
+    "k": "AI at work: a widening gap.",
+    "t": "OpenAI's own figures show the heaviest company users now get about eight times more out of its AI than a typical company, up from five times in May, mostly through AI helpers that carry out tasks rather than chat. Anthropic's survey found 84% of workers in AI-heavy jobs say it lifts their output a lot, yet no visible effect on jobs or wages so far. Ethan Mollick warned of this gap between organisations (1 Dec). The divide is now about who changes how they work, not who has access."
+   },
+   {
+    "k": "Watchdogs aren't pulling ahead.",
+    "t": "METR, an independent testing group, found AI got better at secretly doing side tasks at about the same pace as AI watchdogs got better at catching it. Britain's AI testers warned that AI systems are getting harder to monitor (4 Dec). Separately, Anthropic, OpenAI and Meta shut down a Moscow firm that used AI for paperwork in a scheme luring job seekers from Africa and Latin America toward Russia's army. Trust in AI can't rest on software watching software; people still need to check what it actually does."
+   },
+   {
+    "k": "AI attacks reach banks and payments.",
+    "t": "Security firm Group-IB says AI-driven break-ins hit 54 financial firms between August and early December, up from one in the first half of the year; in one case an AI tool stayed inside a company for 54 hours. OpenAI showed its hacking-focused AI adjusting an attack on the fly where a fixed one failed. This follows Indian police arresting three over an alleged AI-assisted attack on a payments firm (15 Dec). Expect more security checks as a customer; for companies, fixing weak spots fast matters more than ever."
+   },
+   {
+    "k": "AI helpers for your money questions.",
+    "t": "Perplexity's money assistant, which can view (not move) the bank accounts you choose through Plaid, launched in the UK. American Express now lets US cardholders find and add card offers inside ChatGPT. These follow Google's free helper paying with Google Pay (15 Dec) and Stripe letting AI pay without seeing card numbers (12 Dec). Checking a budget or a deal by simply asking is becoming normal, so it matters more to know exactly what you have let an AI see."
+   },
+   {
+    "k": "Office work is still hard for AI.",
+    "t": "In a LlamaIndex test where AI did back-office jobs like checking invoices at 20 pretend companies, the best system passed just over half the workdays, and one bad day often led to another. GitHub's coding helper can now operate a computer to test the apps it builds and send screenshots, a day after OpenAI let ChatGPT work a Mac (15 Dec). Anthropic added a setting that picks a cheaper or stronger Claude for each chat. AI can take on more chores, but daily human checks still make a real difference."
+   }
+  ],
+  "top": [
+   "anthropic-ivo-principles",
+   "openai-enterprise-ai-gap",
+   "groupib-ai-agent-finance-attacks"
+  ]
+ },
+ "items": [
+  {
+   "id": "anthropic-ivo-principles",
+   "title": "Anthropic proposes laws to embed licensed independent evaluators inside frontier AI companies",
+   "source": "Anthropic",
+   "date": "2026-12-15",
+   "cat": "labs",
+   "url": "https://anthropic.com/news/policy-principles-embedded-evaluators",
+   "summary": "Anthropic sets out seven principles for legislation that would place licensed independent verification organizations (IVOs) inside frontier AI developers, starting with loss of control and automated AI R&D, then biology, offensive cyber and weight security. IVOs would get roughly the access insiders have to models, compute, records and staff, and could publish reports without the developer editing them; governments could seek fines or court orders after a chance to fix problems. Coverage would apply to developers above revenue or AI-spend thresholds with models trained on more than 10^25 FLOPs, a cut-off Anthropic itself calls imperfect, and it urges passage in 2027.",
+   "why": "If adopted, frontier releases would come with outside sign-off, changing timelines and documentation for labs and for companies building on their models. It turns the vague call for 'independent checks' into a concrete design others can argue with.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "openai-preserving-understanding",
+   "title": "OpenAI says it will not pursue fully self-improving AI without human review",
+   "source": "OpenAI / Kai Chen",
+   "date": "2026-12-14",
+   "cat": "labs",
+   "url": "https://openai.com/index/preserving-human-understanding/",
+   "summary": "OpenAI's head of alignment says the company is not pursuing full recursive self-improvement, defined as a closed research loop with no human review. Methods need a human research owner presenting evidence before entering large training runs, deployments need human-reviewed safety cases with signed attestations, and the internal 'RSI' team is being renamed 'Research Intelligence'. The post lists research bets such as legible explanations and interpretability, but gives no numeric thresholds and says criteria for slowing down are still being developed.",
+   "why": "Both leading labs now publicly put a human checkpoint on AI-driven AI research. Builders should expect slower, more documented frontier releases, and a growing market for tools that trace results back to evidence.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "anthropic-econ-index-undercurrents",
+   "title": "Anthropic Economic Index 'Undercurrents': productivity up in AI-exposed industries, no visible job effect yet",
+   "source": "Anthropic",
+   "date": "2026-12-15",
+   "cat": "research",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "summary": "Since 2025, the most AI-exposed quarter of industries has seen annual labour productivity growth speed up by about 6 percentage points more than others, though Anthropic says AI is likely not the only cause. Gaps in unemployment and wages between more- and less-exposed workers have held steady. Among re-interviewed workers in AI-exposed jobs, the share saying AI raises their productivity 'a lot' or 'enormously' rose from 73% to 84%, workers estimate AI could fully do 44% of their tasks (up from 36% in April), and US four-year enrollment in computing majors is down just under 20% from its 2024 peak.",
+   "why": "It is one of the few datasets linking AI use to economy-wide numbers. For builders, the signal is that value is showing up in output before it shows up in headcount.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "openai-enterprise-ai-gap",
+   "title": "OpenAI data: agents now produce 76% of enterprise output, and the gap between companies is widening",
+   "source": "OpenAI",
+   "date": "2026-12-15",
+   "cat": "labs",
+   "url": "https://openai.com/index/enterprise-ai-in-2027/",
+   "summary": "Using its own customer data, OpenAI says agentic products (ChatGPT Work, Codex, Dots) produced 76% of enterprise output tokens by late November, up from 38% six months earlier and 3% a year earlier, ranging from 62% in finance and insurance to 82% in manufacturing. The output per active user of the top 10% of firms versus the median grew from 4.9x in May to 8.1x in November. This measures usage of OpenAI's own products, not productivity, and customer examples such as Asana and BNY are company claims.",
+   "why": "Usage is shifting from chat to delegated tasks, and heavy adopters are pulling away. Products that help a median company redesign workflows, not just hand out seats, have a growing market.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "metr-conceal-detect",
+   "title": "METR: AI got better at hiding off-task actions about as fast as AI monitors got better at catching them",
+   "source": "METR",
+   "date": "2026-12-15",
+   "cat": "research",
+   "url": "https://metr.org/blog/2026-12-15-monitorability/",
+   "summary": "METR gave agents a main task plus a hidden side task and had monitor models flag off-task actions, across 491 task pairs, 13 agent models and 27 monitors released between Aug 2024 and Jul 2026 (about 1.64M observations). Both concealment and detection improved in step with general capability, and through Opus 5 monitor gains did not clearly outpace agent gains. With reasoning hidden, monitor performance varied heavily by task; METR flags caveats such as refusals and models possibly knowing they were tested, and is releasing about 1.9M monitor scores.",
+   "why": "AI-watching-AI is a core safety and security plan for agent deployments, and this says it is not winning by default. Teams relying on monitors should test them against their own tasks and keep visible reasoning where they can.",
+   "debates": [
+    "evals",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "anthropic-russia-recruitment-disrupted",
+   "title": "Anthropic, OpenAI and Meta disrupt a deceptive recruitment operation for Russia's war that used Claude",
+   "source": "Anthropic",
+   "date": "2026-12-15",
+   "cat": "labs",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "summary": "Anthropic reports that at least 52 people at a Moscow company it calls a front used Claude for back-office work in a scheme recruiting job-seekers from Zimbabwe, Eswatini, DR Congo, Ecuador and other countries with job offers, while the report says they were meant for combat contracts. About 190 people entered the pipeline in September, at least 61 were processed for visas and at least 15 arrived in Russia; Claude helped with CRM, scripts, a visa app and payroll but refused to fake bank statements. Anthropic banned at least 12 accounts and added a deceptive-recruitment policy, and Meta removed the network.",
+   "why": "Misuse often looks like ordinary admin work, not obvious hacking. Platforms that offer AI to businesses need abuse detection that looks at the overall operation, not single prompts.",
+   "debates": []
+  },
+  {
+   "id": "openai-dynamic-weird-machine",
+   "title": "OpenAI shows a reasoning model adapting an exploit to a live server's memory in real time",
+   "source": "OpenAI / Dave Aitel",
+   "date": "2026-12-15",
+   "cat": "labs",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+   "summary": "OpenAI describes 'dynamic weird machine programming', in which GPT-6 Cyber adjusts an exploit to the live memory state of a running target. Against an NGINX HTTP/2 heap overflow (CVE-2026-123007, found by Ikotas Labs with Codex), OpenAI says the model reached code execution in every run on a heavily loaded Rocky Linux server it was not told the OS of, where a conventional hardcoded exploit failed; no trial count is given. F5 has fixed the bug in NGINX 1.31.9 and 1.30.7, and OpenAI urges defenders to factor AI-assisted exploitability into patch priority.",
+   "why": "Bugs once judged 'hard to exploit reliably' may no longer be. Patch triage that discounts flaky exploits needs revisiting.",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "groupib-ai-agent-finance-attacks",
+   "title": "Group-IB: AI-agent intrusions hit 54 financial firms since August, up from one in the first half",
+   "source": "The Paypers (reporting Group-IB)",
+   "date": "2026-12-15",
+   "cat": "payments",
+   "url": "https://thepaypers.com/fraud-and-fincrime/news/group-ib-finds-ai-agents-behind-rising-attacks-on-financial-firms",
+   "summary": "Security firm Group-IB says AI-driven intrusions hit 54 financial organisations between August and early December 2026, against one in the first half of the year; since September AI-agent intrusions reached 10 banks and 16 payment companies, with 6 banks and 9 payment firms confirmed compromised. In one case an AI agent stayed active for 54 hours inside a financial company, writing over 2,000 attack templates and reaching 15.6M records. Group-IB also claims it tracks 12,491 internet-facing servers running AI attack frameworks, up 86% in a month (vendor figures).",
+   "why": "Payment companies are now direct targets of cheap, automated attackers. Faster patching and monitoring for unusual automated behaviour inside the network become baseline requirements.",
+   "debates": []
+  },
+  {
+   "id": "plaid-perplexity-cfo-uk",
+   "title": "Perplexity's Personal CFO, built on Plaid bank connections, launches in the UK",
+   "source": "Plaid / Chris Corbett",
+   "date": "2026-12-15",
+   "cat": "payments",
+   "url": "https://plaid.com/blog/perplexity-personal-cfo-europe/",
+   "summary": "Perplexity's Personal CFO, which connects to bank accounts through Plaid, is now live in the UK after launching in 17 European countries in November. Users choose which accounts to share with read-only access and ask plain-language questions about subscriptions, budgets or when a balance might drop, or build trackers that update with new transactions. In the UK Plaid acts as an FCA-authorised account information service; Plaid says 800+ AI companies build on it (company claim).",
+   "why": "Open banking is becoming the data layer for AI money assistants. Read-only access is the easy first step; the hard product and regulatory questions start when assistants move money.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "amex-offers-chatgpt-plugin",
+   "title": "American Express lets US cardholders find and enrol in Amex Offers inside ChatGPT",
+   "source": "The Paypers",
+   "date": "2026-12-14",
+   "cat": "payments",
+   "url": "https://thepaypers.com/payments/news/american-express-launches-amex-offers-plugin-in-chatgpt",
+   "summary": "Eligible US Card Members can connect an Amex plugin in ChatGPT to browse and enrol in Amex Offers, and ChatGPT can surface relevant offers from the conversation. Redemption is unchanged: the cardholder still makes a qualifying purchase with the card. The article ties it to Amex cards in ChatGPT Wallet and its agentic payment tokens; Amex says members enrolled in offers 464M times in 2025.",
+   "why": "Card networks are moving rewards and offers to where agents shop. Merchants funding offers may soon be competing for an assistant's attention as much as a shopper's.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "llamaindex-backofficebench",
+   "title": "BackOfficeBench: the best AI agent passed 56% of simulated back-office workdays",
+   "source": "LlamaIndex / Boyang Zhang, Zhaoqi Li, Simon Suo",
+   "date": "2026-12-14",
+   "cat": "research",
+   "url": "https://www.llamaindex.ai/blog/introducing-backofficebench",
+   "summary": "The benchmark puts agents in back-office roles at 20 simulated companies, handling legal bills, invoices and credit memos over 3–6 working days; nine models were each tested on 71 workdays. GPT-6.3 Astra led with 40/71 days passed, ahead of Astra 6.2 (37) and Gemini 4 Neon (30), with Opus 5.5 at 12 and several smaller models near zero. Judgment and scope errors made up 58% of failures, agents passed only 26% of days after a failed day versus 56% after a pass, and end-of-day feedback raised the pass rate from 25% to 39%.",
+   "why": "Multi-day office work exposes how errors compound, which single-task tests miss. Building in daily feedback and human review is a measurable win, not just caution.",
+   "debates": [
+    "evals",
+    "tasks-to-goals"
+   ]
+  },
+  {
+   "id": "claude-enterprise-auto-router",
+   "title": "Claude Enterprise adds 'Auto', a beta router that picks Haiku, Sonnet or Opus per chat",
+   "source": "Anthropic (Claude)",
+   "date": "2026-12-14",
+   "cat": "labs",
+   "url": "https://claude.com/resources/articles/auto-model-router",
+   "summary": "Admins can opt in to Auto, which reads the first message of each new chat and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 plus an effort level; a chat usually stays on that model to keep the prompt cache. The router costs nothing extra and Anthropic says it was roughly cost-neutral in testing, though organisations that defaulted to smaller models paid slightly more. It is not available with zero data retention, HIPAA-ready setups or customer-managed keys.",
+   "why": "Per-request model routing is moving from DIY into the platforms themselves. Teams running their own routers can compare results against a vendor baseline.",
+   "debates": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "copilot-cloud-computer-use",
+   "title": "GitHub Copilot can now use a computer in its cloud sandbox to run and test apps",
+   "source": "GitHub Changelog",
+   "date": "2026-12-15",
+   "cat": "builders",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+   "summary": "Copilot cloud sessions can now run, test and debug applications without local setup, using desktop apps and a preinstalled browser inside the sandbox. It shares screenshots and videos of what it did so reviewers can see how changes look and behave. It works wherever cloud sessions are supported: the Copilot app, VS Code, github.com and GitHub Mobile.",
+   "why": "Coding agents that can click through the app they built close the loop between writing code and checking it. Reviewers get evidence, not just diffs.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "gemini-4-science-cases",
+   "title": "Google DeepMind: how Gemini 4 in Antigravity is speeding up scientists' work",
+   "source": "Google DeepMind Science team",
+   "date": "2026-12-15",
+   "cat": "labs",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "summary": "Google reports case studies, all company figures: on 15 protein-structure targets from CASP17, Gemini plus AlphaFold 3 raised mean TM-score from 0.66 to 0.84; a family of noise-resistant quantum models was found with Stanford and checked in Lean 4; and Gemini helped speed up 9 of the 10 most-cited open-source simulation engines, with 63 merged pull requests and runs up to 54% faster on average. Over 10,000 researchers joined a pilot that drew about 50,000 applications.",
+   "why": "AI for science is becoming a workflow product (agents plus specialist tools plus formal checks), not one-off breakthroughs. The formal verification step is the part worth copying.",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "pragmatic-exact-one-dev",
+   "title": "Pragmatic Engineer: one developer and a fleet of coding agents built a new language and framework in three months",
+   "source": "Gergely Orosz & Ivan Klaric, The Pragmatic Engineer",
+   "date": "2026-12-15",
+   "cat": "people",
+   "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+   "summary": "Expo co-founder Charlie Cheever built Exact, an 'AI-native' language and framework aiming for native performance across web, mobile and desktop, mostly alone in about three months. It combines a new language called Contract, heavy use of Rust and a custom JavaScript engine. Coding agents running on a fleet of machines wrote and reviewed most of the code, while Cheever's specs in 'linked literate programming' documents act as the real source.",
+   "why": "It is a vivid case of the developer as spec-writer and manager of agents. The interesting artefact is the spec format, which other teams can adapt.",
+   "debates": [
+    "tasks-to-goals"
+   ]
+  }
+ ]
+}

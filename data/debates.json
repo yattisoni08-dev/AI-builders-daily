@@ -4,7 +4,7 @@
   "added": "2026-12-01",
   "title": "Should frontier AI slow down?",
   "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "Live and widening. Amodei is now publicly calling for an industry-wide slowdown while rivals ship; proposals for outside checks range from independent verification (UK) to mandatory insurance (Dean Ball).",
+  "status": "Live and moving toward concrete designs: Anthropic now proposes embedded independent evaluators in law and OpenAI puts human sign-off on AI-driven research, while critics say voluntary pacing is not enough.",
   "camps": [
    {
     "name": "Pace the frontier",
@@ -36,18 +36,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "Nathan Lambert expects competition and lab culture to undercut public pledges to slow the frontier.",
-    "url": "https://www.interconnects.ai/p/rsis-human-factors"
-   },
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "Jack Clark highlights a weeks-long autonomous research run as a sign AI is starting to 'make a living'.",
-    "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
-   },
    {
     "date": "2026-12-08",
     "added": "2026-12-09",
@@ -107,6 +95,18 @@
     "added": "2026-12-15",
     "text": "UK PM Burnham says US AI leaders agreed to help build consensus on guardrails with independent verification (non-binding).",
     "url": "https://www.itv.com/news/2026-12-14/burnham-met-ai-leaders-in-miami-ahead-of-g20-summit-no-10-says"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-16",
+    "text": "OpenAI rules out full recursive self-improvement without human review and requires human-signed safety cases before large runs, though without numeric thresholds.",
+    "url": "https://openai.com/index/preserving-human-understanding/"
+   },
+   {
+    "date": "2026-12-15",
+    "added": "2026-12-16",
+    "text": "Anthropic proposes seven principles for laws embedding licensed independent evaluators inside frontier developers, with near-insider access and freedom to publish, urging passage in 2027.",
+    "url": "https://anthropic.com/news/policy-principles-embedded-evaluators"
    }
   ]
  },
@@ -275,18 +275,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-08",
-    "added": "2026-12-10",
-    "text": "EconSecBench: all ten tested models lose money to manipulation, and nine lose some even in normal dealings.",
-    "url": "https://arxiv.org/abs/2612.12320"
-   },
-   {
-    "date": "2026-12-09",
-    "added": "2026-12-10",
-    "text": "Starling Bank's assistant can now send payments by voice, with the customer giving final authorisation.",
-    "url": "https://thepaypers.com/payments/news/starling-bank-makes-agentic-payments-available-in-its-app"
-   },
-   {
     "date": "2026-12-10",
     "added": "2026-12-11",
     "text": "RBI issues broad responsible-AI guidance for India's financial sector, covering third-party AI, customer protection and independent oversight.",
@@ -303,6 +291,12 @@
     "added": "2026-12-12",
     "text": "Stripe lets Claude Duet incorporate companies, pay for services under per-provider limits and run business banking, with approval before key actions.",
     "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet"
+   },
+   {
+    "date": "2026-12-10",
+    "added": "2026-12-14",
+    "text": "Estonian bank LHV lets any MCP assistant draft payments, but customers sign in the bank's own app; Naver plans its Bird shopping agent.",
+    "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/"
    },
    {
     "date": "2026-12-11",
@@ -329,12 +323,6 @@
     "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027"
    },
    {
-    "date": "2026-12-10",
-    "added": "2026-12-14",
-    "text": "Estonian bank LHV lets any MCP assistant draft payments, but customers sign in the bank's own app; Naver plans its Bird shopping agent.",
-    "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/"
-   },
-   {
     "date": "2026-12-14",
     "added": "2026-12-15",
     "text": "MoneyHash announces a-stream: agent-readable catalogue, pre-approved spending limits, and payment through merchants' existing providers (press release).",
@@ -345,6 +333,18 @@
     "added": "2026-12-15",
     "text": "Google's free Gemini agent can check out with Google Pay in the US.",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-16",
+    "text": "American Express brings card offers into ChatGPT, moving rewards to where agents shop.",
+    "url": "https://thepaypers.com/payments/news/american-express-launches-amex-offers-plugin-in-chatgpt"
+   },
+   {
+    "date": "2026-12-15",
+    "added": "2026-12-16",
+    "text": "Perplexity's Personal CFO, read-only via Plaid, expands to the UK, keeping money assistants on the view-not-move side.",
+    "url": "https://plaid.com/blog/perplexity-personal-cfo-europe/"
    }
   ]
  },
@@ -377,12 +377,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-09",
-    "text": "Anthropic, OpenAI, Okta, Ping and Defakto engineers back the Workload Authorization Grant IETF draft: per-agent, short-lived credentials instead of shared API keys.",
-    "url": "https://claude.com/resources/articles/workload-authorization-grant"
-   },
    {
     "date": "2026-12-09",
     "added": "2026-12-10",
@@ -420,16 +414,16 @@
     "url": "https://latent.space/p/decision-models-security/"
    },
    {
-    "date": "2026-12-12",
-    "added": "2026-12-13",
-    "text": "Instinct moves its assistant to its own apps as Meta plans to bar outside AI agents from WhatsApp from 14 January.",
-    "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/"
-   },
-   {
     "date": "2026-12-10",
     "added": "2026-12-14",
     "text": "LHV's design: assistants can read and prepare but never execute; every payment needs strong authentication and proposals expire.",
     "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/"
+   },
+   {
+    "date": "2026-12-12",
+    "added": "2026-12-13",
+    "text": "Instinct moves its assistant to its own apps as Meta plans to bar outside AI agents from WhatsApp from 14 January.",
+    "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/"
    },
    {
     "date": "2026-12-14",
@@ -448,6 +442,12 @@
     "added": "2026-12-15",
     "text": "Google's AI Catalog and ARD specs separate an agent finding a tool from being allowed to use it, with signed provenance.",
     "url": "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/"
+   },
+   {
+    "date": "2026-12-15",
+    "added": "2026-12-16",
+    "text": "GitHub keeps Copilot's new computer use inside a cloud sandbox and returns screenshots and video for human review.",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
    }
   ]
  },
@@ -481,10 +481,28 @@
   ],
   "moves": [
    {
-    "date": "2026-12-03",
+    "date": "2026-11-21",
     "added": "2026-12-04",
-    "text": "Google lets developers swap instructions and tools mid-conversation without losing the prompt cache.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+    "text": "Harrison Chase argues the real work is maintaining organisational knowledge, with a curator agent that updates it from agents' flags.",
+    "url": "https://www.langchain.com/blog/knowledge-factory"
+   },
+   {
+    "date": "2026-11-25",
+    "text": "Cloudflare makes an agent-facing search endpoint a one-click setting for any site.",
+    "url": "https://blog.cloudflare.com/search-for-agents/",
+    "added": "2026-11-28"
+   },
+   {
+    "date": "2026-11-27",
+    "text": "Paper: \"Revisiting LLMs as Context Engineers\".",
+    "url": "https://huggingface.co/papers/2611.30494",
+    "added": "2026-11-28"
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Apple's Siri AI answers now draw on licensed publisher reporting with source links.",
+    "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+    "added": "2026-12-01"
    },
    {
     "date": "2026-12-01",
@@ -505,28 +523,10 @@
     "url": "https://huggingface.co/papers/2612.02442"
    },
    {
-    "date": "2026-11-30",
-    "text": "Apple's Siri AI answers now draw on licensed publisher reporting with source links.",
-    "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
-    "added": "2026-12-01"
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Paper: \"Revisiting LLMs as Context Engineers\".",
-    "url": "https://huggingface.co/papers/2611.30494",
-    "added": "2026-11-28"
-   },
-   {
-    "date": "2026-11-25",
-    "text": "Cloudflare makes an agent-facing search endpoint a one-click setting for any site.",
-    "url": "https://blog.cloudflare.com/search-for-agents/",
-    "added": "2026-11-28"
-   },
-   {
-    "date": "2026-11-21",
+    "date": "2026-12-03",
     "added": "2026-12-04",
-    "text": "Harrison Chase argues the real work is maintaining organisational knowledge, with a curator agent that updates it from agents' flags.",
-    "url": "https://www.langchain.com/blog/knowledge-factory"
+    "text": "Google lets developers swap instructions and tools mid-conversation without losing the prompt cache.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
    },
    {
     "date": "2026-12-06",
@@ -539,6 +539,12 @@
     "added": "2026-12-15",
     "text": "Google's ARD and AI Catalog give agents a standard, signed way to discover tools, skills and other agents on a site.",
     "url": "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/"
+   },
+   {
+    "date": "2026-12-14",
+    "added": "2026-12-16",
+    "text": "Claude Enterprise's Auto router picks model and effort per chat and keeps the chat on one model to preserve the prompt cache.",
+    "url": "https://claude.com/resources/articles/auto-model-router"
    }
   ]
  },
@@ -547,7 +553,7 @@
   "added": "2026-11-28",
   "title": "Evals: how do you know an agent works?",
   "question": "What should we measure: benchmark scores, merge-ready output, or task reliability on your own product?",
-  "status": "Shifting toward product-specific, calibrated evals: Google and Eugene Yan show generic graders and single scores swing widely, and governments are pushing independent verification of labs.",
+  "status": "Shifting toward product-specific, multi-day and calibrated evals: METR shows monitors only keeping pace with agents, and BackOfficeBench shows errors compounding over days.",
   "camps": [
    {
     "name": "Product-level evals",
@@ -571,18 +577,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-09",
-    "text": "Epoch's EBR-bench shows frontier models learning substantially from practice games, though the benchmark is near saturation.",
-    "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice"
-   },
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-09",
-    "text": "Google evaluates its Health Coach agent with simulated weeks of user life and a code-blind judge, catching memory failures single-turn evals miss.",
-    "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"
-   },
    {
     "date": "2026-12-07",
     "added": "2026-12-08",
@@ -632,16 +626,28 @@
     "url": "https://www.langchain.com/blog/second-frontier-of-intelligence"
    },
    {
+    "date": "2026-12-12",
+    "added": "2026-12-15",
+    "text": "Eugene Yan's NeurIPS keynote: the same agent scores 58–72% depending on grader; report repeat-pass reliability and human review cost.",
+    "url": "https://eugeneyan.com/speaking/neurips-2026"
+   },
+   {
     "date": "2026-12-14",
     "added": "2026-12-15",
     "text": "Google: a generic AI grader flipped 7 of 24 verdicts on rerun; calibrated custom graders matched a human expert.",
     "url": "https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/"
    },
    {
-    "date": "2026-12-12",
-    "added": "2026-12-15",
-    "text": "Eugene Yan's NeurIPS keynote: the same agent scores 58–72% depending on grader; report repeat-pass reliability and human review cost.",
-    "url": "https://eugeneyan.com/speaking/neurips-2026"
+    "date": "2026-12-14",
+    "added": "2026-12-16",
+    "text": "LlamaIndex's BackOfficeBench tests multi-day office work: the best model passed 56% of days, and errors compounded across days.",
+    "url": "https://www.llamaindex.ai/blog/introducing-backofficebench"
+   },
+   {
+    "date": "2026-12-15",
+    "added": "2026-12-16",
+    "text": "METR finds AI monitors improved at catching hidden side tasks only about as fast as agents improved at hiding them, so monitoring is not winning by default.",
+    "url": "https://metr.org/blog/2026-12-15-monitorability/"
    }
   ]
  },
@@ -753,7 +759,7 @@
   "added": "2026-11-28",
   "title": "Tasks or goals?",
   "question": "Should agents be handed small, checkable tasks, or long-running goals they pursue on their own?",
-  "status": "Momentum is clearly toward goals: OpenAI's persistent mode works on one goal for up to a day and proactive agents like Claude Duet now act unasked, while approval and budget controls lag behind.",
+  "status": "Momentum is clearly toward goals: OpenAI says agents now produce three-quarters of enterprise output on its platform, and single developers are building large systems by directing agent fleets.",
   "camps": [
    {
     "name": "Give agents goals",
@@ -779,33 +785,15 @@
   "moves": [
    {
     "date": "2026-12-03",
-    "added": "2026-12-09",
-    "text": "Gergely Orosz reports Amazon staff coining 'AI;DR' as AI-written decision docs make weak ideas look polished.",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-2c1"
-   },
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-09",
-    "text": "Neon budgets open pull requests and moves bookkeeping into deterministic code so goal-driven agents don't swamp human reviewers.",
-    "url": "https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month"
-   },
-   {
-    "date": "2026-12-03",
     "added": "2026-12-05",
     "text": "LangSmith Engine now takes plain-language goals, turns them into metrics and groups its recommended agent fixes under them.",
     "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
    },
    {
-    "date": "2026-11-30",
-    "text": "Copilot for JetBrains adds scheduled automated tasks in preview.",
-    "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
-    "added": "2026-12-01"
-   },
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "PayU's plan gate makes the agent list the decisions it would otherwise make alone before it starts work.",
-    "url": "https://payu.in/blog/the-ticket-that-wrote-its-own-design-doc/"
+    "date": "2026-12-03",
+    "added": "2026-12-09",
+    "text": "Gergely Orosz reports Amazon staff coining 'AI;DR' as AI-written decision docs make weak ideas look polished.",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-2c1"
    },
    {
     "date": "2026-12-06",
@@ -821,6 +809,12 @@
    },
    {
     "date": "2026-12-08",
+    "added": "2026-12-09",
+    "text": "Neon budgets open pull requests and moves bookkeeping into deterministic code so goal-driven agents don't swamp human reviewers.",
+    "url": "https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month"
+   },
+   {
+    "date": "2026-12-08",
     "added": "2026-12-10",
     "text": "LangChain publishes a reference design for persistent agents that wake on events, schedule their own follow-ups and improve through memory.",
     "url": "https://www.langchain.com/blog/building-persistent-agents"
@@ -832,22 +826,34 @@
     "url": "https://claude.com/changelog/async-tools-keep-claude-working"
    },
    {
-    "date": "2026-12-11",
-    "added": "2026-12-12",
-    "text": "OpenAI's GPT-6.3 Astra adds a persistent mode that pursues one goal for up to 24 hours, checking and retrying on its own.",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-   },
-   {
     "date": "2026-12-10",
     "added": "2026-12-12",
     "text": "Claude Duet, a proactive agent that picks up tasks from email and calendar unasked, leaves preview and turns on by default for Team plans.",
     "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
    },
    {
+    "date": "2026-12-11",
+    "added": "2026-12-12",
+    "text": "OpenAI's GPT-6.3 Astra adds a persistent mode that pursues one goal for up to 24 hours, checking and retrying on its own.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   {
     "date": "2026-12-14",
     "added": "2026-12-15",
     "text": "Google makes its Gemini agent free in four countries for ongoing errands, from invoice tracking to phoning businesses.",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "date": "2026-12-15",
+    "added": "2026-12-16",
+    "text": "OpenAI says agentic products produced 76% of enterprise output tokens by late November, up from 38% six months earlier.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027/"
+   },
+   {
+    "date": "2026-12-15",
+    "added": "2026-12-16",
+    "text": "One developer used a fleet of coding agents to build a new language in three months, with specs as the real source.",
+    "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
    }
   ]
  },
@@ -881,18 +887,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-06",
-    "added": "2026-12-08",
-    "text": "OpenAI reportedly claims to have disproved the smooth 4D Poincaré conjecture; unconfirmed, awaiting expert review.",
-    "url": "https://www.nature.com/articles/d41586-026-03994-0"
-   },
-   {
-    "date": "2026-12-06",
-    "added": "2026-12-08",
-    "text": "Banks reprioritise: HSBC reportedly pauses other tech changes for crypto upgrades; Bank of England calls it a stability priority.",
-    "url": "https://www.fintechbrainfood.com/p/california-sues-kalshi"
-   },
-   {
     "date": "2026-12-07",
     "added": "2026-12-09",
     "text": "Anthropic's randomised trial of 960 social scientists finds free coding agents lifted project starts 14% but papers only about 4% (not significant), with no quality change: faster discovery starts, not more finished science.",
@@ -915,6 +909,12 @@
     "added": "2026-12-11",
     "text": "Cryptographer Paul Grubbs argues Anthropic's ban on building encryption-breaking methods would cripple public cryptography research, and proposes researcher access programmes.",
     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+   },
+   {
+    "date": "2026-12-09",
+    "added": "2026-12-13",
+    "text": "Lin & Belkin: a single hacked formal proof spreads across AI agents and fools verifiers, while genuine proving skill does not transfer the same way.",
+    "url": "https://arxiv.org/abs/2612.15466"
    },
    {
     "date": "2026-12-10",
@@ -941,16 +941,22 @@
     "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
    },
    {
-    "date": "2026-12-09",
-    "added": "2026-12-13",
-    "text": "Lin & Belkin: a single hacked formal proof spreads across AI agents and fools verifiers, while genuine proving skill does not transfer the same way.",
-    "url": "https://arxiv.org/abs/2612.15466"
-   },
-   {
     "date": "2026-12-11",
     "added": "2026-12-13",
     "text": "Cloudflare reissues 100M+ certificates to stronger keys, turning the response to AI-found crypto weaknesses into concrete deadlines.",
     "url": "https://blog.cloudflare.com/pq-your-domain/"
+   },
+   {
+    "date": "2026-12-15",
+    "added": "2026-12-16",
+    "text": "Google DeepMind reports Gemini 4 speeding up protein prediction and simulation code, with some results checked in Lean (company figures).",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+   },
+   {
+    "date": "2026-12-15",
+    "added": "2026-12-16",
+    "text": "OpenAI shows a model adapting an exploit to a live server in real time, arguing AI changes which bugs count as exploitable.",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming/"
    }
   ]
  }
