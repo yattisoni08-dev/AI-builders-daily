@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-16T05:34:04+05:30",
+  "updated": "2026-12-17T05:26:13+05:30",
   "editions": [
+    {
+      "date": "2026-12-17",
+      "number": 20,
+      "headline": "Google limits its strongest bug-hunting AI to vetted defenders",
+      "count": 14
+    },
     {
       "date": "2026-12-16",
       "number": 19,
