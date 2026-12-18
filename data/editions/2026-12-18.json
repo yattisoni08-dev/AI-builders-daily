@@ -1,0 +1,238 @@
+{
+ "date": "2026-12-18",
+ "number": 21,
+ "window": "Covers 16–18 Dec 2026 (people's blogs and essays: last 14 days)",
+ "briefing": {
+  "headline": "Anthropic's AI proposes hundreds of possible biology discoveries",
+  "paras": [
+   {
+    "k": "AI as a science helper.",
+    "t": "Anthropic said thousands of copies of its Claude AI spent two months combing public DNA and protein data and suggested tens of thousands of possible findings; it published several hundred in an open list. Early lab tests support four, including a new family of DNA-cutting enzymes. It is offering up to $100 million in grants so outside scientists can test the rest. This follows Claude spotting a likely new dwarf planet (10 Dec). The ideas are unproven until labs check them, but this could speed up new medicines and biology tools."
+   },
+   {
+    "k": "Paying more solves harder maths.",
+    "t": "Epoch AI, an independent research group, spent about $4.5 million of computing letting OpenAI's AI attack 68 famously hard maths problems. Results kept improving as spending rose, most of all when many AI copies worked together, and six problems nobody had solved were cracked and checked by proof-checking software. It follows a Tencent AI settling a 65-year-old maths question (7 Dec). Progress on hard questions may increasingly depend on who can pay for the computing."
+   },
+   {
+    "k": "Who tests the AI testers?",
+    "t": "A Hugging Face study listed 72 outside groups that test AI systems. Most with early access are in the US or UK, and only one of 16 groups focused on fairness, child or consumer safety had that access. This comes two days after Anthropic proposed placing independent inspectors inside AI companies (16 Dec). If testing follows the labs' priorities, everyday harms to ordinary people may get less attention than dramatic risks."
+   },
+   {
+    "k": "Free AI models under pressure.",
+    "t": "AI models anyone can download and run face new US bills: one would make the original makers liable for others' changes, and the TRACE Act, first covered here on 13 Dec, would require ID to download them. Meanwhile, tests by Modal found Chinese downloadable models that echo the government line in chat largely stopped doing so when working as tool-using helpers. These free models are often the cheapest way for businesses to use AI, so new rules could raise costs."
+   },
+   {
+    "k": "Proof before an AI pays.",
+    "t": "Juspay, an Indian payments company and Razorpay rival, set out five checks an AI helper should pass before paying for you, including your own approval and a signed record of exactly what you agreed to. It cites a test where an AI web browser bought from a fake shop using saved card details. This follows Meta's shopping helper launching in India with UPI phone payments (17 Dec). Clear records decide who covers the loss when an AI buys the wrong thing."
+   },
+   {
+    "k": "AI coders now work in teams.",
+    "t": "Google's coding tool Antigravity can now split one job across many AI helpers at once, and Anthropic's Claude Code raised how many helpers can run at the same time from 20 to 64. An independent ranking found the best coding setups pair one AI writing code with a second AI checking it. This follows Anthropic reporting about 43,000 of its AI helpers working in teams inside the company (17 Dec). For programmers, the job keeps shifting toward setting tasks and reviewing results."
+   }
+  ],
+  "top": [
+   "anthropic-claude-conjectures",
+   "epoch-inference-scaling-erdos",
+   "hf-evaluator-rolodex"
+  ]
+ },
+ "items": [
+  {
+   "id": "anthropic-claude-conjectures",
+   "title": "Anthropic's Claude Conjectures: thousands of Claude agents propose hundreds of biology discoveries, with $100M in grants to test them",
+   "source": "Anthropic",
+   "date": "2026-12-17",
+   "cat": "labs",
+   "url": "https://www.anthropic.com/conjectures",
+   "summary": "Over about two months, teams of thousands of Claude agents searched public genome and protein-structure data with mostly high-level guidance, producing tens of thousands of candidate findings; Anthropic curated several hundred into an open catalog at conjectures.claude.com. Agents critiqued each lead, checked novelty against the literature and tried to reproduce analyses before staff scientists refined the best. Anthropic says preliminary lab evidence supports four so far, including a new family of RNA-guided DNA-cutting enzymes it calls FRIDGE, and it offers grants of $120k cash plus $100k in Claude credits per conjecture, up to $100M in total.",
+   "why": "This is a template for using agent swarms on open-ended discovery: generate widely, then spend most of the compute on critique, novelty checks and reproduction. The grant model also shows labs paying outsiders to verify AI claims rather than asking to be trusted.",
+   "debates": [
+    "ai-discovery"
+   ]
+  },
+  {
+   "id": "epoch-inference-scaling-erdos",
+   "title": "Epoch AI: spending 32x more on AI attempts kept improving results on research maths, and solved six open Erdős problems",
+   "source": "Epoch AI / Tom Adamczewski",
+   "date": "2026-12-16",
+   "cat": "research",
+   "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+   "summary": "Epoch gave GPT-6 Astra and GPT-6.2 Astra up to 32 times the default $300-per-problem budget on a 68-problem set of Erdős problems, about $4.5M in total. Long single runs and multi-agent swarms improved steadily with each tenfold budget increase up to roughly $6–10K per problem, while independent repeated attempts plateaued; for GPT-6.2 Astra a 32-agent swarm solved 25%, a long run 21% and independent attempts 15%. The runs solved six previously unsolved Erdős problems, each verified in the Lean proof checker.",
+   "why": "How you spend a compute budget matters as much as how big it is: coordinated swarms and long runs beat many independent tries. A newer model at the base budget also beat the older one at 32x, so upgrading can be cheaper than brute force.",
+   "debates": [
+    "ai-discovery",
+    "evals"
+   ]
+  },
+  {
+   "id": "hf-evaluator-rolodex",
+   "title": "Hugging Face maps 72 third-party AI evaluators and finds access concentrated in US and UK safety groups",
+   "source": "Hugging Face / Avijit Ghosh, Irene Solaiman",
+   "date": "2026-12-17",
+   "cat": "research",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "summary": "The authors built a 'rolodex' of 72 organisations that evaluate AI systems from outside the labs. Of the 31 with documented pre-release or embedded access, 25 are US- or UK-based, and 15 of 19 red-teaming or monitoring groups had access against only 1 of 16 focused on societal harms, fairness or child and consumer safety. Only 26% published both benchmarks and evaluation tools, and the post proposes 13 conditions for evaluator independence and 8 technical disclosures for reproducibility.",
+   "why": "As proposals for independent AI inspectors move toward law, who gets access shapes which risks get measured. Builders choosing outside testers or citing third-party evals should check what those groups actually test and publish.",
+   "debates": [
+    "evals",
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "google-harbor-sandbox-evals",
+   "title": "Google runs the open Harbor agent-eval framework on its Gemini platform; a written skill took agents from 0/6 to 6/6",
+   "source": "Google Developers Blog",
+   "date": "2026-12-16",
+   "cat": "labs",
+   "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+   "summary": "Harbor is an Apache-2.0 framework that packages each agent task as a folder with instructions, a Dockerfile, a config and a test script. Google's evaluation service, in public preview, runs these tasks in gVisor sandboxes on short-lived VMs (16 vCPU by default, up to 10 in parallel) and supports Gemini and Claude models. In a skill ablation on six expense-policy tasks, two Gemini models passed 0/6 in every run without the skill and 6/6 with it; most baseline runs hit the 600-second limit and used at least 30x more input tokens.",
+   "why": "Agent quality often hinges on the written know-how you give it, not the model. Packaging tasks as reproducible sandboxed folders makes it cheap to prove that a skill or prompt change actually helps.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "aa-coding-agent-index-dec17",
+   "title": "Artificial Analysis: Perplexity CLI, pairing Gemini with an Opus reviewer, ties Copilot Fusion at the top of its coding agent index",
+   "source": "Artificial Analysis",
+   "date": "2026-12-17",
+   "cat": "research",
+   "url": "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index",
+   "summary": "Perplexity CLI runs Gemini 4 Carbon to write code with Claude Opus 5.5 reviewing it, and scores 60 on the Coding Agent Index, tying GitHub Copilot Fusion. Gemini alone in Antigravity CLI scores 55 and Opus 5.5 in Claude Code scores 58. Perplexity's setup costs $10.92 per task, of which the reviewer is $2.79, against $4.13 for Copilot Fusion at the same score.",
+   "why": "The top coding setups now mix models from different labs, one writing and one checking. Cost per task varies more than 2x at equal scores, so measure both before choosing a harness.",
+   "debates": [
+    "multi-agent",
+    "evals"
+   ]
+  },
+  {
+   "id": "antigravity-swarm-orchestrator",
+   "title": "Google Antigravity adds Swarm and Orchestrator so coding work splits across parallel agents",
+   "source": "Google Cloud blog",
+   "date": "2026-12-17",
+   "cat": "labs",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team",
+   "summary": "Swarm (/swarm) splits large tasks across parallel sub-agents that each work in an isolated Git worktree, and is now live for Google Cloud customers. Orchestrator pairs Gemini 4 Carbon as planner with Gemini 4 Hydrogen as executor and, per Google, gets close to Carbon's success rate with about 24% less quota and 19% faster completion on average. Admins can switch Swarm on or off and lock Orchestrator to approved models.",
+   "why": "Planner-plus-cheaper-worker is becoming a standard way to cut agent costs. Isolated worktrees per agent are a simple pattern to copy so parallel agents don't trample each other's changes.",
+   "debates": [
+    "multi-agent"
+   ]
+  },
+  {
+   "id": "claude-code-2-1-349",
+   "title": "Claude Code 2.1.349 raises the default parallel subagent limit from 20 to 64 and adds MCP event subscriptions",
+   "source": "Claude Code changelog",
+   "date": "2026-12-16",
+   "cat": "labs",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "summary": "Version 2.1.349 raises the default number of subagents running at once from 20 to 64 (32 on machines with 4 GB of memory or less), configurable via an environment variable. It adds an opt-in beta for subscribing to events from MCP servers, a built-in plugin that searches the Claude API docs, and a sign-in prompt when a connector needs authentication mid-task. It also removes commands tied to the closed standalone Claude Design and ships 58 bug fixes.",
+   "why": "Tools are being tuned for many agents working at once, not one assistant. Event subscriptions let agents react to outside systems instead of polling, which matters for long-running background work.",
+   "debates": [
+    "multi-agent"
+   ]
+  },
+  {
+   "id": "interconnects-open-artifacts-26",
+   "title": "Interconnects: new open models from DeepSeek, Thinking Machines and Qwen arrive amid two US bills that could burden open weights",
+   "source": "Interconnects / Florian Brand and Nathan Lambert",
+   "date": "2026-12-14",
+   "cat": "people",
+   "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+   "summary": "The roundup describes two US bills: the SAFE AI Act, which would shift liability for fine-tunes onto original developers, and the TRACE Act, which would require know-your-customer checks for downloads from Hugging Face and GitHub, with China-origin models covered automatically. It highlights DeepSeek-V4.1-Flash-1214 (MIT licence), Thinking Machines' Inkling-2-Small and Mini (Apache 2.0) and Qwen4-35B-A3B. Part of the post is paywalled; the visible part notes Kimi-K3.1-Pro had cyber-related training data removed before release.",
+   "why": "Liability and download-ID rules would change who can afford to release open models and how builders obtain them. Teams relying on open weights should track these bills as a supply risk.",
+   "debates": [
+    "open-vs-closed",
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "modal-censorship-agent-harness",
+   "title": "Modal: Chinese open models' political censorship largely disappears inside an agent harness, and post-training fixes the rest",
+   "source": "Modal blog",
+   "date": "2026-12-16",
+   "cat": "builders",
+   "url": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness",
+   "summary": "In direct question-and-answer tests, Chinese open-weight models gave heavily state-aligned framing, for example scores of 0.81 for Kimi K2.6 and 0.75 for DeepSeek V4.1 Flash as released. When the same models worked inside a harness that let them search an archive with bash tools, those behaviours dropped to zero in Modal's tests. Post-training DeepSeek V4.1 Flash raised fully good answers on a held-out test from 14.4% to 69.3% with thinking turned off.",
+   "why": "A model's chat behaviour doesn't predict its behaviour as a tool-using agent, so test it in the setting you'll deploy. It also shows open weights can be corrected after release, a practical argument in the open-versus-closed debate.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "fireworks-minimax-m4",
+   "title": "Fireworks hosts MiniMax M4, an open multimodal model it ranks first among open weights for professional work",
+   "source": "Fireworks AI blog",
+   "date": "2026-12-16",
+   "cat": "builders",
+   "url": "https://fireworks.ai/blog/minimax-m4-fireworks/",
+   "summary": "MiniMax M4 is a natively multimodal mixture-of-experts model with 2.74T total and 66B active parameters and a 1M-token context. On Fireworks' Specialized Intelligence Index it scores 67, first among open-weight models but behind Claude Fable 5.2 at 86. Fireworks stresses cost per task, such as $0.16 per trial on a banking agent test against $1.62 for GPT-6.3 Astra, with serverless pricing of $0.80 per million input and $3.10 per million output tokens.",
+   "why": "Open models still trail the best closed ones on raw scores but can be an order of magnitude cheaper per task. For high-volume professional workflows, that trade often wins.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "nvidia-nemotron-decision-finetune",
+   "title": "NVIDIA: fine-tuning the 8B Nemotron 3.5 Decision model lifts financial-news classification from 55% to 92%",
+   "source": "NVIDIA Technical Blog",
+   "date": "2026-12-17",
+   "cat": "builders",
+   "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+   "summary": "The tutorial fine-tunes the 8B Nemotron 3.5 Decision model to label financial news headlines with a 35-event taxonomy. After one epoch on 189,990 headlines, test accuracy rose from 54.90% to 91.80% with LoRA and 91.63% with full fine-tuning, and calibration error fell from about 40% to about 0.5%. Each run took under two hours on one GB200 compute tray.",
+   "why": "Small 'decision' models that pick from fixed options are becoming a separate tool class from chatbots. For classification jobs in finance and operations, a cheaply tuned small model can be both accurate and well calibrated.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "nvidia-auto-ontology",
+   "title": "NVIDIA Auto-Ontology maps business terms to database tables so analytics agents compute metrics the same way dashboards do",
+   "source": "NVIDIA Technical Blog",
+   "date": "2026-12-17",
+   "cat": "builders",
+   "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+   "summary": "Auto-Ontology builds a map from business concepts such as revenue to the tables and logic that define them, so an agent answering a question uses the same calculation as the company's dashboards and shows its SQL. In a sample retail dataset it returns revenue for one product from three invoice lines with the query used. NVIDIA reports that, paired with Claude Opus 5.5, it ranked 2nd on BIRD-Interact (24.9% success) and 1st on BEAVER (14.1% execution accuracy) as of 10 Dec.",
+   "why": "Data agents fail most often on business definitions, not SQL syntax. Giving them a maintained map of what terms mean is context engineering applied to analytics.",
+   "debates": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "juspay-securing-agentic-payments",
+   "title": "Juspay: tokens alone can't secure agent payments; it proposes five controls including signed intent",
+   "source": "Juspay blog",
+   "date": "2026-12-01",
+   "cat": "payments",
+   "url": "https://juspay.io/blog/securing-agentic-payments-how-tokens-passkeys-and-signed-intent-work",
+   "summary": "Published December 2026. India's Juspay argues that card tokens protect the credential but cannot prove what the user agreed to, and proposes five controls for agent payments: agent identity, a scoped credential, cardholder authentication, bound intent and evidence. It walks through Visa Intelligent Commerce (up to 10 mandates per instruction) and Mastercard Agent Pay's layered Verifiable Intent, and cites a test in which an AI browser bought from a fake store with saved card details, sometimes without asking for confirmation.",
+   "why": "Disputes over agent purchases will turn on proof of what the user approved. Builders of agent checkout should store signed, specific intent records, not just successful tokenised payments.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "supabase-mcp-chatgpt-managed-auth",
+   "title": "Supabase's MCP server supports enterprise-managed sign-in inside ChatGPT",
+   "source": "Supabase blog",
+   "date": "2026-12-17",
+   "cat": "builders",
+   "url": "https://supabase.com/blog/supabase-mcp-now-supports-managed-authorization-in-chatgpt",
+   "summary": "Admins can switch on automatic sign-in to Supabase's MCP server for their teams in ChatGPT, using OpenAI or Okta as the identity provider. It is in beta for ChatGPT Business and Enterprise workspaces and needs a Supabase Team or Enterprise plan with SSO. It implements the MCP Enterprise-Managed Authorization extension, with Supabase trusting one identity issuer per SSO provider.",
+   "why": "Letting company identity systems decide which agents reach which tools is how agent access gets governed at scale. Expect enterprise buyers to ask every MCP server for this.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "cloudflare-crawler-waste",
+   "title": "Cloudflare: about a third of named crawler requests are redundant, and AI training crawlers waste less than search bots",
+   "source": "Cloudflare blog",
+   "date": "2026-12-16",
+   "cat": "builders",
+   "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+   "summary": "In November 2026, 32% of requests from named crawlers fetched content the crawler already had, making up 22% of bytes sent. AI training crawlers were redundant 17% of the time, about half the rate of search crawlers including AI-powered search, which were redundant about a third of the time. Cloudflare calls these figures a floor and looks at ways to make crawling smarter about freshness.",
+   "why": "AI search and training bots now generate a large share of web traffic, and site owners pay for it. Signals that tell crawlers what changed could cut costs for both publishers and AI companies.",
+   "debates": []
+  }
+ ]
+}

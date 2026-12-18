@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-17T05:26:13+05:30",
+  "updated": "2026-12-18T05:32:37+05:30",
   "editions": [
+    {
+      "date": "2026-12-18",
+      "number": 21,
+      "headline": "Anthropic's AI proposes hundreds of possible biology discoveries",
+      "count": 15
+    },
     {
       "date": "2026-12-17",
       "number": 20,

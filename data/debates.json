@@ -37,12 +37,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-09",
-    "added": "2026-12-10",
-    "text": "NIST drafts a 2.0 risk framework with agentic-system guidance; comments close 8 February 2027.",
-    "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
-   },
-   {
     "date": "2026-12-10",
     "added": "2026-12-11",
     "text": "Anthropic's economists estimate AI may already be doubling the lab's rate of progress, and judge it better than even that AI far exceeds top humans at most cognitive tasks by end-2028 without pacing.",
@@ -107,6 +101,12 @@
     "added": "2026-12-17",
     "text": "Google limits its cyber-defence model Gemini Titanium to vetted partners in a stricter access tier, rather than releasing it generally.",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-18",
+    "text": "A map of third-party evaluators shows who would staff independent oversight: mostly US/UK safety groups, few on consumer harms.",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
    }
   ]
  },
@@ -153,18 +153,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-11-30",
-    "text": "GitHub: several independent reviewers on different models catch more critical bugs than one stronger reviewer at the same cost.",
-    "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-    "added": "2026-12-02"
-   },
-   {
-    "date": "2026-11-30",
-    "text": "Ethan Mollick: AI is still 'single-player'; team-level gains need multiplayer coordination, which is harder than automation.",
-    "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-    "added": "2026-12-01"
-   },
    {
     "date": "2026-12-01",
     "added": "2026-12-03",
@@ -224,6 +212,18 @@
     "added": "2026-12-17",
     "text": "Anthropic Institute data: teams of 10+ agents grew from 1% to 72% of working agents inside Anthropic, and a 100-agent team hit half its final score about 4x faster than a 10-agent team.",
     "url": "https://www.anthropic.com/institute/scaling-agents"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-18",
+    "text": "Top coding setups now pair a writer model with a reviewer model from another lab; Perplexity CLI ties Copilot Fusion at 60.",
+    "url": "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-18",
+    "text": "Google Antigravity ships Swarm (parallel sub-agents in separate worktrees) and a planner/executor Orchestrator that saves ~24% quota.",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team"
    }
   ]
  },
@@ -275,16 +275,16 @@
   ],
   "moves": [
    {
+    "date": "2026-12-01",
+    "added": "2026-12-18",
+    "text": "Juspay argues tokens can't prove user intent and proposes five controls, including signed intent and evidence, for agent payments.",
+    "url": "https://juspay.io/blog/securing-agentic-payments-how-tokens-passkeys-and-signed-intent-work"
+   },
+   {
     "date": "2026-12-10",
     "added": "2026-12-12",
     "text": "Stripe lets Claude Duet incorporate companies, pay for services under per-provider limits and run business banking, with approval before key actions.",
     "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet"
-   },
-   {
-    "date": "2026-12-10",
-    "added": "2026-12-14",
-    "text": "Estonian bank LHV lets any MCP assistant draft payments, but customers sign in the bank's own app; Naver plans its Bird shopping agent.",
-    "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/"
    },
    {
     "date": "2026-12-11",
@@ -384,12 +384,6 @@
     "url": "https://www.langchain.com/blog/langsmith-managed-agents"
    },
    {
-    "date": "2026-12-09",
-    "added": "2026-12-11",
-    "text": "Google's Gemini agent plugins inherit the user's OAuth permissions, and admins can require human approval before write actions.",
-    "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins"
-   },
-   {
     "date": "2026-12-10",
     "added": "2026-12-12",
     "text": "TrueLayer gives Claude revocable, regulated Open Banking access to UK bank data instead of shared passwords.",
@@ -448,6 +442,12 @@
     "added": "2026-12-17",
     "text": "NVIDIA ships signed, verifiable agent skills and a draft Agent Package Specification so harnesses can verify skills before installing them.",
     "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-18",
+    "text": "Supabase adopts the MCP enterprise-managed authorization extension so company identity providers decide agent access in ChatGPT.",
+    "url": "https://supabase.com/blog/supabase-mcp-now-supports-managed-authorization-in-chatgpt"
    }
   ]
  },
@@ -545,6 +545,12 @@
     "added": "2026-12-16",
     "text": "Claude Enterprise's Auto router picks model and effort per chat and keeps the chat on one model to preserve the prompt cache.",
     "url": "https://claude.com/resources/articles/auto-model-router"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-18",
+    "text": "NVIDIA Auto-Ontology gives analytics agents a maintained map of business definitions so they compute metrics like dashboards do.",
+    "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/"
    }
   ]
  },
@@ -578,22 +584,10 @@
   ],
   "moves": [
    {
-    "date": "2026-12-08",
-    "added": "2026-12-10",
-    "text": "EconSecBench makes the economic security of business agents a measured category, with loss rates from 5.6% to 74.3% under attack.",
-    "url": "https://arxiv.org/abs/2612.12320"
-   },
-   {
     "date": "2026-12-09",
     "added": "2026-12-11",
     "text": "Apollo Research embeds evaluators inside labs to check whether training, evals and monitoring would catch a scheming model, with OpenAI as main partner.",
     "url": "https://www.apolloresearch.ai/blog/scheming-assessments"
-   },
-   {
-    "date": "2026-12-09",
-    "added": "2026-12-11",
-    "text": "Cloudflare's open-source audit skill pairs narrow model reviewers with a separate checker and a 451-case benchmark; two runs agreed on ~90% of known bugs.",
-    "url": "https://blog.cloudflare.com/new-security-audit-skill/"
    },
    {
     "date": "2026-12-11",
@@ -648,6 +642,18 @@
     "added": "2026-12-17",
     "text": "Together AI shows a distilled student model inheriting its teacher's reward hack (18 of 21 prompts vs 19 for the teacher).",
     "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation"
+   },
+   {
+    "date": "2026-12-16",
+    "added": "2026-12-18",
+    "text": "Google runs the open Harbor framework for sandboxed agent evals; a written skill flipped results from 0/6 to 6/6.",
+    "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-18",
+    "text": "Hugging Face maps 72 outside AI evaluators: early access is concentrated in US/UK safety groups, and few publish both benchmarks and tools.",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
    }
   ]
  },
@@ -681,22 +687,10 @@
   ],
   "moves": [
    {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "Cohere releases Apache-licensed speech models it says rank just behind two commercial APIs.",
-    "url": "https://docs.cohere.com/changelog/transcribe-2"
-   },
-   {
     "date": "2026-12-08",
     "added": "2026-12-09",
     "text": "OpenRouter data published by Stripe: paid open-weight tokens grew 123x in a year against 15x for closed models, as average paid prices fell 84%.",
     "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"
-   },
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-09",
-    "text": "UK AISI finds open-weight Kimi K3.1 Pro comparable to Claude Mythos 5 on new cyber ranges, about 4.5 months behind the closed frontier, and refusing no tasks.",
-    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
    },
    {
     "date": "2026-12-09",
@@ -747,10 +741,22 @@
     "url": "https://api-docs.deepseek.com/updates"
    },
    {
+    "date": "2026-12-14",
+    "added": "2026-12-18",
+    "text": "Interconnects flags the SAFE AI and TRACE bills as regulatory threats to open weights, even as DeepSeek, Thinking Machines and Qwen ship new open models.",
+    "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
+   },
+   {
     "date": "2026-12-15",
     "added": "2026-12-17",
     "text": "Nathan Lambert: Hugging Face download counts fell 40–50% due to a counting change, not lower use of open models.",
     "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
+   },
+   {
+    "date": "2026-12-16",
+    "added": "2026-12-18",
+    "text": "Modal finds Chinese open models' censorship vanishes inside an agent harness and can be post-trained away, an argument for open weights.",
+    "url": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness"
    }
   ]
  },
@@ -887,12 +893,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-07",
-    "added": "2026-12-09",
-    "text": "Anthropic's randomised trial of 960 social scientists finds free coding agents lifted project starts 14% but papers only about 4% (not significant), with no quality change: faster discovery starts, not more finished science.",
-    "url": "https://www.anthropic.com/research/social-science-rct"
-   },
-   {
     "date": "2026-12-08",
     "added": "2026-12-09",
     "text": "Anthropic writes a ban on developing new encryption-breaking methods into Claude's Usage Policy, with safeguards live on all its frontier models; it concedes some legitimate number-theory research will be wrongly blocked.",
@@ -903,12 +903,6 @@
     "added": "2026-12-10",
     "text": "Claude builds its own telescope-data pipeline and finds a dwarf-planet candidate in under five hours; an MIT team independently finds the same object.",
     "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
-   },
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-11",
-    "text": "Cryptographer Paul Grubbs argues Anthropic's ban on building encryption-breaking methods would cripple public cryptography research, and proposes researcher access programmes.",
-    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
    },
    {
     "date": "2026-12-09",
@@ -957,6 +951,18 @@
     "added": "2026-12-16",
     "text": "OpenAI shows a model adapting an exploit to a live server in real time, arguing AI changes which bugs count as exploitable.",
     "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+   },
+   {
+    "date": "2026-12-16",
+    "added": "2026-12-18",
+    "text": "Epoch AI: $4.5M of AI compute solved six open Erdős problems, all checked in Lean; swarms and long runs scaled better than repeated attempts.",
+    "url": "https://epoch.ai/publications/inference-scaling-research-mathematics"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-18",
+    "text": "Anthropic publishes several hundred Claude-generated biology conjectures and funds outside labs (up to $100M) to test them; four have early lab support.",
+    "url": "https://www.anthropic.com/conjectures"
    }
   ]
  }
