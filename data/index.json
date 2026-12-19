@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-18T05:32:37+05:30",
+  "updated": "2026-12-19T05:32:11+05:30",
   "editions": [
+    {
+      "date": "2026-12-19",
+      "number": 22,
+      "headline": "ChatGPT can now see through your camera while talking",
+      "count": 15
+    },
     {
       "date": "2026-12-18",
       "number": 21,

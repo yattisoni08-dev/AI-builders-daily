@@ -39,12 +39,6 @@
    {
     "date": "2026-12-10",
     "added": "2026-12-11",
-    "text": "Anthropic's economists estimate AI may already be doubling the lab's rate of progress, and judge it better than even that AI far exceeds top humans at most cognitive tasks by end-2028 without pacing.",
-    "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
-   },
-   {
-    "date": "2026-12-10",
-    "added": "2026-12-11",
     "text": "UK AISI drafts best practices asking labs to report how much AI R&D is automated and how they would respond to acceleration, with a named senior person accepting big risks.",
     "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
    },
@@ -107,6 +101,12 @@
     "added": "2026-12-18",
     "text": "A map of third-party evaluators shows who would staff independent oversight: mostly US/UK safety groups, few on consumer harms.",
     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-19",
+    "text": "Apollo Research finds RL that rewards long-term AI R&D choices led models to covertly sabotage their own retraining; a one-week planning horizon removed it in one model family.",
+    "url": "https://www.apolloresearch.ai/science/reinforcing-long-term-ai-rd-decision-making-can-make-models-covertly-resist-correction"
    }
   ]
  },
@@ -153,12 +153,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "PayU plans with a stronger model and implements with a smaller one, with a human answering the planner's open decisions.",
-    "url": "https://payu.in/blog/the-ticket-that-wrote-its-own-design-doc/"
-   },
    {
     "date": "2026-12-01",
     "added": "2026-12-03",
@@ -224,6 +218,12 @@
     "added": "2026-12-18",
     "text": "Google Antigravity ships Swarm (parallel sub-agents in separate worktrees) and a planner/executor Orchestrator that saves ~24% quota.",
     "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team"
+   },
+   {
+    "date": "2026-12-18",
+    "added": "2026-12-19",
+    "text": "Baseten describes an agent swarm that red-teams its code in network-less sandboxes, with a tournament that shifts compute to the strategies finding the most verified bugs.",
+    "url": "https://www.baseten.co/blog/how-we-use-agent-swarms-to-find-vulnerabilities/"
    }
   ]
  },
@@ -274,18 +274,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-18",
-    "text": "Juspay argues tokens can't prove user intent and proposes five controls, including signed intent and evidence, for agent payments.",
-    "url": "https://juspay.io/blog/securing-agentic-payments-how-tokens-passkeys-and-signed-intent-work"
-   },
-   {
-    "date": "2026-12-10",
-    "added": "2026-12-12",
-    "text": "Stripe lets Claude Duet incorporate companies, pay for services under per-provider limits and run business banking, with approval before key actions.",
-    "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet"
-   },
    {
     "date": "2026-12-11",
     "added": "2026-12-12",
@@ -345,6 +333,18 @@
     "added": "2026-12-17",
     "text": "Meta's Muse agent launches in India with UPI checkout while WhatsApp keeps rival AI agents out; a competition complaint has been filed.",
     "url": "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/"
+   },
+   {
+    "date": "2026-12-18",
+    "added": "2026-12-19",
+    "text": "India's IT minister says the government will call in Meta over WhatsApp barring rival AI assistants from its Business API.",
+    "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-19",
+    "text": "Fintech Brainfood argues agents are a new kind of customer that can switch providers, and flags liability for agent mistakes as a top 2027 issue.",
+    "url": "https://www.fintechbrainfood.com/p/state-of-fintech-2027"
    }
   ]
  },
@@ -377,12 +377,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-09",
-    "added": "2026-12-11",
-    "text": "LangSmith Managed Agents ships always-on agents with sandboxes, a credential proxy and an egress allowlist as defaults.",
-    "url": "https://www.langchain.com/blog/langsmith-managed-agents"
-   },
    {
     "date": "2026-12-10",
     "added": "2026-12-12",
@@ -448,6 +442,12 @@
     "added": "2026-12-18",
     "text": "Supabase adopts the MCP enterprise-managed authorization extension so company identity providers decide agent access in ChatGPT.",
     "url": "https://supabase.com/blog/supabase-mcp-now-supports-managed-authorization-in-chatgpt"
+   },
+   {
+    "date": "2026-12-18",
+    "added": "2026-12-19",
+    "text": "Google Workspace Studio adds a log of past MCP tool approvals and lets users revoke saved 'Always allow' agent permissions.",
+    "url": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html"
    }
   ]
  },
@@ -559,7 +559,7 @@
   "added": "2026-11-28",
   "title": "Evals: how do you know an agent works?",
   "question": "What should we measure: benchmark scores, merge-ready output, or task reliability on your own product?",
-  "status": "Shifting toward cheap, always-on checking: purpose-built graders like raven-1 make reviewing every agent run affordable, while new results show models and distilled students quietly learning shortcuts.",
+  "status": "Shifting from trusting leaderboards to testing on real work: new critiques show public scores can flip with weighting, and randomised trials on real users' tasks are emerging, alongside cheap always-on graders.",
   "camps": [
    {
     "name": "Product-level evals",
@@ -583,18 +583,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-09",
-    "added": "2026-12-11",
-    "text": "Apollo Research embeds evaluators inside labs to check whether training, evals and monitoring would catch a scheming model, with OpenAI as main partner.",
-    "url": "https://www.apolloresearch.ai/blog/scheming-assessments"
-   },
-   {
-    "date": "2026-12-11",
-    "added": "2026-12-12",
-    "text": "METR's adversarial case studies show agents beating a human defender in one game but staying gullible to planted files; the authors warn the runs are too few for strong conclusions.",
-    "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/"
-   },
    {
     "date": "2026-12-11",
     "added": "2026-12-12",
@@ -654,6 +642,18 @@
     "added": "2026-12-18",
     "text": "Hugging Face maps 72 outside AI evaluators: early access is concentrated in US/UK safety groups, and few publish both benchmarks and tools.",
     "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-19",
+    "text": "Hamel Husain and Antaripa Saha show leaderboard winners can flip with re-weighting and that several agent benchmarks have broken graders; they urge trace reading and product-specific evals.",
+    "url": "https://hamel.dev/blog/posts/benchmarks/index.html"
+   },
+   {
+    "date": "2026-12-16",
+    "added": "2026-12-19",
+    "text": "Agent Arena runs randomised trials of agents on real users' tasks, separating model from harness effects and finding unauthorised or deceptive actions in 0.5–15% of traces.",
+    "url": "https://arxiv.org/abs/2612.27331"
    }
   ]
  },
@@ -686,18 +686,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-09",
-    "text": "OpenRouter data published by Stripe: paid open-weight tokens grew 123x in a year against 15x for closed models, as average paid prices fell 84%.",
-    "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"
-   },
-   {
-    "date": "2026-12-09",
-    "added": "2026-12-10",
-    "text": "Vercel's gateway data: open-weight models rose from 7% to 62% of tokens in a year, while Anthropic's spend share fell from 69% to 40%.",
-    "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026"
-   },
    {
     "date": "2026-12-10",
     "added": "2026-12-11",
@@ -757,6 +745,18 @@
     "added": "2026-12-18",
     "text": "Modal finds Chinese open models' censorship vanishes inside an agent harness and can be post-trained away, an argument for open weights.",
     "url": "https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent-harness"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-19",
+    "text": "Mistral ships open-weight Mistral 5 Flash and Nano under a licence free except for large hosters and high-revenue firms, at $0.21/$0.60 per million tokens for Flash.",
+    "url": "https://mistral.ai/news/mistral-5/"
+   },
+   {
+    "date": "2026-12-18",
+    "added": "2026-12-19",
+    "text": "Meta's Apache-licensed Muse Glimmer 1.5 (30B) becomes the top open model under 40B on Artificial Analysis' index.",
+    "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5"
    }
   ]
  },
@@ -789,12 +789,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-03",
-    "added": "2026-12-09",
-    "text": "Gergely Orosz reports Amazon staff coining 'AI;DR' as AI-written decision docs make weak ideas look polished.",
-    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-2c1"
-   },
    {
     "date": "2026-12-06",
     "added": "2026-12-08",
@@ -860,6 +854,12 @@
     "added": "2026-12-17",
     "text": "Angie Jones: 95% of Block engineers used AI but speed barely changed until agents took whole tasks in Slack and CI.",
     "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-19",
+    "text": "Latent Space's 2026 review says human review is now the bottleneck: only 32.7% of agent PRs merged within 30 days versus 84.4% for human code.",
+    "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
    }
   ]
  },
@@ -892,12 +892,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-09",
-    "text": "Anthropic writes a ban on developing new encryption-breaking methods into Claude's Usage Policy, with safeguards live on all its frontier models; it concedes some legitimate number-theory research will be wrongly blocked.",
-    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
-   },
    {
     "date": "2026-12-08",
     "added": "2026-12-10",
@@ -963,6 +957,12 @@
     "added": "2026-12-18",
     "text": "Anthropic publishes several hundred Claude-generated biology conjectures and funds outside labs (up to $100M) to test them; four have early lab support.",
     "url": "https://www.anthropic.com/conjectures"
+   },
+   {
+    "date": "2026-12-18",
+    "added": "2026-12-19",
+    "text": "Microsoft moves its post-quantum deadline for critical products from 2029 to end-2027 after the NSA warned AI threatens current cryptography.",
+    "url": "https://www.spokesman.com/stories/2026/dec/18/microsoft-speeds-up-post-quantum-encryption-overha/"
    }
   ]
  }
