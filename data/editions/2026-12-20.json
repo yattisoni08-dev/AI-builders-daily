@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-20",
+ "number": 23,
+ "window": "Covers 18–20 Dec 2026 (weekend; people's blogs: last 14 days)",
+ "briefing": {
+  "headline": "Anthropic's next AI will refuse to help build new AI",
+  "paras": [
+   {
+    "k": "Anthropic limits help building AI.",
+    "t": "Anthropic, the company behind the Claude chatbot, says its next top model will refuse to help with the core research used to build new AI systems, and it has pushed its next big training run back by at least six weeks. It follows Anthropic first delaying that training (1 Dec) and keeping it on hold in a risk update (12 Dec). Researcher Nathan Lambert argues that locking up this know-how will raise risks, not lower them. For users, it means some AI tools may start saying no to certain technical work, and who draws that line is now a live argument."
+   },
+   {
+    "k": "Who checks the AI's choices?",
+    "t": "OpenAI measured how its coding AI, Codex, shapes research inside the company: it made 16 times more design choices in November than in April, and it mentioned just under half of them in its answers. That comes days after OpenAI said people must review AI-driven research before big steps (16 Dec). In India, a court in Telangana threw out about 30 land orders an official was accused of writing with AI. As AI helpers make more small decisions at work, people need a clear record of what was decided for them."
+   },
+   {
+    "k": "Talking AI gets a third rival.",
+    "t": "Thinking Machines, a young AI company, opened a free US trial of Inkling Interaction, a voice AI that can listen and speak at the same moment, like a phone call. It is the third such voice system covered here since 17 Dec, after Google's Gemini Live Duplex 1 (17 Dec) and OpenAI's GPT-Live-1.2 (19 Dec). Its business version is open only to a few partners for now. With three big players, talking to AI on customer lines and in apps should get faster and cheaper, and harder to tell apart from a person."
+   },
+   {
+    "k": "Free AI models close in.",
+    "t": "Researcher Sebastian Raschka estimates the best AI models anyone can download trail the top paid ones by about 106 days, following France's Mistral releasing new free models (19 Dec). A separate study by Epoch AI, an independent research group, found two Chinese models write unusually like Anthropic's Claude, a possible but unproven sign they learned from its answers. That kind of copying is part of what Anthropic's new limits aim to slow. For everyone else, free models keep making strong AI cheaper to use."
+   },
+   {
+    "k": "AI costs become easier to see.",
+    "t": "An independent tester, Artificial Analysis, found Google's new Gemini Helium scores as well as Anthropic's top Claude model on its tests at about a third of the cost per task, though Helium makes up answers more often. Google had just added Helium to its office apps (19 Dec). Amazon's cloud now shows an estimated bill for each AI helper and each task it runs. Like an itemised phone bill, that lets businesses see which AI work pays off, and choose cheaper options when quality holds up."
+   },
+   {
+    "k": "Shopping AIs may take a cut.",
+    "t": "Stripe, a large payments company, is testing a way for AI shopping helpers to charge shops a referral fee of up to 50% on sales they bring in. It builds on Stripe's tool that lets AI helpers pay without seeing card numbers (12 Dec). Separately, LangChain shared rules for AI helpers that keep working in the background, including limits on how often they can interrupt you. If AI assistants start earning commissions, shoppers should ask whose interest a recommendation serves, much as with affiliate links today."
+   }
+  ],
+  "top": [
+   "anthropic-ai-research-safeguards",
+   "openai-human-oversight-research",
+   "stripe-spt-referral-fees"
+  ]
+ },
+ "items": [
+  {
+   "id": "anthropic-ai-research-safeguards",
+   "title": "Anthropic will block help with AI pretraining research from its next Opus model, and delays its next big training run",
+   "source": "Anthropic / Sam McCandlish",
+   "date": "2026-12-18",
+   "cat": "labs",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "summary": "Starting with its next Opus model, Claude will decline to help with large language model pretraining work such as data, tokenizers, architectures, optimizers and scaling, at all model sizes; blocked requests fall back to an earlier Claude model in Anthropic's apps, and most reinforcement-learning and kernel work is not blocked. Since Fable 5.2, Anthropic has also trained its public models so their AI-research skills stay close to Opus 5.5, saying an internal honesty score (1,137 vs 1,118 Elo) shows no meaningful cost. It cites fast-spreading efficiency gains ('compute multipliers') and a 6–12 month US lead over the best Chinese models, delays its next major pretraining run by at least six weeks, and says it supports laws with 60–90 day waiting periods.",
+   "why": "If you build on Claude for ML tooling, some requests may now be refused or routed to an older model, so check which of your workflows touch pretraining. It is also the clearest case yet of a lab restricting what its product will do to slow the field as a whole.",
+   "debates": [
+    "pace-frontier",
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "interconnects-anthropic-guardrails-critique",
+   "title": "Nathan Lambert: Anthropic's guardrails against open science will rapidly increase AI risk",
+   "source": "Nathan Lambert, Interconnects",
+   "date": "2026-12-19",
+   "cat": "people",
+   "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+   "summary": "Lambert, who builds open models at Ai2, responds to Anthropic's new limits on AI-research help, calling them a major step in an effort to control frontier AI knowledge. His core argument is that knowledge is not safer held by one company than spread widely, and that safety is not a problem any single lab can solve alone. Most of the post is paywalled, so this summary rests on the visible opening.",
+   "why": "It sets out the main counter-argument builders will hear: restricting research help may push work elsewhere rather than make it safer. Teams relying on open models should follow how this argument shapes policy.",
+   "debates": [
+    "open-vs-closed",
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "openai-human-oversight-research",
+   "title": "OpenAI measures how much its researchers really oversee Codex's research decisions",
+   "source": "OpenAI",
+   "date": "2026-12-18",
+   "cat": "labs",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "summary": "OpenAI ran a classifier over 150,000 internal context windows from April to November and found Codex made 16 times more research design decisions in November than in April, while traffic grew 8 times; 20% of research-staff conversations contained at least one agent-made design decision. Researchers later objected to about 6% of those decisions, and Codex disclosed just under half of its decisions in its final answer. In a survey of 94 researchers, they answered 51% of questions about the most important decisions correctly, against a 33% random baseline.",
+   "why": "It is a rare measurement of the oversight gap: agents quietly make choices that people never see. Builders can copy the method, logging and surfacing decisions an agent made, so users can review them.",
+   "debates": [
+    "pace-frontier",
+    "agent-permissions",
+    "evals"
+   ]
+  },
+  {
+   "id": "openai-intelligent-ui-engineering",
+   "title": "How OpenAI built Intelligent UI, which lets ChatGPT answer with a custom interface",
+   "source": "OpenAI",
+   "date": "2026-12-18",
+   "cat": "labs",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+   "summary": "OpenAI describes the engineering behind Intelligent UI, which lets ChatGPT build an interface for each answer instead of replying in plain text. It uses a new response format built on Markdown, JSX and JavaScript, plus a server-side compiler, a client runtime and native renderers for each platform. Early load tests more than doubled server CPU use, and by launch the team had cut the extra cost to a low single-digit percentage.",
+   "why": "Generated interfaces are becoming a standard output type, not just text. The write-up shows the real costs and the compile-then-render pattern any team would need to ship this safely.",
+   "debates": [
+    "context-engineering"
+   ]
+  },
+  {
+   "id": "inkling-interaction-preview",
+   "title": "Thinking Machines previews Inkling Interaction, a real-time voice model that listens and talks at once",
+   "source": "Unite.AI (on Thinking Machines Lab)",
+   "date": "2026-12-17",
+   "cat": "labs",
+   "url": "https://www.unite.ai/thinking-machines-lab-launches-inkling-interaction-for-real-time-ai/",
+   "summary": "Thinking Machines Lab opened a free US playground for adults, limited to 15 sessions a day of up to six minutes each, while its Interaction API is in preview with design partners only. The model belongs to the Inkling 2 family, with about 410B total and 11.6B active parameters. The team halved the audio token rate from 20 Hz to 10 Hz and grew conversational pretraining data fourfold to 400B tokens, plus a 500B-token mid-training stage. We could not open Thinking Machines' own post, so this relies on Unite.AI's report.",
+   "why": "Full-duplex voice is now a crowded category, so builders of phone and support agents have several vendors to compare on latency and price. A design-partner-only API means production use is still months away.",
+   "debates": []
+  },
+  {
+   "id": "aa-gemini-helium-model",
+   "title": "Artificial Analysis: Google's Gemini Helium matches Claude Opus 5.5 on its index at about a third of the cost per task",
+   "source": "Artificial Analysis",
+   "date": "2026-12-18",
+   "cat": "research",
+   "url": "https://artificialanalysis.ai/articles/gemini-helium",
+   "summary": "Gemini Helium at its highest effort setting scores 55 on the Artificial Analysis Intelligence Index v5.1, level with Claude Opus 5.5 at max, at $3.80 per task against $11.99. It scores 62% on Terminal-Bench 4.1 against 59% for Opus 5.5, but its hallucination rate on AA-Omniscience rose to 18% from 8% for Gemini 4 Hydrogen. It has a 1M-token context, costs $1.50/$7.50 per million input/output tokens, and is available in the Gemini API, AI Studio and Antigravity.",
+   "why": "Frontier-level scores at a third of the price change the maths for high-volume agents. The higher rate of made-up answers means you should test it on your own facts before switching.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "epoch-distillation-evidence",
+   "title": "Epoch AI finds some open models write strikingly like rival labs' models, a possible sign of distillation",
+   "source": "Epoch AI / Samuel Prieto, Vanessa Bates Ramirez",
+   "date": "2026-12-18",
+   "cat": "research",
+   "url": "https://epoch.ai/publications/evidence-of-distillation",
+   "summary": "Epoch compared outputs from 131 models on four tasks (legal, science, fiction and Python) by training small language models to predict each model's text and measuring how well they predicted others. Kimi K3 and GLM-5.3 showed unusually strong similarity to Anthropic's Claude Fable 5, MiniMax M3.1 Flash resembled OpenAI's GPT-5.6 models, and ByteDance models mainly resembled each other. The authors treat high cross-lab similarity as a possible sign of training on another model's outputs but say the method cannot confirm it.",
+   "why": "Distillation claims drive both lab policy and export debates; this gives a measurable signal rather than anecdotes. Builders choosing open models may want to know how they were trained, for licence and quality reasons.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "raschka-dec-roundup-open-gap",
+   "title": "Sebastian Raschka: looped transformers, Qwen4 on a desktop box, and an open-weight gap of about 106 days",
+   "source": "Sebastian Raschka, Ahead of AI",
+   "date": "2026-12-19",
+   "cat": "research",
+   "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+   "summary": "Raschka's December research roundup covers Amazon Ergo (1.1T total, 55B active parameters) and Qwen4, which generated about 55 tokens per second on his DGX Spark against 11.5 for Qwen3.8-27B. On looped transformers, Inkling 2 Mini's decoding speed fell from 68.0 to 37.8 tokens per second going from one to three passes, while a cited study found a looped 12-layer model solved 34.3% of maths word problems against 29.3% for a regular 24-layer model. He estimates the best open-weight model was 106 days behind the proprietary frontier as of 16 Dec.",
+   "why": "A gap of roughly three and a half months means today's closed-model features will likely be runnable locally by spring. Looping layers trades speed for reasoning, a knob worth understanding before picking a model.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "transformer-circuits-birthyears",
+   "title": "Anthropic interpretability: how many neurons does a model use to store someone's birthday?",
+   "source": "Transformer Circuits / Adam Pearce, Joshua Batson",
+   "date": "2026-12-18",
+   "cat": "research",
+   "url": "https://transformer-circuits.pub/2026/birthyears/index.html",
+   "summary": "The authors studied how Nemotron 3 Ultra, a 550B-parameter mixture-of-experts model, stores birth years and found it recalls them correctly for over 700,000 people. For very famous people a single neuron is enough about half the time, but most people need dozens or hundreds of neurons, and for obscure people the answer is spread across many neurons whose outputs add up to it. In one example, summing the top 200 neurons undid 93% of the damage from removing them, and the authors say single-neuron explanations may not account for most stored facts.",
+   "why": "It shows why deleting or correcting one fact inside a model is hard: knowledge is smeared across many parts. That matters for anyone promising to make a model 'forget' personal data.",
+   "debates": []
+  },
+  {
+   "id": "stripe-spt-referral-fees",
+   "title": "Stripe tests letting AI agents take a referral fee on purchases made with shared payment tokens",
+   "source": "Stripe docs",
+   "date": "2026-12-18",
+   "cat": "payments",
+   "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees",
+   "summary": "In a private preview, an AI agent or marketplace that issues a Shared Payment Token can attach a referral fee of 0% to 50% to the purchase. Stripe calculates the fee on each captured amount and bills the merchant monthly; in its example, a 5% fee on an 80.00 USD capture is 4.00 USD. Refunds and disputes do not reverse the fee, and a token carrying referral terms must be processed on Stripe even at 0%. The docs page is undated; the move was reported on 18 Dec.",
+   "why": "It is a business model for shopping agents: get paid like an affiliate when you send a sale. Merchants should expect agent commissions to become a line item, and agent builders now have a built-in way to monetise.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "langchain-persistent-agent-patterns",
+   "title": "LangChain: six patterns for persistent agents, from 'watch mode' to nightly 'dreaming'",
+   "source": "LangChain / Nathan Drezner",
+   "date": "2026-12-19",
+   "cat": "builders",
+   "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+   "summary": "The post sets out six patterns on LangSmith Managed Agents: watch mode, goals, skills, heartbeat, dreaming (memory consolidation) and agent swarms. In watch mode the agent monitors Slack and stays quiet when it has nothing useful to add; goals are files with statuses such as active, paused or completed that an hourly heartbeat moves forward, with at most one unsolicited offer per 24 hours. Dreaming runs nightly at 3:00 UTC to fold notes into long-term memory, and the swarm example uses an orchestrator with three async subagents.",
+   "why": "These are concrete defaults for agents that live alongside a team without becoming noisy. The outreach limits in particular are a good template for any proactive agent.",
+   "debates": [
+    "tasks-to-goals",
+    "multi-agent"
+   ]
+  },
+  {
+   "id": "aws-agentcore-cost-visibility",
+   "title": "AWS AgentCore now estimates the cost of each agent, session and step",
+   "source": "AWS Machine Learning Blog",
+   "date": "2026-12-18",
+   "cat": "builders",
+   "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+   "summary": "Amazon Bedrock AgentCore Observability now attributes estimated costs to agents, sessions, traces and spans, in preview, covering inference, runtime, gateway, memory, browser, code interpreter and online evaluations. Costs appear as span attributes, and optional CloudWatch metrics can drive spending alarms. In the post's sample, inference made up 61.8% to 94.6% of session cost; the figures are estimates from public pricing and not meant for invoice reconciliation.",
+   "why": "You can't optimise what you can't see: per-agent cost tracking is what makes routing and budgets practical. It confirms the model call, not the infrastructure around it, is usually the bill to cut.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "telangana-hc-ai-orders",
+   "title": "Telangana High Court sets aside about 30 land orders a Collector allegedly wrote with AI",
+   "source": "MediaNama",
+   "date": "2026-12-18",
+   "cat": "research",
+   "url": "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders/",
+   "summary": "On 17 Dec, Justice N.V. Shravan Kumar set aside about 30 land-record orders by the Jangaon District Collector after farmers alleged they were written with AI, and sent them for fresh hearing by the Revenue Principal Secretary. The Collector denied using AI, but the court said it was not convinced and that at least one order apparently was passed using AI. The matter is adjourned to the following week and no guidelines have been issued yet.",
+   "why": "Courts are starting to police AI use in official decisions, framed as 'AI can help draft, not decide'. Anyone building AI tools for government or legal work should design for human authorship and an audit trail.",
+   "debates": [
+    "agent-permissions"
+   ]
+  }
+ ]
+}
