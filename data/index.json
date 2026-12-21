@@ -1,149 +1,155 @@
 {
-  "updated": "2026-12-21T05:31:57+05:30",
-  "editions": [
-    {
-      "date": "2026-12-21",
-      "number": 24,
-      "headline": "Developers push back hard on Anthropic's new AI limits",
-      "count": 12
-    },
-    {
-      "date": "2026-12-20",
-      "number": 23,
-      "headline": "Anthropic's next AI will refuse to help build new AI",
-      "count": 13
-    },
-    {
-      "date": "2026-12-19",
-      "number": 22,
-      "headline": "ChatGPT can now see through your camera while talking",
-      "count": 15
-    },
-    {
-      "date": "2026-12-18",
-      "number": 21,
-      "headline": "Anthropic's AI proposes hundreds of possible biology discoveries",
-      "count": 15
-    },
-    {
-      "date": "2026-12-17",
-      "number": 20,
-      "headline": "Google limits its strongest bug-hunting AI to vetted defenders",
-      "count": 14
-    },
-    {
-      "date": "2026-12-16",
-      "number": 19,
-      "headline": "Anthropic wants outside safety inspectors inside AI companies",
-      "count": 15
-    },
-    {
-      "date": "2026-12-15",
-      "number": 18,
-      "headline": "ChatGPT can now use your Mac while you watch",
-      "count": 15
-    },
-    {
-      "date": "2026-12-14",
-      "number": 17,
-      "headline": "An Estonian bank lets AI helpers prepare customers' payments",
-      "count": 13
-    },
-    {
-      "date": "2026-12-13",
-      "number": 16,
-      "headline": "AI safe in chat often slipped when steering simulated robots",
-      "count": 15
-    },
-    {
-      "date": "2026-12-12",
-      "number": 15,
-      "headline": "OpenAI's new AI can work on one problem all day",
-      "count": 15
-    },
-    {
-      "date": "2026-12-11",
-      "number": 14,
-      "headline": "Anthropic says AI may be speeding up its own progress",
-      "count": 15
-    },
-    {
-      "date": "2026-12-10",
-      "number": 13,
-      "headline": "Google gives businesses AI helpers with their own work accounts",
-      "count": 15
-    },
-    {
-      "date": "2026-12-09",
-      "number": 12,
-      "headline": "Anthropic bans using Claude to break encryption",
-      "count": 15
-    },
-    {
-      "date": "2026-12-08",
-      "number": 11,
-      "headline": "Chinese AI maker MiniMax delays model over code-breaking fears",
-      "count": 14
-    },
-    {
-      "date": "2026-12-07",
-      "number": 10,
-      "headline": "US spy agency reportedly asked AI labs to halt code-breaking",
-      "count": 14
-    },
-    {
-      "date": "2026-12-06",
-      "number": 9,
-      "headline": "OpenAI and Anthropic say their AI found encryption weaknesses",
-      "count": 14
-    },
-    {
-      "date": "2026-12-05",
-      "number": 8,
-      "headline": "Anthropic says loss alone can't set AI speed limits",
-      "count": 16
-    },
-    {
-      "date": "2026-12-04",
-      "number": 7,
-      "headline": "AI models are getting harder to monitor, UK testers warn",
-      "count": 15
-    },
-    {
-      "date": "2026-12-03",
-      "number": 6,
-      "headline": "AI agents get their own wallets; US urges encryption upgrades",
-      "count": 15
-    },
-    {
-      "date": "2026-12-02",
-      "number": 5,
-      "headline": "Labs propose speed limits, clouds fence agents",
-      "count": 15
-    },
-    {
-      "date": "2026-12-01",
-      "number": 4,
-      "headline": "Labs slow down; agents start spending",
-      "count": 18
-    },
-    {
-      "date": "2026-11-30",
-      "number": 3,
-      "headline": "AI agents did real holiday shopping",
-      "count": 10
-    },
-    {
-      "date": "2026-11-29",
-      "number": 2,
-      "headline": "Agents enter shops and inboxes",
-      "count": 11
-    },
-    {
-      "date": "2026-11-28",
-      "number": 1,
-      "headline": "AI agents get the keys",
-      "count": 14
-    }
-  ]
+ "updated": "2026-12-22T05:28:26+05:30",
+ "editions": [
+  {
+   "date": "2026-12-22",
+   "number": 25,
+   "headline": "Anthropic releases a stronger Claude, with stricter limits",
+   "count": 15
+  },
+  {
+   "date": "2026-12-21",
+   "number": 24,
+   "headline": "Developers push back hard on Anthropic's new AI limits",
+   "count": 12
+  },
+  {
+   "date": "2026-12-20",
+   "number": 23,
+   "headline": "Anthropic's next AI will refuse to help build new AI",
+   "count": 13
+  },
+  {
+   "date": "2026-12-19",
+   "number": 22,
+   "headline": "ChatGPT can now see through your camera while talking",
+   "count": 15
+  },
+  {
+   "date": "2026-12-18",
+   "number": 21,
+   "headline": "Anthropic's AI proposes hundreds of possible biology discoveries",
+   "count": 15
+  },
+  {
+   "date": "2026-12-17",
+   "number": 20,
+   "headline": "Google limits its strongest bug-hunting AI to vetted defenders",
+   "count": 14
+  },
+  {
+   "date": "2026-12-16",
+   "number": 19,
+   "headline": "Anthropic wants outside safety inspectors inside AI companies",
+   "count": 15
+  },
+  {
+   "date": "2026-12-15",
+   "number": 18,
+   "headline": "ChatGPT can now use your Mac while you watch",
+   "count": 15
+  },
+  {
+   "date": "2026-12-14",
+   "number": 17,
+   "headline": "An Estonian bank lets AI helpers prepare customers' payments",
+   "count": 13
+  },
+  {
+   "date": "2026-12-13",
+   "number": 16,
+   "headline": "AI safe in chat often slipped when steering simulated robots",
+   "count": 15
+  },
+  {
+   "date": "2026-12-12",
+   "number": 15,
+   "headline": "OpenAI's new AI can work on one problem all day",
+   "count": 15
+  },
+  {
+   "date": "2026-12-11",
+   "number": 14,
+   "headline": "Anthropic says AI may be speeding up its own progress",
+   "count": 15
+  },
+  {
+   "date": "2026-12-10",
+   "number": 13,
+   "headline": "Google gives businesses AI helpers with their own work accounts",
+   "count": 15
+  },
+  {
+   "date": "2026-12-09",
+   "number": 12,
+   "headline": "Anthropic bans using Claude to break encryption",
+   "count": 15
+  },
+  {
+   "date": "2026-12-08",
+   "number": 11,
+   "headline": "Chinese AI maker MiniMax delays model over code-breaking fears",
+   "count": 14
+  },
+  {
+   "date": "2026-12-07",
+   "number": 10,
+   "headline": "US spy agency reportedly asked AI labs to halt code-breaking",
+   "count": 14
+  },
+  {
+   "date": "2026-12-06",
+   "number": 9,
+   "headline": "OpenAI and Anthropic say their AI found encryption weaknesses",
+   "count": 14
+  },
+  {
+   "date": "2026-12-05",
+   "number": 8,
+   "headline": "Anthropic says loss alone can't set AI speed limits",
+   "count": 16
+  },
+  {
+   "date": "2026-12-04",
+   "number": 7,
+   "headline": "AI models are getting harder to monitor, UK testers warn",
+   "count": 15
+  },
+  {
+   "date": "2026-12-03",
+   "number": 6,
+   "headline": "AI agents get their own wallets; US urges encryption upgrades",
+   "count": 15
+  },
+  {
+   "date": "2026-12-02",
+   "number": 5,
+   "headline": "Labs propose speed limits, clouds fence agents",
+   "count": 15
+  },
+  {
+   "date": "2026-12-01",
+   "number": 4,
+   "headline": "Labs slow down; agents start spending",
+   "count": 18
+  },
+  {
+   "date": "2026-11-30",
+   "number": 3,
+   "headline": "AI agents did real holiday shopping",
+   "count": 10
+  },
+  {
+   "date": "2026-11-29",
+   "number": 2,
+   "headline": "Agents enter shops and inboxes",
+   "count": 11
+  },
+  {
+   "date": "2026-11-28",
+   "number": 1,
+   "headline": "AI agents get the keys",
+   "count": 14
+  }
+ ]
 }

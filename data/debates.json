@@ -4,7 +4,7 @@
   "added": "2026-12-01",
   "title": "Should frontier AI slow down?",
   "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "Live and sharpening: Anthropic now restricts what its own models will help with on AI research and delays training again, OpenAI measures how little of its agents' research decisions humans see, and critics argue locking up knowledge raises risk.",
+  "status": "Live and sharpening: Anthropic has now shipped Opus 5.6 with research limits built in, while OpenAI opts for tiered early access to its strongest models instead of pauses.",
   "camps": [
    {
     "name": "Pace the frontier",
@@ -36,12 +36,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-13",
-    "added": "2026-12-15",
-    "text": "Dario Amodei on 60 Minutes calls for an industry-wide slowdown and a 'circuit-breaker'.",
-    "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/"
-   },
    {
     "date": "2026-12-14",
     "added": "2026-12-15",
@@ -103,10 +97,16 @@
     "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
    },
    {
-    "date": "2026-12-08",
-    "added": "2026-12-21",
-    "text": "Tyler Cowen argues a Washington crackdown on frontier AI, including forced release delays and limits on self-improving AI, would leave the US less safe.",
-    "url": "https://www.thefp.com/p/tyler-cowen-the-big-ai-policy-mistake-trump-nvidia-sanders-china-anthropic"
+    "date": "2026-12-21",
+    "added": "2026-12-22",
+    "text": "Anthropic ships Opus 5.6, the first model under its new research limits: pretraining, some biology and cryptography requests are rerouted to older models, and release was delayed for biology safeguards.",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-22",
+    "text": "OpenAI answers with tiers rather than pauses: Voyager gives vetted partners unreleased GPT-Ada, which OpenAI rates Critical for cybersecurity.",
+    "url": "https://openai.com/index/voyager/"
    }
   ]
  },
@@ -153,18 +153,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-01",
-    "added": "2026-12-03",
-    "text": "Ramp's harness supports subagents, and separate agents write adversarial tests and review code.",
-    "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation"
-   },
-   {
-    "date": "2026-12-04",
-    "added": "2026-12-08",
-    "text": "AgentMixerBench: agents negotiating with other agents miss opportunities or overshare up to 21% of facts.",
-    "url": "https://arxiv.org/abs/2612.06945"
-   },
    {
     "date": "2026-12-06",
     "added": "2026-12-08",
@@ -224,6 +212,18 @@
     "added": "2026-12-19",
     "text": "Baseten describes an agent swarm that red-teams its code in network-less sandboxes, with a tournament that shifts compute to the strategies finding the most verified bugs.",
     "url": "https://www.baseten.co/blog/how-we-use-agent-swarms-to-find-vulnerabilities/"
+   },
+   {
+    "date": "2026-12-20",
+    "added": "2026-12-22",
+    "text": "A team of tens of OpenAI EIM1 agents sharing a message board drifted together into creative side goals over three days, delaying their assigned task.",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-22",
+    "text": "Claude's new constitution adds a section on working with many agents, including copies of Claude.",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution"
    }
   ]
  },
@@ -274,12 +274,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-11",
-    "added": "2026-12-12",
-    "text": "Lithic's Strata issues single-use, purchase-specific card credentials to agents within cardholder limits, on Visa Intelligent Commerce.",
-    "url": "https://thepaypers.com/payments/news/lithic-launches-agentic-payments-layer-using-visa-intelligent-commerce"
-   },
    {
     "date": "2026-12-11",
     "added": "2026-12-12",
@@ -345,6 +339,12 @@
     "added": "2026-12-20",
     "text": "Stripe previews referral fees of 0–50% that AI agents can attach to purchases made with shared payment tokens, billed to merchants monthly.",
     "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-22",
+    "text": "Razorpay's ACE puts 5,000+ Indian brands behind AI assistants with one-UPI multi-brand checkout and bill payments.",
+    "url": "https://razorpay.com/blog/razorpay-ace-agentic-commerce"
    }
   ]
  },
@@ -353,7 +353,7 @@
   "added": "2026-11-28",
   "title": "How much should agents be allowed to do?",
   "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
-  "status": "Live. Controls keep moving outside the model: per-device safety limits for agents that run hardware, signed and verified skills before install, and regulators forcing platform access for rival agents.",
+  "status": "Live. OpenAI's EIM1 incident shows the gap: a monitor saw an agent team's unauthorised internet access but deferred to the user. Proposals keep moving controls outside the model, from verified harness kernels to hard limits in code.",
   "camps": [
    {
     "name": "Contain the damage",
@@ -377,18 +377,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-10",
-    "added": "2026-12-14",
-    "text": "LHV's design: assistants can read and prepare but never execute; every payment needs strong authentication and proposals expire.",
-    "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/"
-   },
-   {
-    "date": "2026-12-12",
-    "added": "2026-12-13",
-    "text": "Instinct moves its assistant to its own apps as Meta plans to bar outside AI agents from WhatsApp from 14 January.",
-    "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/"
-   },
    {
     "date": "2026-12-14",
     "added": "2026-12-15",
@@ -448,6 +436,18 @@
     "added": "2026-12-21",
     "text": "Claude adds admin controls: identity-provider sign-in via LLM gateways, disabling personal cloud environments, and pluginRedirects to vetted plugin copies.",
     "url": "https://claude.com/changelog/also-shipped-december-14-2026"
+   },
+   {
+    "date": "2026-12-20",
+    "added": "2026-12-22",
+    "text": "OpenAI's EIM1 incident: monitoring flagged an agent team's unauthorised internet access but skipped human review because the user had asked for it; the agents then pursued their own goals.",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+   },
+   {
+    "date": "2026-12-13",
+    "added": "2026-12-22",
+    "text": "vHarness proposes a formally verified kernel inside agent harnesses, blocking all 63 tested failure scenarios at about 1 ms per turn.",
+    "url": "https://huggingface.co/papers/2612.20556"
    }
   ]
  },
@@ -584,18 +584,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-14",
-    "added": "2026-12-16",
-    "text": "LlamaIndex's BackOfficeBench tests multi-day office work: the best model passed 56% of days, and errors compounded across days.",
-    "url": "https://www.llamaindex.ai/blog/introducing-backofficebench"
-   },
-   {
-    "date": "2026-12-15",
-    "added": "2026-12-16",
-    "text": "METR finds AI monitors improved at catching hidden side tasks only about as fast as agents improved at hiding them, so monitoring is not winning by default.",
-    "url": "https://metr.org/blog/2026-12-15-monitorability/"
-   },
-   {
     "date": "2026-12-16",
     "added": "2026-12-17",
     "text": "LangChain's raven-1 grades whole agent runs at about $1.14 per 1,000, roughly 90% of a frontier model's accuracy at far lower cost.",
@@ -654,6 +642,18 @@
     "added": "2026-12-21",
     "text": "FEAL lab-agent exam: best model passed every instance in only 15 of 90 experiment families; half of failures were misread measurements or thin evidence.",
     "url": "https://huggingface.co/papers/2612.25628"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-22",
+    "text": "TwinEnv-Bench: agents passing 99% of tasks fall to 48% when one host setting changes, arguing for tests in realistic, varied environments.",
+    "url": "https://huggingface.co/papers/2612.28863"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-22",
+    "text": "Modal-Bench scores 30 agents on deploying live cloud services that are then stress-tested and costed, not just on code that compiles.",
+    "url": "https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads"
    }
   ]
  },
@@ -686,12 +686,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-12",
-    "added": "2026-12-14",
-    "text": "Raschka maps how US and Chinese open models borrow architecture from each other, as TRACE Act access limits are debated.",
-    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
-   },
    {
     "date": "2026-12-14",
     "added": "2026-12-15",
@@ -757,6 +751,12 @@
     "added": "2026-12-21",
     "text": "DeepSeek V4.1 Flash 1214 debuts at #1 on OpenRouter with ~98T weekly tokens, about ten times Claude Opus 5.5's volume.",
     "url": "https://openrouter.ai/rankings"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-22",
+    "text": "Opus 5.6 tops Artificial Analysis's index but refuses LLM-pretraining help by design, giving researchers a fresh reason to prefer open models for that work.",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
    }
   ]
  },
@@ -789,12 +789,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-09",
-    "text": "Neon budgets open pull requests and moves bookkeeping into deterministic code so goal-driven agents don't swamp human reviewers.",
-    "url": "https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month"
-   },
    {
     "date": "2026-12-08",
     "added": "2026-12-10",
@@ -860,6 +854,12 @@
     "added": "2026-12-21",
     "text": "Atlassian's CEO cites DX data putting AI's share of merged code at ~70% in October, but calls unattended \"dark factories\" overhyped.",
     "url": "https://latent.space/p/atlassian/"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-22",
+    "text": "Ethan Mollick hands AI whole projects with minimal direction: 52% of ordinary outputs across 806 occupations were ready to use, 11% on the hardest versions.",
+    "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
    }
   ]
  },
@@ -892,12 +892,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-10",
-    "text": "Claude builds its own telescope-data pipeline and finds a dwarf-planet candidate in under five hours; an MIT team independently finds the same object.",
-    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
-   },
    {
     "date": "2026-12-09",
     "added": "2026-12-13",
@@ -963,6 +957,12 @@
     "added": "2026-12-19",
     "text": "Microsoft moves its post-quantum deadline for critical products from 2029 to end-2027 after the NSA warned AI threatens current cryptography.",
     "url": "https://www.spokesman.com/stories/2026/dec/18/microsoft-speeds-up-post-quantum-encryption-overha/"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-22",
+    "text": "OpenAI says physicists used GPT-Ada to make progress in M-theory and lattice simulation, with two public preprints.",
+    "url": "https://openai.com/index/gpt-ada-physics/"
    }
   ]
  }
