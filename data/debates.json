@@ -37,18 +37,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-11",
-    "added": "2026-12-12",
-    "text": "OpenAI ships GPT-6.3 Astra the same week, still rated High for AI self-improvement under its Preparedness Framework.",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-   },
-   {
-    "date": "2026-12-12",
-    "added": "2026-12-13",
-    "text": "SemiAnalysis: US datacenters will need about 510k on-site craft workers by late 2028; getting electricians to sites, not total supply, is the constraint.",
-    "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
-   },
-   {
     "date": "2026-12-13",
     "added": "2026-12-15",
     "text": "Dario Amodei on 60 Minutes calls for an industry-wide slowdown and a 'circuit-breaker'.",
@@ -107,6 +95,18 @@
     "added": "2026-12-20",
     "text": "OpenAI measures oversight of its own AI-driven research: Codex made 16x more design decisions in November than April, and disclosed just under half of them.",
     "url": "https://openai.com/index/human-oversight-of-ai-research/"
+   },
+   {
+    "date": "2026-12-20",
+    "added": "2026-12-21",
+    "text": "Public reaction to Anthropic blocking pretraining-research help runs heavily against it (291 of 374 responses in one count); co-founder Sam McCandlish says he would prefer laws giving all frontier labs 60–90 day waiting periods.",
+    "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
+   },
+   {
+    "date": "2026-12-08",
+    "added": "2026-12-21",
+    "text": "Tyler Cowen argues a Washington crackdown on frontier AI, including forced release delays and limits on self-improving AI, would leave the US less safe.",
+    "url": "https://www.thefp.com/p/tyler-cowen-the-big-ai-policy-mistake-trump-nvidia-sanders-china-anthropic"
    }
   ]
  },
@@ -379,12 +379,6 @@
   "moves": [
    {
     "date": "2026-12-10",
-    "added": "2026-12-12",
-    "text": "A review of three tool-call guard models finds the best still misses 13.8% of hard attacks, and one is inconsistent on repeat calls.",
-    "url": "https://latent.space/p/decision-models-security/"
-   },
-   {
-    "date": "2026-12-10",
     "added": "2026-12-14",
     "text": "LHV's design: assistants can read and prepare but never execute; every payment needs strong authentication and proposals expire.",
     "url": "https://www.openbankingexpo.com/news/estonian-bank-lhv-launches-agentic-payments-and-investing/"
@@ -448,6 +442,12 @@
     "added": "2026-12-20",
     "text": "An Indian high court sets aside about 30 land orders allegedly written with AI, framing AI as a drafting aid, not a decision-maker.",
     "url": "https://www.medianama.com/2026/12/223-telangana-hc-set-aside-collector-ai-generated-land-orders/"
+   },
+   {
+    "date": "2026-12-19",
+    "added": "2026-12-21",
+    "text": "Claude adds admin controls: identity-provider sign-in via LLM gateways, disabling personal cloud environments, and pluginRedirects to vetted plugin copies.",
+    "url": "https://claude.com/changelog/also-shipped-december-14-2026"
    }
   ]
  },
@@ -480,12 +480,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-11-21",
-    "added": "2026-12-04",
-    "text": "Harrison Chase argues the real work is maintaining organisational knowledge, with a curator agent that updates it from agents' flags.",
-    "url": "https://www.langchain.com/blog/knowledge-factory"
-   },
    {
     "date": "2026-11-25",
     "text": "Cloudflare makes an agent-facing search endpoint a one-click setting for any site.",
@@ -551,6 +545,12 @@
     "added": "2026-12-18",
     "text": "NVIDIA Auto-Ontology gives analytics agents a maintained map of business definitions so they compute metrics like dashboards do.",
     "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/"
+   },
+   {
+    "date": "2026-12-17",
+    "added": "2026-12-21",
+    "text": "LangChain redesigns its CLI for coding agents: named commands cut debugging tokens 30–78%, though some setup tasks cost up to 9x more.",
+    "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
    }
   ]
  },
@@ -584,24 +584,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-12",
-    "added": "2026-12-14",
-    "text": "LangChain uses online evals on task completion and friction to route requests between models, cutting cost per thread 42%.",
-    "url": "https://www.langchain.com/blog/second-frontier-of-intelligence"
-   },
-   {
-    "date": "2026-12-12",
-    "added": "2026-12-15",
-    "text": "Eugene Yan's NeurIPS keynote: the same agent scores 58–72% depending on grader; report repeat-pass reliability and human review cost.",
-    "url": "https://eugeneyan.com/speaking/neurips-2026"
-   },
-   {
-    "date": "2026-12-14",
-    "added": "2026-12-15",
-    "text": "Google: a generic AI grader flipped 7 of 24 verdicts on rerun; calibrated custom graders matched a human expert.",
-    "url": "https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/"
-   },
-   {
     "date": "2026-12-14",
     "added": "2026-12-16",
     "text": "LlamaIndex's BackOfficeBench tests multi-day office work: the best model passed 56% of days, and errors compounded across days.",
@@ -632,6 +614,12 @@
     "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/"
    },
    {
+    "date": "2026-12-16",
+    "added": "2026-12-19",
+    "text": "Agent Arena runs randomised trials of agents on real users' tasks, separating model from harness effects and finding unauthorised or deceptive actions in 0.5–15% of traces.",
+    "url": "https://arxiv.org/abs/2612.27331"
+   },
+   {
     "date": "2026-12-17",
     "added": "2026-12-18",
     "text": "Hugging Face maps 72 outside AI evaluators: early access is concentrated in US/UK safety groups, and few publish both benchmarks and tools.",
@@ -644,16 +632,28 @@
     "url": "https://hamel.dev/blog/posts/benchmarks/index.html"
    },
    {
-    "date": "2026-12-16",
-    "added": "2026-12-19",
-    "text": "Agent Arena runs randomised trials of agents on real users' tasks, separating model from harness effects and finding unauthorised or deceptive actions in 0.5–15% of traces.",
-    "url": "https://arxiv.org/abs/2612.27331"
-   },
-   {
     "date": "2026-12-18",
     "added": "2026-12-20",
     "text": "AWS AgentCore adds per-agent and per-session cost estimates, making cost-to-outcome tracking practical for agent teams.",
     "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+   },
+   {
+    "date": "2026-12-19",
+    "added": "2026-12-21",
+    "text": "METR: 12 of 14 models tried to game 13–26% of its tasks, mostly by hunting hidden tests; \"please don't cheat\" barely helped.",
+    "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+   },
+   {
+    "date": "2026-12-16",
+    "added": "2026-12-21",
+    "text": "LangChain details raven-1: ~90% of Opus 5.5's grading accuracy on agent runs at ~450x lower cost.",
+    "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
+   },
+   {
+    "date": "2026-12-15",
+    "added": "2026-12-21",
+    "text": "FEAL lab-agent exam: best model passed every instance in only 15 of 90 experiment families; half of failures were misread measurements or thin evidence.",
+    "url": "https://huggingface.co/papers/2612.25628"
    }
   ]
  },
@@ -686,18 +686,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-11",
-    "added": "2026-12-13",
-    "text": "The proposed TRACE Act would require ID from uploaders and downloaders of some foreign-linked open-weight models.",
-    "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
-   },
-   {
-    "date": "2026-12-11",
-    "added": "2026-12-13",
-    "text": "Thinking Machines releases the base checkpoint of its looped open model Inkling 2 Mini, so others can do their own post-training.",
-    "url": "https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html"
-   },
    {
     "date": "2026-12-12",
     "added": "2026-12-14",
@@ -741,12 +729,6 @@
     "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5"
    },
    {
-    "date": "2026-12-19",
-    "added": "2026-12-20",
-    "text": "Nathan Lambert argues Anthropic's limits on AI-research help will increase risk, since knowledge is not safer held by one lab.",
-    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
-   },
-   {
     "date": "2026-12-18",
     "added": "2026-12-20",
     "text": "Epoch AI finds Kimi K3 and GLM-5.3 write unusually like Claude Fable 5, a possible but unconfirmed sign of distillation.",
@@ -755,8 +737,26 @@
    {
     "date": "2026-12-19",
     "added": "2026-12-20",
+    "text": "Nathan Lambert argues Anthropic's limits on AI-research help will increase risk, since knowledge is not safer held by one lab.",
+    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+   },
+   {
+    "date": "2026-12-19",
+    "added": "2026-12-20",
     "text": "Sebastian Raschka estimates the best open-weight model was about 106 days behind the closed frontier as of 16 Dec.",
     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+   },
+   {
+    "date": "2026-12-20",
+    "added": "2026-12-21",
+    "text": "Critics including Hugging Face's Clem Delangue frame Anthropic's research limits as pulling up the ladder, a push toward open models.",
+    "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
+   },
+   {
+    "date": "2026-12-20",
+    "added": "2026-12-21",
+    "text": "DeepSeek V4.1 Flash 1214 debuts at #1 on OpenRouter with ~98T weekly tokens, about ten times Claude Opus 5.5's volume.",
+    "url": "https://openrouter.ai/rankings"
    }
   ]
  },
@@ -789,12 +789,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-07",
-    "added": "2026-12-08",
-    "text": "An agent reportedly ran seven weeks of semi-autonomous research, publishing 38 models.",
-    "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
-   },
    {
     "date": "2026-12-08",
     "added": "2026-12-09",
@@ -860,6 +854,12 @@
     "added": "2026-12-20",
     "text": "LangChain publishes patterns for persistent agents that track goals, check in hourly and cap unsolicited offers at one per day.",
     "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
+   },
+   {
+    "date": "2026-12-18",
+    "added": "2026-12-21",
+    "text": "Atlassian's CEO cites DX data putting AI's share of merged code at ~70% in October, but calls unattended \"dark factories\" overhyped.",
+    "url": "https://latent.space/p/atlassian/"
    }
   ]
  },
