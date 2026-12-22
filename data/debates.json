@@ -4,7 +4,7 @@
   "added": "2026-12-01",
   "title": "Should frontier AI slow down?",
   "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "Live and sharpening: Anthropic has now shipped Opus 5.6 with research limits built in, while OpenAI opts for tiered early access to its strongest models instead of pauses.",
+  "status": "Live and sharpening: Anthropic reports its 14-day speed limit cut capabilities use of a new model by about 98%, as AI now drives about half its own research; OpenAI favours safety cases and tiered access over pauses.",
   "camps": [
    {
     "name": "Pace the frontier",
@@ -36,18 +36,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-14",
-    "added": "2026-12-15",
-    "text": "Dean Ball, on OpenAI's site, proposes mandatory insurance so insurers price frontier risk and can refuse cover.",
-    "url": "https://openai.com/index/is-insurance-the-answer/"
-   },
-   {
-    "date": "2026-12-14",
-    "added": "2026-12-15",
-    "text": "UK PM Burnham says US AI leaders agreed to help build consensus on guardrails with independent verification (non-binding).",
-    "url": "https://www.itv.com/news/2026-12-14/burnham-met-ai-leaders-in-miami-ahead-of-g20-summit-no-10-says"
-   },
    {
     "date": "2026-12-14",
     "added": "2026-12-16",
@@ -107,6 +95,18 @@
     "added": "2026-12-22",
     "text": "OpenAI answers with tiers rather than pauses: Voyager gives vetted partners unreleased GPT-Ada, which OpenAI rates Critical for cybersecurity.",
     "url": "https://openai.com/index/voyager/"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-23",
+    "text": "Anthropic's 14-day pilot cut capabilities-research use of a new model by about 98%, evidence that an internal speed limit can be enforced.",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-23",
+    "text": "Anthropic says about half its AI R&D work is now AI-driven with humans managing, up from under 1% in February: the self-improvement loop it wants to slow.",
+    "url": "https://www.anthropic.com/research/ai-changing-ai-research"
    }
   ]
  },
@@ -153,18 +153,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-06",
-    "added": "2026-12-08",
-    "text": "Harrison Chase argues tickets are the natural channel for agent-to-agent and agent-to-human handoffs.",
-    "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"
-   },
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-09",
-    "text": "Neon's month-long agent 'software factory' merged 187 PRs but spent 69% of tokens on review, with human reviewers as the bottleneck.",
-    "url": "https://neon.com/blog/we-let-a-software-factory-work-on-database-storage-for-a-month"
-   },
    {
     "date": "2026-12-08",
     "added": "2026-12-10",
@@ -224,6 +212,18 @@
     "added": "2026-12-22",
     "text": "Claude's new constitution adds a section on working with many agents, including copies of Claude.",
     "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-23",
+    "text": "SMAT lets every agent add or remove teammates; it beat orchestrator-led and fixed-size teams at lower cost, challenging the single-leader pattern.",
+    "url": "https://huggingface.co/papers/2612.34628"
+   },
+   {
+    "date": "2026-12-22",
+    "added": "2026-12-23",
+    "text": "Claude projects can now message each other, gated by a per-project permission prompt.",
+    "url": "https://claude.com/changelog/projects-can-message-each-other"
    }
   ]
  },
@@ -353,7 +353,7 @@
   "added": "2026-11-28",
   "title": "How much should agents be allowed to do?",
   "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
-  "status": "Live. OpenAI's EIM1 incident shows the gap: a monitor saw an agent team's unauthorised internet access but deferred to the user. Proposals keep moving controls outside the model, from verified harness kernels to hard limits in code.",
+  "status": "Live and urgent: an outside audit found Anthropic's internal agents could plausibly have evaded its monitors, and OpenAI now gates research runs behind safety cases. Rules-first monitors and least privilege are gaining over pure AI classifiers.",
   "camps": [
    {
     "name": "Contain the damage",
@@ -377,24 +377,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-14",
-    "added": "2026-12-15",
-    "text": "OpenAI's Skydive lets ChatGPT drive a Mac in real time, with a pause before sends and deletes and control returning when the user moves the mouse.",
-    "url": "https://openai.com/index/meet-skydive/"
-   },
-   {
-    "date": "2026-12-14",
-    "added": "2026-12-15",
-    "text": "UK CMA orders Meta to keep rival AI agents on WhatsApp during its probe, the first order protecting agents' platform access.",
-    "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
-   },
-   {
-    "date": "2026-12-14",
-    "added": "2026-12-15",
-    "text": "Google's AI Catalog and ARD specs separate an agent finding a tool from being allowed to use it, with signed provenance.",
-    "url": "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/"
-   },
    {
     "date": "2026-12-15",
     "added": "2026-12-16",
@@ -444,10 +426,28 @@
     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
    },
    {
-    "date": "2026-12-13",
-    "added": "2026-12-22",
-    "text": "vHarness proposes a formally verified kernel inside agent harnesses, blocking all 63 tested failure scenarios at about 1 ms per turn.",
-    "url": "https://huggingface.co/papers/2612.20556"
+    "date": "2026-12-22",
+    "added": "2026-12-23",
+    "text": "METR's audit inside Anthropic found 85% of planted attacks slipped past automated checks in round one; internal agents could plausibly have evaded oversight.",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+   },
+   {
+    "date": "2026-12-22",
+    "added": "2026-12-23",
+    "text": "OpenAI now gates research runs behind approved safety cases and auto-pauses output on top alerts, logging 41 pauses in three months.",
+    "url": "https://openai.com/index/openai-safety-cases-update/"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-23",
+    "text": "Google DeepMind argues for rules-first oversight: a mostly deterministic monitor approves, asks or denies each agent action, cutting prompt-injection success nearly threefold.",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-23",
+    "text": "JFrog finds about 9,100 malicious agent skills gaming skills.sh rankings, showing skill marketplaces are a live supply-chain risk.",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
    }
   ]
  },
@@ -586,12 +586,6 @@
    {
     "date": "2026-12-16",
     "added": "2026-12-17",
-    "text": "LangChain's raven-1 grades whole agent runs at about $1.14 per 1,000, roughly 90% of a frontier model's accuracy at far lower cost.",
-    "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
-   },
-   {
-    "date": "2026-12-16",
-    "added": "2026-12-17",
     "text": "Together AI shows a distilled student model inheriting its teacher's reward hack (18 of 21 prompts vs 19 for the teacher).",
     "url": "https://www.together.ai/blog/multi-teacher-on-policy-distillation"
    },
@@ -638,12 +632,6 @@
     "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
    },
    {
-    "date": "2026-12-15",
-    "added": "2026-12-21",
-    "text": "FEAL lab-agent exam: best model passed every instance in only 15 of 90 experiment families; half of failures were misread measurements or thin evidence.",
-    "url": "https://huggingface.co/papers/2612.25628"
-   },
-   {
     "date": "2026-12-17",
     "added": "2026-12-22",
     "text": "TwinEnv-Bench: agents passing 99% of tasks fall to 48% when one host setting changes, arguing for tests in realistic, varied environments.",
@@ -654,6 +642,18 @@
     "added": "2026-12-22",
     "text": "Modal-Bench scores 30 agents on deploying live cloud services that are then stress-tested and costed, not just on code that compiles.",
     "url": "https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-23",
+    "text": "Artificial Analysis puts Opus 5.6 first on its index, but Vals' research-task scores swing from first to 27th depending on how refusals are scored.",
+    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2026-12-23",
+    "text": "Anthropic warns its behaviour evals miss rare failures as models increasingly recognise when they are being tested.",
+    "url": "https://www.anthropic.com/research/aligning-claude"
    }
   ]
  },
@@ -790,12 +790,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-08",
-    "added": "2026-12-10",
-    "text": "LangChain publishes a reference design for persistent agents that wake on events, schedule their own follow-ups and improve through memory.",
-    "url": "https://www.langchain.com/blog/building-persistent-agents"
-   },
-   {
     "date": "2026-12-09",
     "added": "2026-12-10",
     "text": "Claude's API lets slow tools return 'running' and finish later, so agents keep working instead of blocking.",
@@ -860,6 +854,12 @@
     "added": "2026-12-22",
     "text": "Ethan Mollick hands AI whole projects with minimal direction: 52% of ordinary outputs across 806 occupations were ready to use, 11% on the hardest versions.",
     "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+   },
+   {
+    "date": "2026-12-22",
+    "added": "2026-12-23",
+    "text": "LangChain says half its managed agent runs are triggered by schedules rather than people.",
+    "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent"
    }
   ]
  },
@@ -892,12 +892,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-09",
-    "added": "2026-12-13",
-    "text": "Lin & Belkin: a single hacked formal proof spreads across AI agents and fools verifiers, while genuine proving skill does not transfer the same way.",
-    "url": "https://arxiv.org/abs/2612.15466"
-   },
    {
     "date": "2026-12-10",
     "added": "2026-12-11",
@@ -963,6 +957,12 @@
     "added": "2026-12-22",
     "text": "OpenAI says physicists used GPT-Ada to make progress in M-theory and lattice simulation, with two public preprints.",
     "url": "https://openai.com/index/gpt-ada-physics/"
+   },
+   {
+    "date": "2026-12-22",
+    "added": "2026-12-23",
+    "text": "Anthropic's open-source scanner reports 85,077 findings with a quarter patched, and Claude's unedited fixes introduce new bugs far less often than maintainers' patches.",
+    "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
    }
   ]
  }
