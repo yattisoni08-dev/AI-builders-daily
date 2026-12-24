@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-23T05:26:47+05:30",
+ "updated": "2026-12-24T05:32:01+05:30",
  "editions": [
+  {
+   "date": "2026-12-24",
+   "number": 27,
+   "headline": "Cloudflare says AI-run cyberattacks sent emergency calls up 3,000%",
+   "count": 15
+  },
   {
    "date": "2026-12-23",
    "number": 26,
