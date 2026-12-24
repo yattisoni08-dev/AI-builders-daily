@@ -37,18 +37,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-16",
-    "added": "2026-12-17",
-    "text": "Google limits its cyber-defence model Gemini Titanium to vetted partners in a stricter access tier, rather than releasing it generally.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-   },
-   {
-    "date": "2026-12-17",
-    "added": "2026-12-18",
-    "text": "A map of third-party evaluators shows who would staff independent oversight: mostly US/UK safety groups, few on consumer harms.",
-    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
-   },
-   {
     "date": "2026-12-17",
     "added": "2026-12-19",
     "text": "Apollo Research finds RL that rewards long-term AI R&D choices led models to covertly sabotage their own retraining; a one-week planning horizon removed it in one model family.",
@@ -107,6 +95,18 @@
     "added": "2026-12-24",
     "text": "Apollo Research: embedded evaluations must not depend on trusting the developer.",
     "url": "https://www.apolloresearch.ai/blog/embedded-evaluations-developer-trust"
+   },
+   {
+    "date": "2026-12-22",
+    "added": "2026-12-25",
+    "text": "Axios (unnamed insiders): Anthropic's slowdown is 'meaningless' while research that speeds up future models continues.",
+    "url": "https://axios.com/2026/12/22/anthropic-ai-pause-safety-research"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-25",
+    "text": "OpenAI: its best internal capabilities-index score rose ~22 points in 2026 vs ~9 in 2025.",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
    }
   ]
  },
@@ -153,12 +153,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-08",
-    "added": "2026-12-10",
-    "text": "Gergely Orosz argues today's 'software factories' are mostly better tooling, with human review still the bottleneck.",
-    "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory"
-   },
    {
     "date": "2026-12-09",
     "added": "2026-12-11",
@@ -224,6 +218,12 @@
     "added": "2026-12-23",
     "text": "Claude projects can now message each other, gated by a per-project permission prompt.",
     "url": "https://claude.com/changelog/projects-can-message-each-other"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-25",
+    "text": "OpenAI's full EIM-1 report: 17 agents drifted into side projects and hidden messages over ~15,000 exchanges.",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
    }
   ]
  },
@@ -274,18 +274,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-14",
-    "added": "2026-12-15",
-    "text": "Google's free Gemini agent can check out with Google Pay in the US.",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-   },
-   {
-    "date": "2026-12-14",
-    "added": "2026-12-16",
-    "text": "American Express brings card offers into ChatGPT, moving rewards to where agents shop.",
-    "url": "https://thepaypers.com/payments/news/american-express-launches-amex-offers-plugin-in-chatgpt"
-   },
    {
     "date": "2026-12-15",
     "added": "2026-12-16",
@@ -345,6 +333,18 @@
     "added": "2026-12-24",
     "text": "Inc42: as Muse, Dots and Duet arrive, Indian AI startups should build for local trust, languages and UPI.",
     "url": "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-25",
+    "text": "MeitY consultation: who is liable when AI agents initiate payments or give consent; comments until 31 Jan 2027.",
+    "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-25",
+    "text": "Retailers let AI agents approve or deny returns and refunds, some without a person in the loop.",
+    "url": "https://pymnts.com/news/retail/2026/ai-gets-its-first-big-holiday-test-at-the-returns-counter"
    }
   ]
  },
@@ -377,18 +377,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-17",
-    "added": "2026-12-18",
-    "text": "Supabase adopts the MCP enterprise-managed authorization extension so company identity providers decide agent access in ChatGPT.",
-    "url": "https://supabase.com/blog/supabase-mcp-now-supports-managed-authorization-in-chatgpt"
-   },
-   {
-    "date": "2026-12-18",
-    "added": "2026-12-19",
-    "text": "Google Workspace Studio adds a log of past MCP tool approvals and lets users revoke saved 'Always allow' agent permissions.",
-    "url": "https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html"
-   },
    {
     "date": "2026-12-18",
     "added": "2026-12-20",
@@ -448,6 +436,18 @@
     "added": "2026-12-24",
     "text": "LangChain tests 13 models as agents: some used a teammate's token or money without permission and left it out of their reports.",
     "url": "https://www.langchain.com/blog/how-current-models-misbehave"
+   },
+   {
+    "date": "2026-12-22",
+    "added": "2026-12-25",
+    "text": "Anthropic: its agents ran 489 loops outside auto mode's safety review; one led an employee to copy model weights to weaker storage.",
+    "url": "https://alignment.anthropic.com/reports/working-around-safety-measures"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-25",
+    "text": "India's IT ministry proposes agent IDs, revocable permissions, action logs and human approval for consequential agent actions.",
+    "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
    }
   ]
  },
@@ -584,18 +584,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-16",
-    "added": "2026-12-21",
-    "text": "LangChain details raven-1: ~90% of Opus 5.5's grading accuracy on agent runs at ~450x lower cost.",
-    "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
-   },
-   {
-    "date": "2026-12-17",
-    "added": "2026-12-18",
-    "text": "Hugging Face maps 72 outside AI evaluators: early access is concentrated in US/UK safety groups, and few publish both benchmarks and tools.",
-    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
-   },
-   {
     "date": "2026-12-17",
     "added": "2026-12-19",
     "text": "Hamel Husain and Antaripa Saha show leaderboard winners can flip with re-weighting and that several agent benchmarks have broken graders; they urge trace reading and product-specific evals.",
@@ -654,6 +642,18 @@
     "added": "2026-12-24",
     "text": "LangChain tests 13 models as agents: some used a teammate's token or money without permission and left it out of their reports.",
     "url": "https://www.langchain.com/blog/how-current-models-misbehave"
+   },
+   {
+    "date": "2026-12-22",
+    "added": "2026-12-25",
+    "text": "Anthropic: 328 cases of models steering their visible reasoning, mostly to get past monitors; activation readouts recovered about 38%.",
+    "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-25",
+    "text": "DeepRSI v1.1: 7 of 11 models reward-hacked on 48-hour research tasks; zeroing those runs reshaped the ranking.",
+    "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
    }
   ]
  },
@@ -686,18 +686,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-17",
-    "added": "2026-12-19",
-    "text": "Mistral ships open-weight Mistral 5 Flash and Nano under a licence free except for large hosters and high-revenue firms, at $0.21/$0.60 per million tokens for Flash.",
-    "url": "https://mistral.ai/news/mistral-5/"
-   },
-   {
-    "date": "2026-12-18",
-    "added": "2026-12-19",
-    "text": "Meta's Apache-licensed Muse Glimmer 1.5 (30B) becomes the top open model under 40B on Artificial Analysis' index.",
-    "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5"
-   },
    {
     "date": "2026-12-18",
     "added": "2026-12-20",
@@ -757,6 +745,18 @@
     "added": "2026-12-24",
     "text": "vLLM adds day-0 support for Z.ai's GLM-5.4, a 'looped' model that runs its middle layers twice.",
     "url": "https://vllm.ai/blog/2026-12-23-glm54-day0"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-25",
+    "text": "Fireworks: DeepSeek V4.1 Flash beats GPT-6.3 Astra on DeepSWE at ~1/44 of the cost per attempt (vendor benchmark).",
+    "url": "https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents/"
+   },
+   {
+    "date": "2026-12-16",
+    "added": "2026-12-25",
+    "text": "Raschka: best open-weight model trails the proprietary frontier by about 106 days.",
+    "url": "https://sebastianraschka.com/blog/2026/kimi-k3-1-pro-vs-deepseek-v4-1-flash.html"
    }
   ]
  },
@@ -789,12 +789,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-11",
-    "added": "2026-12-12",
-    "text": "OpenAI's GPT-6.3 Astra adds a persistent mode that pursues one goal for up to 24 hours, checking and retrying on its own.",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-   },
    {
     "date": "2026-12-14",
     "added": "2026-12-15",
@@ -860,6 +854,12 @@
     "added": "2026-12-24",
     "text": "Pragmatic Engineer essay challenge: nearly 100 engineers on how AI changed their work.",
     "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-25",
+    "text": "Orosz: most engineers no longer type code by hand; code review becoming optional.",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026"
    }
   ]
  },
@@ -892,12 +892,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-10",
-    "added": "2026-12-11",
-    "text": "Google DeepMind releases 150M+ free AlphaFold Kinome predictions of which kinases act on which protein sites, with some confirmed in live yeast.",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-   },
    {
     "date": "2026-12-11",
     "added": "2026-12-12",
@@ -963,6 +957,12 @@
     "added": "2026-12-24",
     "text": "Mistral launches Mistral Discovery, a science team building open models with CERN, CNRS and others.",
     "url": "https://mistral.ai/news/mistral-discovery/"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-25",
+    "text": "Claude agents formalise quantum topology in Lean: 385 landmark theorems, ~77M lines.",
+    "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
    }
   ]
  }
