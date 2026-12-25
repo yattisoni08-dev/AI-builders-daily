@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-26",
+ "number": 29,
+ "window": "Covers 23–26 Dec 2026; people's blogs: last 14 days",
+ "briefing": {
+  "headline": "Google offers vetted security teams a cheaper AI bug fixer",
+  "paras": [
+   {
+    "k": "Security AI, vetted users only.",
+    "t": "Google released a version of its fast Gemini Helium model for security teams, but only for approved customers in its Fairwind Program. Google says it fixes software security holes about as well as its pricier model at roughly half the cost. It follows Google's Gemini Titanium (17 Dec) and OpenAI's GPT-6.2 Cyber (22 Dec), both also limited to vetted defenders. The strongest security tools now go to checked customers first, so smaller firms may wait longer for them."
+   },
+   {
+    "k": "AI-built attacks reach the office.",
+    "t": "PaperCut, whose software runs office printers, warned that attackers are breaking into its servers using step-by-step attacks put together with AI. Fixes are due 28 Dec, and the oldest versions cannot be fixed at all. It follows Microsoft's report of criminals running AI hacking tools against 25 bank websites for about $30 (25 Dec), and after Cloudflare said calls to its attack team were up 3,000% (24 Dec). Any business with everyday software open to the internet is now a cheap target."
+   },
+   {
+    "k": "Fewer jobs, not more layoffs.",
+    "t": "Economist Gad Levanon argues that AI is already costing office jobs, mostly because firms stop hiring beginners rather than firing staff. He says finance, insurance and similar fields produce about 17% more than in late 2022 with slightly fewer hours of work. It fits the picture from the Pragmatic Engineer's year review, which said most engineers no longer type code by hand (25 Dec). If he is right, the hit lands on graduates looking for a first job, and it will not show up in layoff headlines."
+   },
+   {
+    "k": "Shoppers let AI walk away.",
+    "t": "Two surveys from PYMNTS, a payments research firm, show how AI shopping assistants could change stores. About 121 million Americans say they would let an AI assistant switch shops, or skip a purchase, if their preferred pay-later option was missing. Merchants welcome AI shoppers but want to keep control of prices and fraud losses. Earlier, Adyen said AI shoppers made up under 0.5% of its Black Friday sales (24 Dec), so this is still early, but stores whose payment options AI cannot see may lose sales."
+   },
+   {
+    "k": "Free AI keeps catching up.",
+    "t": "Tencent and InclusionAI, two Chinese tech firms, released AI models anyone can download and run, and one scored well above other free models on a leading ranking. Sebastian Raschka, an AI researcher, ran three such models on one desktop computer, each able to read several long books' worth of text at once. He had put the gap between free and top paid models at about 106 days (25 Dec). Free models let firms keep sensitive data in-house, while Simon Willison notes that some paid models now limit what you may build with them."
+   },
+   {
+    "k": "AI checks AI's code.",
+    "t": "Greptile, which makes an AI that reviews code, says customers let its bot approve and merge changes before the company even offered that. GitHub's Copilot coding assistant can now run jobs on a timer and be started from another device. This continues the shift the Pragmatic Engineer described, with engineers directing AI rather than typing code (25 Dec). When software is written and checked by machines, people need to know how often the checker misses real problems."
+   }
+  ],
+  "top": [
+   "google-helium-for-cyber",
+   "papercut-ai-generated-attacks",
+   "levanon-ai-jobs-underestimated"
+  ]
+ },
+ "items": [
+  {
+   "id": "google-helium-for-cyber",
+   "title": "Google opens Gemini Helium for cyber to approved Fairwind defenders, matching Gemini 4 Neon on patching at about half the cost",
+   "source": "Google / The Keyword",
+   "date": "2026-12-23",
+   "cat": "labs",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "summary": "Google updated its Gemini Helium launch post on 23 Dec to add Helium for cyber, a version tuned for authorised defensive security work and for running many security subagents in parallel. It scores 70.5% on CWE-bench v2, which measures writing patches for vulnerabilities, against 70.7% for the pricier Gemini 4 Neon, and 47.2% recall on the WebExploitBench v1.2 web-pentesting test. Access is API-only for approved Fairwind Program accounts via Google Cloud account teams, with CodeMender and Wiz Red Agent access listed as coming soon.",
+   "why": "Security tooling is becoming a tiered market: cheap, fast models for high-volume scanning and patching, but only for vetted customers. Builders of security products should expect vetting, account reviews and logging requirements before they can use the strongest cyber models.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "papercut-ai-generated-attacks",
+   "title": "PaperCut warns attackers are chaining unpatched print-server flaws with AI-generated multi-step attacks",
+   "source": "The Hacker News",
+   "date": "2026-12-24",
+   "cat": "builders",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "summary": "Print-management vendor PaperCut says attackers are exploiting several unpatched zero-day flaws in internet-facing PaperCut NG/MF servers using AI-generated, multi-step attack chains. According to the report, Anthropic's security research team spotted the activity and used Claude to find and reproduce the exploits; no CVE numbers, attacker names or victim counts have been released. Fixes (26.0.8 and 25.0.15) are scheduled for 28 Dec, and version 24 and older cannot be patched, so the advice is to take servers off the public internet.",
+   "why": "Boring office software exposed to the internet is now a target for automated, AI-assembled attack chains, not just for skilled humans. Anyone running self-hosted tools should shrink what is reachable from the internet and plan for patch windows measured in days, not weeks.",
+   "debates": []
+  },
+  {
+   "id": "levanon-ai-jobs-underestimated",
+   "title": "Economist Gad Levanon: AI is already costing millions of office jobs, mostly by suppressing hiring",
+   "source": "Fortune (via Yahoo Finance) / Gad Levanon",
+   "date": "2026-12-24",
+   "cat": "people",
+   "url": "https://finance.yahoo.com/technology/ai/articles/gad-levanon-economists-were-ai-173000499.html",
+   "summary": "Labour economist Gad Levanon argues economists were late to see AI's effect on jobs and still underestimate it, because the impact shows up as fewer hires for entry-level office work rather than layoffs. He says output in finance, insurance, information and professional services is about 17% above end-2022 levels with slightly fewer hours worked, and productivity there has grown about 4.6% a year since 2022 versus 1.7% in 2012–2019. He estimates employment in those sectors is 1.5 to 2.6 million below trend and puts AI's four-year toll nearer 4 million jobs than 400,000, with sharper cuts likely in the next recession.",
+   "why": "If AI's job effect arrives as missing entry-level roles, it will not show up in layoff headlines, and junior pipelines will thin quietly. Teams that rely on AI for junior work should think about how they will train the next generation of senior people.",
+   "debates": []
+  },
+  {
+   "id": "pymnts-bnpl-ai-shopping-agents",
+   "title": "PYMNTS and PayPal survey: 121 million US consumers would have an AI shopping agent switch stores or skip a purchase over buy-now-pay-later",
+   "source": "PYMNTS Intelligence",
+   "date": "2026-12-24",
+   "cat": "payments",
+   "url": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/",
+   "summary": "A PYMNTS Intelligence and PayPal survey of 2,634 US consumers found 31% would have an AI shopping assistant find another merchant offering their preferred buy-now-pay-later option, and 17% would skip the purchase, together about 121 million people. Among recent BNPL users the figure rises to 63%. The report concludes merchants need to expose their payment options to AI agents in machine-readable form, not just show them on the checkout page.",
+   "why": "When an agent shops, payment methods become search filters: a store whose instalment options an agent cannot see may simply be skipped. Payment providers and merchants should publish their payment options in formats agents can read.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "pymnts-merchants-agent-control",
+   "title": "PYMNTS: merchants welcome AI agents but insist on keeping control of pricing, fraud and the customer",
+   "source": "PYMNTS",
+   "date": "2026-12-24",
+   "cat": "payments",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/",
+   "summary": "Drawing on PYMNTS' 2026 Global Digital Shopping Index deep dive on agentic commerce, 57% of merchants see promise in agents personalising loyalty offers and 57% welcome agents ordering under rules the consumer sets; only 14–15% see agents as a threat. But 46% insist on controlling pricing, 42% treat fraud, disputes and liability as non-negotiable, and 41% want to stop agents steering customers to competitors. Merchants slightly prefer agent features built into their existing commerce and payments providers (41%) over their banks (38%).",
+   "why": "Merchants are open to agent shoppers but want rules on who sets prices and who carries fraud losses. Payment platforms that bundle agent acceptance with merchant controls are better placed than standalone agent tools.",
+   "debates": [
+    "agent-payments",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "tencent-hy4-1-flash",
+   "title": "Tencent releases Hy4.1 flash as open weights: a 220B mixture-of-experts model with about 12B active parameters and a 1M-token context",
+   "source": "Tencent Hunyuan / Hugging Face",
+   "date": "2026-12-24",
+   "cat": "labs",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "summary": "Tencent published Hy4.1 flash and an INT4 version on Hugging Face under its own Tencent Hy licence, at the same price as Hy4 flash. The model has 220B total parameters (63.5B of them n-gram 'Engram' embeddings), activates about 12B per token, supports a 1M-token context and images, and ships a small drafter model for faster generation. Tencent says it is much better than Hy4 flash at building web front-ends, slides, documents and spreadsheets, and its OSWorld 2.1 computer-use score rose 6.8 points to 74.9%, though the base model trails Hy4's base on several knowledge tests.",
+   "why": "Another capable open model aimed at agent work, including operating computers, is now free to download and run privately. It adds pressure on paid models for office-automation tasks.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "aa-ling-3-3-flash",
+   "title": "Artificial Analysis: InclusionAI's open Ling 3.3 Flash scores 41 on its index, well above the open-model median",
+   "source": "Artificial Analysis",
+   "date": "2026-12-25",
+   "cat": "research",
+   "url": "https://artificialanalysis.ai/models/ling-3-3-flash",
+   "summary": "Artificial Analysis added InclusionAI's Ling 3.3 Flash, an MIT-licensed open mixture-of-experts reasoning model with 560B total and 25B active parameters and a 1M-token context, on 25 Dec. It scored 41 on the firm's Intelligence Index, against a median of 30 for large open models, with 61.1% on Terminal-Bench 4.1 and 78.7% on AutomationBench-AA. It is wordy, using about 195,000 output tokens per task versus a median of 134,000, and no public price or speed was listed.",
+   "why": "Strong open models now arrive from more Chinese labs than DeepSeek, Qwen and Kimi. Their heavy output can eat into their cost advantage, so compare cost per finished task, not price per token.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "raschka-three-local-llms",
+   "title": "Sebastian Raschka runs three open models with 1M-token context on one desktop box: Nemotron Cascade, Qwen4 and Muse Glimmer 1.5",
+   "source": "Sebastian Raschka",
+   "date": "2026-12-24",
+   "cat": "research",
+   "url": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html",
+   "summary": "Raschka ran three open models with 1,048,576-token context windows, compressed to 4-bit, in llama.cpp on an NVIDIA DGX Spark. At full context they used 32.8, 49.1 and 34.5 GiB of extra memory and generated 26.3, 17.4 and 8.1 tokens a second respectively. He reports Muse Glimmer 1.5 beat Claude Fable 5 on 5 of 7 benchmarks, though with different agent setups, while Fable 5 kept a 7-point lead on Terminal-Bench 4.1.",
+   "why": "Million-token, near-frontier models now run on a single desktop machine, making private, offline AI practical for sensitive codebases and documents. Speed, not memory, is the remaining limit for the largest of them.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "looped-weight-space-programming",
+   "title": "Looped Weight-Space Programming: a model writes a transformer's weights by hand, and it solves mazes that trained versions cannot",
+   "source": "Elsayed, Heakl, Shaker, F. Khan, S. Khan (arXiv)",
+   "date": "2026-12-24",
+   "cat": "research",
+   "url": "https://arxiv.org/abs/2612.41432",
+   "summary": "The authors have a large language model write one step of an algorithm directly into the weights of a small transformer block, which is then run in a loop as many times as the input needs. On Maze-Hard, the roughly 20,000-weight hand-written network solves 100% of test mazes while the same architecture trained by gradient descent solves 0%, and it generalises to mazes up to 100,000 by 100,000. It also reaches 100% on eight other algorithmic tasks at about $1–$37 of model usage each; code and weights are released.",
+   "why": "It hints at a different way to build reliable components: have AI write exact, checkable programs inside networks instead of hoping training finds them. It was the second most up-voted paper on Hugging Face's daily list.",
+   "debates": []
+  },
+  {
+   "id": "llava-onevision-2-5",
+   "title": "LLaVA-OneVision-2.5: open 4B and 9B models watch live video at up to 30 frames a second",
+   "source": "LLaVA-OneVision team (arXiv)",
+   "date": "2026-12-23",
+   "cat": "research",
+   "url": "https://arxiv.org/abs/2612.38897",
+   "summary": "A 33-author team released LLaVA-OneVision-2.5, 4B and 9B multimodal models that use one set of weights for both recorded and live video, streaming at up to 30 frames per second using the video codec's own structure to cut the number of image pieces processed. The 9B model beats Qwen3.5-9B on 22 of 23 offline video tests, often with 2.3 to 24 times fewer visual tokens, and cuts peak frame delay from 25.2 seconds to 187 milliseconds. It was the top paper on Hugging Face's 24 Dec daily list; code, data and weights are being released.",
+   "why": "Small open models that follow live video in real time make on-device assistants for cameras, screens and AR glasses more feasible. Builders can test video agents without sending footage to a cloud model.",
+   "debates": []
+  },
+  {
+   "id": "latent-space-greptile-code-review",
+   "title": "Latent Space: Greptile's CEO on the death of human code review",
+   "source": "Latent Space / swyx",
+   "date": "2026-12-24",
+   "cat": "people",
+   "url": "https://latent.space/p/greptile/",
+   "summary": "In an 85-minute podcast, Greptile CEO Daksh Gupta says customers were letting its review bot merge pull requests even before the company offered auto-merge, and that customers wiring the reviewer to their coding agents led to a product that loops the two together. He argues AI reviewers should be judged on precision, recall and independence from the code-writing model. Greptile says its cheapest review tier catches 69.8% of severe bugs on its own test, a self-reported figure.",
+   "why": "As agents write most code, review is the new bottleneck, and teams are handing it to other AIs. Measure a reviewer's missed bugs and false alarms on your own code before trusting it with merges.",
+   "debates": [
+    "evals",
+    "multi-agent"
+   ]
+  },
+  {
+   "id": "copilot-jetbrains-cron-automations",
+   "title": "GitHub Copilot for JetBrains adds scheduled automations, remote sessions and generally available assisted approvals",
+   "source": "GitHub Changelog",
+   "date": "2026-12-24",
+   "cat": "builders",
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "summary": "Copilot in JetBrains IDEs now lets automations run on a schedule (a cron trigger, in preview) and lets users stop an active run. New remote sessions let chats start in connected remote environments and let other Copilot clients start sessions on your machine, a setting that is on by default. Assisted approvals for agent sessions are now generally available, an 'Autopilot' option appears in the agent picker, and agent requests for user input over MCP now appear as forms in chat.",
+   "why": "Coding agents in mainstream IDEs can now run on a timer and be started from other devices, which moves them toward always-on background workers. Admins should check the default-on remote session setting against their security policies.",
+   "debates": [
+    "tasks-to-goals",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "willison-claude-5-6-ladder",
+   "title": "Simon Willison on Claude 5.6: strong new models, 'provided Anthropic will let them work for you'",
+   "source": "Simon Willison",
+   "date": "2026-12-21",
+   "cat": "people",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "summary": "Willison reviews Sonnet 5.6 and Opus 5.6, released at their predecessors' prices with doubled usage limits for subscribers over the holidays, and notes Sonnet 5.6 is now Claude's free tier, which he thinks makes it the strongest free model. His headline concern is Anthropic's new ban on using its models for pretraining research, starting with the next Opus, which he describes as 'pulling up the ladder'. He notes a reported 'MIT + NO CLAUDE' licence appearing in about 11,000 code repositories as a developer backlash.",
+   "why": "Usage restrictions are now part of choosing a model: what you are allowed to build with it matters as much as how good it is. Builders doing any model-training research should read the terms before standardising on one provider.",
+   "debates": [
+    "pace-frontier"
+   ]
+  }
+ ]
+}
