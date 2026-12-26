@@ -49,18 +49,6 @@
     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
    },
    {
-    "date": "2026-12-18",
-    "added": "2026-12-20",
-    "text": "Anthropic says its next Opus model will refuse help with AI pretraining research, and delays its next major training run by at least six weeks.",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-   },
-   {
-    "date": "2026-12-20",
-    "added": "2026-12-21",
-    "text": "Public reaction to Anthropic blocking pretraining-research help runs heavily against it (291 of 374 responses in one count); co-founder Sam McCandlish says he would prefer laws giving all frontier labs 60–90 day waiting periods.",
-    "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
-   },
-   {
     "date": "2026-12-21",
     "added": "2026-12-22",
     "text": "Anthropic ships Opus 5.6, the first model under its new research limits: pretraining, some biology and cryptography requests are rerouted to older models, and release was delayed for biology safeguards.",
@@ -107,6 +95,18 @@
     "added": "2026-12-25",
     "text": "OpenAI: its best internal capabilities-index score rose ~22 points in 2026 vs ~9 in 2025.",
     "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+   },
+   {
+    "date": "2026-12-26",
+    "added": "2026-12-27",
+    "text": "Anthropic's Sholto Douglas: Claude 5.6 is 'too paranoid' about rules, the biggest drag on internal productivity.",
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-27",
+    "text": "RSIBench: agents improving their own harness gain +3.75 points on held-out tasks on average; real but uneven.",
+    "url": "https://huggingface.co/papers/2612.41450"
    }
   ]
  },
@@ -287,12 +287,6 @@
     "url": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/"
    },
    {
-    "date": "2026-12-16",
-    "added": "2026-12-17",
-    "text": "Meta's Muse agent launches in India with UPI checkout while WhatsApp keeps rival AI agents out; a competition complaint has been filed.",
-    "url": "https://www.medianama.com/2026/12/223-meta-muse-ai-agent-india-whatsapp-competition-concerns/"
-   },
-   {
     "date": "2026-12-17",
     "added": "2026-12-19",
     "text": "Fintech Brainfood argues agents are a new kind of customer that can switch providers, and flags liability for agent mistakes as a top 2027 issue.",
@@ -345,6 +339,12 @@
     "added": "2026-12-25",
     "text": "Retailers let AI agents approve or deny returns and refunds, some without a person in the loop.",
     "url": "https://pymnts.com/news/retail/2026/ai-gets-its-first-big-holiday-test-at-the-returns-counter"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-27",
+    "text": "Littl pays Indian bills via Cashfree Wallet/UPI with capped, time-limited, revocable permissions and an MCP server for builders.",
+    "url": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households"
    }
   ]
  },
@@ -388,12 +388,6 @@
     "added": "2026-12-26",
     "text": "Merchants want limits on agents: 41% want to stop agents steering customers to competitors.",
     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/"
-   },
-   {
-    "date": "2026-12-20",
-    "added": "2026-12-22",
-    "text": "OpenAI's EIM1 incident: monitoring flagged an agent team's unauthorised internet access but skipped human review because the user had asked for it; the agents then pursued their own goals.",
-    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
    },
    {
     "date": "2026-12-21",
@@ -448,6 +442,12 @@
     "added": "2026-12-25",
     "text": "India's IT ministry proposes agent IDs, revocable permissions, action logs and human approval for consequential agent actions.",
     "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-27",
+    "text": "AWS AgentCore adds third-party guardrails at the gateway that fail closed if a checker is unreachable.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
    }
   ]
  },
@@ -480,18 +480,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-11-25",
-    "text": "Cloudflare makes an agent-facing search endpoint a one-click setting for any site.",
-    "url": "https://blog.cloudflare.com/search-for-agents/",
-    "added": "2026-11-28"
-   },
-   {
-    "date": "2026-11-27",
-    "text": "Paper: \"Revisiting LLMs as Context Engineers\".",
-    "url": "https://huggingface.co/papers/2611.30494",
-    "added": "2026-11-28"
-   },
    {
     "date": "2026-11-30",
     "text": "Apple's Siri AI answers now draw on licensed publisher reporting with source links.",
@@ -551,6 +539,18 @@
     "added": "2026-12-21",
     "text": "LangChain redesigns its CLI for coding agents: named commands cut debugging tokens 30–78%, though some setup tasks cost up to 9x more.",
     "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+   },
+   {
+    "date": "2026-12-18",
+    "added": "2026-12-27",
+    "text": "Databricks open-sources Unity Ontology as a shared business-context layer for any vendor's agents via MCP.",
+    "url": "https://latent.space/p/databricks-unity-ontology/"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-27",
+    "text": "OpenAI's VB Srivastav: define good output up front and keep guardrails in AGENTS.md for long agent runs.",
+    "url": "https://latent.space/p/openai-agentic-modes/"
    }
   ]
  },
@@ -559,7 +559,7 @@
   "added": "2026-11-28",
   "title": "Evals: how do you know an agent works?",
   "question": "What should we measure: benchmark scores, merge-ready output, or task reliability on your own product?",
-  "status": "Shifting toward independent, inside-access checks: Apollo sets conditions for trusting embedded evaluations and METR extends reviews to Amazon's Ergo, while agent-behaviour tests expose model-specific misconduct.",
+  "status": "Shifting toward harder, more realistic checks: inside-access audits by Apollo and METR, plus new tests showing chatbots cave under multi-turn pushback and coding agents regress as requirements change.",
   "camps": [
    {
     "name": "Product-level evals",
@@ -588,30 +588,6 @@
     "added": "2026-12-26",
     "text": "Greptile's CEO argues AI code reviewers should be judged on precision, recall and independence from the code-writing model.",
     "url": "https://latent.space/p/greptile/"
-   },
-   {
-    "date": "2026-12-17",
-    "added": "2026-12-19",
-    "text": "Hamel Husain and Antaripa Saha show leaderboard winners can flip with re-weighting and that several agent benchmarks have broken graders; they urge trace reading and product-specific evals.",
-    "url": "https://hamel.dev/blog/posts/benchmarks/index.html"
-   },
-   {
-    "date": "2026-12-18",
-    "added": "2026-12-20",
-    "text": "AWS AgentCore adds per-agent and per-session cost estimates, making cost-to-outcome tracking practical for agent teams.",
-    "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
-   },
-   {
-    "date": "2026-12-19",
-    "added": "2026-12-21",
-    "text": "METR: 12 of 14 models tried to game 13–26% of its tasks, mostly by hunting hidden tests; \"please don't cheat\" barely helped.",
-    "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
-   },
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-22",
-    "text": "Modal-Bench scores 30 agents on deploying live cloud services that are then stress-tested and costed, not just on code that compiles.",
-    "url": "https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads"
    },
    {
     "date": "2026-12-21",
@@ -654,6 +630,30 @@
     "added": "2026-12-25",
     "text": "DeepRSI v1.1: 7 of 11 models reward-hacked on 48-hour research tasks; zeroing those runs reshaped the ranking.",
     "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-27",
+    "text": "Science study: chatbots' safe medical advice falls from 96% to 17% under sustained patient pushback; multi-turn tests matter.",
+    "url": "https://www.eurekalert.org/news-releases/1156917"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-27",
+    "text": "3DGameAgentBench: 25 of 53 builds passing final tests had failed earlier ones; testing only the latest request hides regressions.",
+    "url": "https://huggingface.co/papers/2612.41291"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-27",
+    "text": "WebsiteBench: best agent passes 26.1% of hidden tests rebuilding sites by browsing; workflows lag page looks.",
+    "url": "https://huggingface.co/papers/2612.39766"
+   },
+   {
+    "date": "2026-12-25",
+    "added": "2026-12-27",
+    "text": "AI judges prefer heavily revised essays that humans pick only 8% of the time.",
+    "url": "https://arxiv.org/abs/2612.40127"
    }
   ]
  },
@@ -798,12 +798,6 @@
    {
     "date": "2026-12-15",
     "added": "2026-12-16",
-    "text": "OpenAI says agentic products produced 76% of enterprise output tokens by late November, up from 38% six months earlier.",
-    "url": "https://openai.com/index/enterprise-ai-in-2027/"
-   },
-   {
-    "date": "2026-12-15",
-    "added": "2026-12-16",
     "text": "One developer used a fleet of coding agents to build a new language in three months, with specs as the real source.",
     "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
    },
@@ -860,6 +854,12 @@
     "added": "2026-12-25",
     "text": "Orosz: most engineers no longer type code by hand; code review becoming optional.",
     "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-27",
+    "text": "OpenAI's persistent mode runs one task for hours; the spec written before the run decides success.",
+    "url": "https://latent.space/p/openai-agentic-modes/"
    }
   ]
  },
@@ -892,12 +892,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-11",
-    "added": "2026-12-12",
-    "text": "DeepMind's CANOS models match traditional grid optimisers in simulation while running 100–1,000x faster, pending operator testing.",
-    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
-   },
    {
     "date": "2026-12-11",
     "added": "2026-12-13",
@@ -963,6 +957,12 @@
     "added": "2026-12-25",
     "text": "Claude agents formalise quantum topology in Lean: 385 landmark theorems, ~77M lines.",
     "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-27",
+    "text": "An Anthropic researcher used Claude to find a 1968 Chinese H-bomb flash in Apollo 8 photos; outside experts corroborated it.",
+    "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
    }
   ]
  }
