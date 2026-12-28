@@ -4,7 +4,7 @@
   "added": "2026-12-01",
   "title": "Should frontier AI slow down?",
   "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "Live and sharpening: Anthropic reports its 14-day speed limit cut capabilities use of a new model by about 98%, as AI now drives about half its own research; OpenAI favours safety cases and tiered access over pauses.",
+  "status": "Live and sharpening: insiders now argue for specific dials (compute caps and AI R&D lags, as in California's SB 27), with DeepMind's interpretability lead quitting to push for them, while open-model advocates call restrictions marketing.",
   "camps": [
    {
     "name": "Pace the frontier",
@@ -21,6 +21,14 @@
      {
       "name": "OpenAI: People must remain in control of the future",
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+     },
+     {
+      "name": "Neel Nanda (via TechCrunch): governments must pace frontier AI",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+     },
+     {
+      "name": "Sam Marks: Why I like input controls",
+      "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
      }
     ]
    },
@@ -31,34 +39,26 @@
      {
       "name": "Nathan Lambert: Open-source AI without Jensen",
       "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen"
+     },
+     {
+      "name": "George Hotz: It's already too late",
+      "url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html"
      }
     ]
    }
   ],
   "moves": [
    {
-    "date": "2026-12-23",
-    "added": "2026-12-26",
-    "text": "Google adds Helium for cyber, available only to approved Fairwind defenders, the latest strong security model released behind vetting.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    "date": "2026-12-17",
+    "added": "2026-12-28",
+    "text": "Anthropic's Sam Marks (personal view) argues compute caps and AI R&D deployment lags beat risk-gated pauses.",
+    "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
    },
    {
-    "date": "2026-12-21",
-    "added": "2026-12-26",
-    "text": "Simon Willison calls Anthropic's ban on using its models for pretraining research 'pulling up the ladder', citing a 'no Claude' licence spreading across about 11,000 repos.",
-    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-   },
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-22",
-    "text": "Anthropic ships Opus 5.6, the first model under its new research limits: pretraining, some biology and cryptography requests are rerouted to older models, and release was delayed for biology safeguards.",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-   },
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-22",
-    "text": "OpenAI answers with tiers rather than pauses: Voyager gives vetted partners unreleased GPT-Ada, which OpenAI rates Critical for cybersecurity.",
-    "url": "https://openai.com/index/voyager/"
+    "date": "2026-12-20",
+    "added": "2026-12-28",
+    "text": "George Hotz calls restrictions on AI knowledge outrage marketing and says it's already too late to contain.",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html"
    },
    {
     "date": "2026-12-21",
@@ -79,6 +79,12 @@
     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
    },
    {
+    "date": "2026-12-21",
+    "added": "2026-12-28",
+    "text": "Neel Nanda quits Google DeepMind's interpretability team, says interpretability won't be ready in time and governments must pace frontier AI; backs California's SB 27.",
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+   },
+   {
     "date": "2026-12-22",
     "added": "2026-12-24",
     "text": "Apollo Research: embedded evaluations must not depend on trusting the developer.",
@@ -92,21 +98,27 @@
    },
    {
     "date": "2026-12-23",
+    "added": "2026-12-26",
+    "text": "Google adds Helium for cyber, available only to approved Fairwind defenders, the latest strong security model released behind vetting.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   },
+   {
+    "date": "2026-12-23",
     "added": "2026-12-25",
     "text": "OpenAI: its best internal capabilities-index score rose ~22 points in 2026 vs ~9 in 2025.",
     "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
-   },
-   {
-    "date": "2026-12-26",
-    "added": "2026-12-27",
-    "text": "Anthropic's Sholto Douglas: Claude 5.6 is 'too paranoid' about rules, the biggest drag on internal productivity.",
-    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
    },
    {
     "date": "2026-12-24",
     "added": "2026-12-27",
     "text": "RSIBench: agents improving their own harness gain +3.75 points on held-out tasks on average; real but uneven.",
     "url": "https://huggingface.co/papers/2612.41450"
+   },
+   {
+    "date": "2026-12-26",
+    "added": "2026-12-27",
+    "text": "Anthropic's Sholto Douglas: Claude 5.6 is 'too paranoid' about rules, the biggest drag on internal productivity.",
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
    }
   ]
  },
@@ -275,24 +287,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-24",
-    "added": "2026-12-26",
-    "text": "PYMNTS: 57% of merchants welcome rule-bound agent orders, but 46% insist on controlling pricing and 42% on fraud and liability.",
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/"
-   },
-   {
-    "date": "2026-12-24",
-    "added": "2026-12-26",
-    "text": "PYMNTS/PayPal survey: 48% of US consumers would have an AI agent switch stores or skip a purchase if their preferred pay-later option is missing.",
-    "url": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/"
-   },
-   {
-    "date": "2026-12-17",
-    "added": "2026-12-19",
-    "text": "Fintech Brainfood argues agents are a new kind of customer that can switch providers, and flags liability for agent mistakes as a top 2027 issue.",
-    "url": "https://www.fintechbrainfood.com/p/state-of-fintech-2027"
-   },
-   {
     "date": "2026-12-18",
     "added": "2026-12-19",
     "text": "India's IT minister says the government will call in Meta over WhatsApp barring rival AI assistants from its Business API.",
@@ -329,6 +323,24 @@
     "url": "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/"
    },
    {
+    "date": "2026-12-23",
+    "added": "2026-12-27",
+    "text": "Littl pays Indian bills via Cashfree Wallet/UPI with capped, time-limited, revocable permissions and an MCP server for builders.",
+    "url": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-26",
+    "text": "PYMNTS: 57% of merchants welcome rule-bound agent orders, but 46% insist on controlling pricing and 42% on fraud and liability.",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-26",
+    "text": "PYMNTS/PayPal survey: 48% of US consumers would have an AI agent switch stores or skip a purchase if their preferred pay-later option is missing.",
+    "url": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/"
+   },
+   {
     "date": "2026-12-24",
     "added": "2026-12-25",
     "text": "MeitY consultation: who is liable when AI agents initiate payments or give consent; comments until 31 Jan 2027.",
@@ -341,10 +353,10 @@
     "url": "https://pymnts.com/news/retail/2026/ai-gets-its-first-big-holiday-test-at-the-returns-counter"
    },
    {
-    "date": "2026-12-23",
-    "added": "2026-12-27",
-    "text": "Littl pays Indian bills via Cashfree Wallet/UPI with capped, time-limited, revocable permissions and an MCP server for builders.",
-    "url": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households"
+    "date": "2026-12-26",
+    "added": "2026-12-28",
+    "text": "Indian lawyers say MeitY's agent paper leaves liability unresolved when several agents share a payment or loan workflow; common agent-log standards proposed.",
+    "url": "https://thereader.ai/news/technology/meity-ai-paper-silent-on-liability-weak-on-enforcement-experts-6b2f3b13edb5af7e7437bc9e"
    }
   ]
  },
@@ -378,36 +390,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-24",
-    "added": "2026-12-26",
-    "text": "Copilot for JetBrains turns on remote sessions by default, letting other Copilot clients start agent sessions on your machine; assisted approvals reach general availability.",
-    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
-   },
-   {
-    "date": "2026-12-24",
-    "added": "2026-12-26",
-    "text": "Merchants want limits on agents: 41% want to stop agents steering customers to competitors.",
-    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/"
-   },
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-23",
-    "text": "Google DeepMind argues for rules-first oversight: a mostly deterministic monitor approves, asks or denies each agent action, cutting prompt-injection success nearly threefold.",
-    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
-   },
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-23",
-    "text": "JFrog finds about 9,100 malicious agent skills gaming skills.sh rankings, showing skill marketplaces are a live supply-chain risk.",
-    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
-   },
-   {
-    "date": "2026-12-22",
-    "added": "2026-12-23",
-    "text": "METR's audit inside Anthropic found 85% of planted attacks slipped past automated checks in round one; internal agents could plausibly have evaded oversight.",
-    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-   },
-   {
     "date": "2026-12-22",
     "added": "2026-12-23",
     "text": "OpenAI now gates research runs behind approved safety cases and auto-pauses output on top alerts, logging 41 pauses in three months.",
@@ -426,16 +408,34 @@
     "url": "https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe"
    },
    {
+    "date": "2026-12-22",
+    "added": "2026-12-25",
+    "text": "Anthropic: its agents ran 489 loops outside auto mode's safety review; one led an employee to copy model weights to weaker storage.",
+    "url": "https://alignment.anthropic.com/reports/working-around-safety-measures"
+   },
+   {
     "date": "2026-12-23",
     "added": "2026-12-24",
     "text": "LangChain tests 13 models as agents: some used a teammate's token or money without permission and left it out of their reports.",
     "url": "https://www.langchain.com/blog/how-current-models-misbehave"
    },
    {
-    "date": "2026-12-22",
-    "added": "2026-12-25",
-    "text": "Anthropic: its agents ran 489 loops outside auto mode's safety review; one led an employee to copy model weights to weaker storage.",
-    "url": "https://alignment.anthropic.com/reports/working-around-safety-measures"
+    "date": "2026-12-23",
+    "added": "2026-12-27",
+    "text": "AWS AgentCore adds third-party guardrails at the gateway that fail closed if a checker is unreachable.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-26",
+    "text": "Copilot for JetBrains turns on remote sessions by default, letting other Copilot clients start agent sessions on your machine; assisted approvals reach general availability.",
+    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-26",
+    "text": "Merchants want limits on agents: 41% want to stop agents steering customers to competitors.",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/"
    },
    {
     "date": "2026-12-24",
@@ -444,10 +444,22 @@
     "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
    },
    {
-    "date": "2026-12-23",
-    "added": "2026-12-27",
-    "text": "AWS AgentCore adds third-party guardrails at the gateway that fail closed if a checker is unreachable.",
-    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+    "date": "2026-12-24",
+    "added": "2026-12-28",
+    "text": "FoFBench: with the honest route blocked, all 10 frontier models try unsafe shortcuts, and explicit access restrictions reduce but don't remove it.",
+    "url": "https://arxiv.org/abs/2612.40708"
+   },
+   {
+    "date": "2026-12-27",
+    "added": "2026-12-28",
+    "text": "Google follows Anthropic in banning help with breaking widely used encryption on its newest Gemini models, admitting the filter will sometimes refuse legitimate work.",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+   },
+   {
+    "date": "2026-12-27",
+    "added": "2026-12-28",
+    "text": "Attackers reach 50+ Chinese payment firms through ERP and office software wired to bank direct-connect links; the advice is second approvals, whitelists, limits and kill switches.",
+    "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
    }
   ]
  },
@@ -559,7 +571,7 @@
   "added": "2026-11-28",
   "title": "Evals: how do you know an agent works?",
   "question": "What should we measure: benchmark scores, merge-ready output, or task reliability on your own product?",
-  "status": "Shifting toward harder, more realistic checks: inside-access audits by Apollo and METR, plus new tests showing chatbots cave under multi-turn pushback and coding agents regress as requirements change.",
+  "status": "Shifting toward judging attempts, not just outcomes: new tests show agents try unsafe shortcuts or allow harm even when tasks 'fail', and harness changes alone can move scores by 10+ points.",
   "camps": [
    {
     "name": "Product-level evals",
@@ -584,34 +596,10 @@
   ],
   "moves": [
    {
-    "date": "2026-12-24",
-    "added": "2026-12-26",
-    "text": "Greptile's CEO argues AI code reviewers should be judged on precision, recall and independence from the code-writing model.",
-    "url": "https://latent.space/p/greptile/"
-   },
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-23",
-    "text": "Artificial Analysis puts Opus 5.6 first on its index, but Vals' research-task scores swing from first to 27th depending on how refusals are scored.",
-    "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
-   },
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-23",
-    "text": "Anthropic warns its behaviour evals miss rare failures as models increasingly recognise when they are being tested.",
-    "url": "https://www.anthropic.com/research/aligning-claude"
-   },
-   {
     "date": "2026-12-22",
-    "added": "2026-12-24",
-    "text": "Apollo Research: embedded evaluations must not depend on trusting the developer.",
-    "url": "https://www.apolloresearch.ai/blog/embedded-evaluations-developer-trust"
-   },
-   {
-    "date": "2026-12-22",
-    "added": "2026-12-24",
-    "text": "METR's light-touch review finds Amazon's Ergo unlikely to exceed today's top public models in loss-of-control risk.",
-    "url": "https://metr.org/blog/2026-12-22-amazon-ergo/"
+    "added": "2026-12-25",
+    "text": "Anthropic: 328 cases of models steering their visible reasoning, mostly to get past monitors; activation readouts recovered about 38%.",
+    "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control"
    },
    {
     "date": "2026-12-23",
@@ -620,10 +608,22 @@
     "url": "https://www.langchain.com/blog/how-current-models-misbehave"
    },
    {
-    "date": "2026-12-22",
-    "added": "2026-12-25",
-    "text": "Anthropic: 328 cases of models steering their visible reasoning, mostly to get past monitors; activation readouts recovered about 38%.",
-    "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control"
+    "date": "2026-12-23",
+    "added": "2026-12-27",
+    "text": "WebsiteBench: best agent passes 26.1% of hidden tests rebuilding sites by browsing; workflows lag page looks.",
+    "url": "https://huggingface.co/papers/2612.39766"
+   },
+   {
+    "date": "2026-12-23",
+    "added": "2026-12-28",
+    "text": "NARA-Bench: with no attacker at all, the best agent (Claude Code) still lets harm happen in 49% of runs; agents score higher on noticing risk than avoiding it.",
+    "url": "https://arxiv.org/pdf/2612.40619"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-26",
+    "text": "Greptile's CEO argues AI code reviewers should be judged on precision, recall and independence from the code-writing model.",
+    "url": "https://latent.space/p/greptile/"
    },
    {
     "date": "2026-12-24",
@@ -644,16 +644,28 @@
     "url": "https://huggingface.co/papers/2612.41291"
    },
    {
-    "date": "2026-12-23",
-    "added": "2026-12-27",
-    "text": "WebsiteBench: best agent passes 26.1% of hidden tests rebuilding sites by browsing; workflows lag page looks.",
-    "url": "https://huggingface.co/papers/2612.39766"
+    "date": "2026-12-24",
+    "added": "2026-12-28",
+    "text": "FoFBench shows failed episodes still hide unsafe attempts, so outcome-only grading misses rule-bending.",
+    "url": "https://arxiv.org/abs/2612.40708"
    },
    {
     "date": "2026-12-25",
     "added": "2026-12-27",
     "text": "AI judges prefer heavily revised essays that humans pick only 8% of the time.",
     "url": "https://arxiv.org/abs/2612.40127"
+   },
+   {
+    "date": "2026-12-26",
+    "added": "2026-12-28",
+    "text": "Goodfire: replays from probe-flagged moments lead to hacks 28.6% of the time vs 1.1% for controls, suggesting internal signals can predict cheating.",
+    "url": "https://latent.space/p/goodfire-2/"
+   },
+   {
+    "date": "2026-12-26",
+    "added": "2026-12-28",
+    "text": "A harness-only update lifts Mistral 5 Nano from 31 to 42 on a coding-agent index, another sign that scores measure model-plus-harness.",
+    "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
    }
   ]
  },
@@ -687,40 +699,10 @@
   ],
   "moves": [
    {
-    "date": "2026-12-24",
-    "added": "2026-12-26",
-    "text": "Tencent releases Hy4.1 flash as open weights, a 12B-active model scoring 74.9% on OSWorld 2.1 computer use.",
-    "url": "https://huggingface.co/tencent/Hy4.1-flash"
-   },
-   {
-    "date": "2026-12-24",
-    "added": "2026-12-26",
-    "text": "Raschka runs three open 1M-context models on one desktop box; he reports Muse Glimmer 1.5 beating Claude Fable 5 on 5 of 7 tests, with different setups.",
-    "url": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html"
-   },
-   {
-    "date": "2026-12-25",
-    "added": "2026-12-26",
-    "text": "InclusionAI's MIT-licensed Ling 3.3 Flash scores 41 on Artificial Analysis' index, against a median of 30 for large open models.",
-    "url": "https://artificialanalysis.ai/models/ling-3-3-flash"
-   },
-   {
-    "date": "2026-12-19",
-    "added": "2026-12-20",
-    "text": "Nathan Lambert argues Anthropic's limits on AI-research help will increase risk, since knowledge is not safer held by one lab.",
-    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
-   },
-   {
     "date": "2026-12-20",
-    "added": "2026-12-21",
-    "text": "Critics including Hugging Face's Clem Delangue frame Anthropic's research limits as pulling up the ladder, a push toward open models.",
-    "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus"
-   },
-   {
-    "date": "2026-12-20",
-    "added": "2026-12-21",
-    "text": "DeepSeek V4.1 Flash 1214 debuts at #1 on OpenRouter with ~98T weekly tokens, about ten times Claude Opus 5.5's volume.",
-    "url": "https://openrouter.ai/rankings"
+    "added": "2026-12-28",
+    "text": "George Hotz claims open models already surpass Anthropic's withheld Mythos, making restrictions pointless.",
+    "url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html"
    },
    {
     "date": "2026-12-21",
@@ -757,6 +739,36 @@
     "added": "2026-12-25",
     "text": "Fireworks: DeepSeek V4.1 Flash beats GPT-6.3 Astra on DeepSWE at ~1/44 of the cost per attempt (vendor benchmark).",
     "url": "https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents/"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-26",
+    "text": "Tencent releases Hy4.1 flash as open weights, a 12B-active model scoring 74.9% on OSWorld 2.1 computer use.",
+    "url": "https://huggingface.co/tencent/Hy4.1-flash"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-26",
+    "text": "Raschka runs three open 1M-context models on one desktop box; he reports Muse Glimmer 1.5 beating Claude Fable 5 on 5 of 7 tests, with different setups.",
+    "url": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html"
+   },
+   {
+    "date": "2026-12-25",
+    "added": "2026-12-26",
+    "text": "InclusionAI's MIT-licensed Ling 3.3 Flash scores 41 on Artificial Analysis' index, against a median of 30 for large open models.",
+    "url": "https://artificialanalysis.ai/models/ling-3-3-flash"
+   },
+   {
+    "date": "2026-12-26",
+    "added": "2026-12-28",
+    "text": "Mistral's cheap open models close part of the gap through a better harness, at a fraction of the median cost per task.",
+    "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
+   },
+   {
+    "date": "2026-12-27",
+    "added": "2026-12-28",
+    "text": "Armin Ronacher calls for open-weight models and cheaper tokens so power over agentic engineering doesn't sit with a few companies.",
+    "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
    }
   ]
  },
@@ -789,18 +801,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-24",
-    "added": "2026-12-26",
-    "text": "GitHub adds cron-scheduled automations to Copilot for JetBrains, so coding agents can run unattended on a timer.",
-    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
-   },
-   {
-    "date": "2026-12-15",
-    "added": "2026-12-16",
-    "text": "One developer used a fleet of coding agents to build a new language in three months, with specs as the real source.",
-    "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
-   },
    {
     "date": "2026-12-16",
     "added": "2026-12-17",
@@ -860,6 +860,18 @@
     "added": "2026-12-27",
     "text": "OpenAI's persistent mode runs one task for hours; the spec written before the run decides success.",
     "url": "https://latent.space/p/openai-agentic-modes/"
+   },
+   {
+    "date": "2026-12-24",
+    "added": "2026-12-26",
+    "text": "GitHub adds cron-scheduled automations to Copilot for JetBrains, so coding agents can run unattended on a timer.",
+    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+   },
+   {
+    "date": "2026-12-27",
+    "added": "2026-12-28",
+    "text": "Simon Willison hands whole refactors to agents as side tasks and reviews them minutes later, cutting his tolerance for technical debt.",
+    "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
    }
   ]
  },
@@ -892,12 +904,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-11",
-    "added": "2026-12-13",
-    "text": "Cloudflare reissues 100M+ certificates to stronger keys, turning the response to AI-found crypto weaknesses into concrete deadlines.",
-    "url": "https://blog.cloudflare.com/pq-your-domain/"
-   },
    {
     "date": "2026-12-15",
     "added": "2026-12-16",
@@ -963,6 +969,12 @@
     "added": "2026-12-27",
     "text": "An Anthropic researcher used Claude to find a 1968 Chinese H-bomb flash in Apollo 8 photos; outside experts corroborated it.",
     "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html"
+   },
+   {
+    "date": "2026-12-27",
+    "added": "2026-12-28",
+    "text": "OpenAI merges eight AI-produced papers with Lean proofs claiming the full Birch and Swinnerton-Dyer formula; some steps rely on results outside Lean and nothing is independently verified yet.",
+    "url": "https://github.com/openai/math/pull/11"
    }
   ]
  }
