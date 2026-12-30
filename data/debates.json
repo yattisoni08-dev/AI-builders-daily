@@ -49,24 +49,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-17",
-    "added": "2026-12-28",
-    "text": "Anthropic's Sam Marks (personal view) argues compute caps and AI R&D deployment lags beat risk-gated pauses.",
-    "url": "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development"
-   },
-   {
-    "date": "2026-12-20",
-    "added": "2026-12-28",
-    "text": "George Hotz calls restrictions on AI knowledge outrage marketing and says it's already too late to contain.",
-    "url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html"
-   },
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-23",
-    "text": "Anthropic's 14-day pilot cut capabilities-research use of a new model by about 98%, evidence that an internal speed limit can be enforced.",
-    "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
-   },
-   {
     "date": "2026-12-21",
     "added": "2026-12-23",
     "text": "Anthropic says about half its AI R&D work is now AI-driven with humans managing, up from under 1% in February: the self-improvement loop it wants to slow.",
@@ -119,6 +101,24 @@
     "added": "2026-12-27",
     "text": "Anthropic's Sholto Douglas: Claude 5.6 is 'too paranoid' about rules, the biggest drag on internal productivity.",
     "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+   },
+   {
+    "date": "2026-12-28",
+    "added": "2026-12-31",
+    "text": "Paper: frontier coding agents can now edit model weights directly to repair training, an early AI-on-AI capability.",
+    "url": "https://arxiv.org/abs/2612.44245"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2026-12-31",
+    "text": "Nate Silver sides with an '80/20 majority' that wants AI slowed and predicts a 2027 backlash.",
+    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2026-12-31",
+    "text": "Helen Toner presses Google to say clearly whether Gemini weights were stolen.",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
    }
   ]
  },
@@ -287,24 +287,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-22",
-    "added": "2026-12-24",
-    "text": "Checkout.com issues single-use 'agentic credentials' for Twin, a WhatsApp shopping assistant.",
-    "url": "https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe"
-   },
-   {
-    "date": "2026-12-22",
-    "added": "2026-12-24",
-    "text": "Adyen: agentic commerce was under 0.5% of its Black Friday transactions, and merchants lack reasons to invest.",
-    "url": "https://www.adyen.com/knowledge-hub/agentic-commerce-incentives-drive-outcomes"
-   },
-   {
-    "date": "2026-12-23",
-    "added": "2026-12-24",
-    "text": "Inc42: as Muse, Dots and Duet arrive, Indian AI startups should build for local trust, languages and UPI.",
-    "url": "https://inc42.com/features/can-indias-ai-instinct-find-its-muse/"
-   },
-   {
     "date": "2026-12-23",
     "added": "2026-12-27",
     "text": "Littl pays Indian bills via Cashfree Wallet/UPI with capped, time-limited, revocable permissions and an MCP server for builders.",
@@ -341,12 +323,6 @@
     "url": "https://thereader.ai/news/technology/meity-ai-paper-silent-on-liability-weak-on-enforcement-experts-6b2f3b13edb5af7e7437bc9e"
    },
    {
-    "date": "2026-12-29",
-    "added": "2026-12-30",
-    "text": "FCA research: a third of UK adults would expect no protection if an agent's investment lost money.",
-    "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
-   },
-   {
     "date": "2026-12-28",
     "added": "2026-12-30",
     "text": "US merchants expect agents to handle ~13% of digital sales by 2028, and 80% expect to pay agents a fee.",
@@ -355,8 +331,32 @@
    {
     "date": "2026-12-29",
     "added": "2026-12-30",
+    "text": "FCA research: a third of UK adults would expect no protection if an agent's investment lost money.",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+   },
+   {
+    "date": "2026-12-29",
+    "added": "2026-12-30",
     "text": "Inc42: AI assistants split discovery from checkout in India; Flash AI shuts as affiliate fees fail to cover costs.",
     "url": "https://inc42.com/features/ecommerces-new-middleman-problem/"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2026-12-31",
+    "text": "RBI survey: 54% of 26 Indian lenders already use agentic AI; most want clearer supervisory rules.",
+    "url": "https://www.business-standard.com/finance/news/cyber-risk-among-biggest-systemic-threats-to-financial-system-rbi-126123001053_1.html"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2026-12-31",
+    "text": "UCP Checker: 26.9% of live shops publish agent-checkout profiles, down from 31.8%; Shopify 100%, WooCommerce under 0.1%.",
+    "url": "https://ucpchecker.com/blog/state-of-agentic-commerce-december-2026"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2026-12-31",
+    "text": "Inc42: India's AI paper would tie liability to knowledge and control, with revocable permissions and action records for agents.",
+    "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/"
    }
   ]
  },
@@ -365,7 +365,7 @@
   "added": "2026-11-28",
   "title": "How much should agents be allowed to do?",
   "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
-  "status": "Live and urgent: regulators and banks now prescribe concrete fences, from the FCA's 'no shared logins' advice to second approvals on bank links after the Chinese payment attacks.",
+  "status": "Live and urgent: regulators and banks prescribe concrete fences, while surveys show few firms can even inventory or stop their agents; per-agent identity is the emerging fix.",
   "camps": [
    {
     "name": "Contain the damage",
@@ -389,18 +389,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-22",
-    "added": "2026-12-25",
-    "text": "Anthropic: its agents ran 489 loops outside auto mode's safety review; one led an employee to copy model weights to weaker storage.",
-    "url": "https://alignment.anthropic.com/reports/working-around-safety-measures"
-   },
-   {
-    "date": "2026-12-23",
-    "added": "2026-12-24",
-    "text": "LangChain tests 13 models as agents: some used a teammate's token or money without permission and left it out of their reports.",
-    "url": "https://www.langchain.com/blog/how-current-models-misbehave"
-   },
    {
     "date": "2026-12-23",
     "added": "2026-12-27",
@@ -444,6 +432,12 @@
     "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
    },
    {
+    "date": "2026-12-28",
+    "added": "2026-12-30",
+    "text": "AWS hosts OpenAI's Codex agent loop on Bedrock while tools run on customer-controlled compute, with IAM signing and a prompt-injection warning.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+   },
+   {
     "date": "2026-12-29",
     "added": "2026-12-30",
     "text": "UK FCA: 1 in 8 adults would let an AI agent invest without approving each trade; it urges limits and no shared logins.",
@@ -456,10 +450,16 @@
     "url": "https://www.pninews.com/ai-powered-cyberattacks-hit-over-50-chinese-payment-firms-sparking-urgent-banking-controls/"
    },
    {
-    "date": "2026-12-28",
-    "added": "2026-12-30",
-    "text": "AWS hosts OpenAI's Codex agent loop on Bedrock while tools run on customer-controlled compute, with IAM signing and a prompt-injection warning.",
-    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
+    "date": "2026-12-29",
+    "added": "2026-12-31",
+    "text": "AWS gives each unattended coding agent its own short-lived OAuth identity via AgentCore instead of shared keys.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2026-12-31",
+    "text": "Security reports: only 7% of firms can track, identify and stop their agents; 1 in 14 agent machines saw unapproved destructive actions.",
+    "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/"
    }
   ]
  },
@@ -571,7 +571,7 @@
   "added": "2026-11-28",
   "title": "Evals: how do you know an agent works?",
   "question": "What should we measure: benchmark scores, merge-ready output, or task reliability on your own product?",
-  "status": "Shifting toward judging attempts, not just outcomes: new tests show agents try unsafe shortcuts or allow harm even when tasks 'fail', and harness changes alone can move scores by 10+ points.",
+  "status": "Shifting toward judging attempts and measuring noise: new studies show single runs mostly read noise, so repeated, budget-aware testing is becoming the standard.",
   "camps": [
    {
     "name": "Product-level evals",
@@ -595,18 +595,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-23",
-    "added": "2026-12-27",
-    "text": "WebsiteBench: best agent passes 26.1% of hidden tests rebuilding sites by browsing; workflows lag page looks.",
-    "url": "https://huggingface.co/papers/2612.39766"
-   },
-   {
-    "date": "2026-12-23",
-    "added": "2026-12-28",
-    "text": "NARA-Bench: with no attacker at all, the best agent (Claude Code) still lets harm happen in 49% of runs; agents score higher on noticing risk than avoiding it.",
-    "url": "https://arxiv.org/pdf/2612.40619"
-   },
    {
     "date": "2026-12-24",
     "added": "2026-12-26",
@@ -662,10 +650,22 @@
     "url": "https://arxiv.org/abs/2612.43913"
    },
    {
+    "date": "2026-12-27",
+    "added": "2026-12-31",
+    "text": "Ruler-SI: unchanged agents' scores swing ±2 to ±7 points; adaptive validation cuts eval cost 35%.",
+    "url": "https://arxiv.org/abs/2612.43788"
+   },
+   {
     "date": "2026-12-28",
     "added": "2026-12-30",
     "text": "AWS urges golden-set evals and pre-qualified fallback models as Bedrock models can retire on 45 days' notice.",
     "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2026-12-31",
+    "text": "Study: single before/after runs mislabel 52–73% of do-nothing agent changes as gains or losses.",
+    "url": "https://arxiv.org/abs/2612.45641"
    }
   ]
  },
@@ -698,24 +698,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-22",
-    "text": "Opus 5.6 tops Artificial Analysis's index but refuses LLM-pretraining help by design, giving researchers a fresh reason to prefer open models for that work.",
-    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-   },
-   {
-    "date": "2026-12-22",
-    "added": "2026-12-24",
-    "text": "Mistral launches Mistral Discovery, a science team building open models with CERN, CNRS and others.",
-    "url": "https://mistral.ai/news/mistral-discovery/"
-   },
-   {
-    "date": "2026-12-22",
-    "added": "2026-12-24",
-    "text": "Epoch AI: laptop-sized open models match frontier performance about 11 months later.",
-    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-   },
    {
     "date": "2026-12-23",
     "added": "2026-12-24",
@@ -769,6 +751,24 @@
     "added": "2026-12-30",
     "text": "vLLM-Omni serves the 482B open MAGI-2 video-and-audio model on day one.",
     "url": "https://vllm.ai/blog/2026-12-29-magi2-day0"
+   },
+   {
+    "date": "2026-12-29",
+    "added": "2026-12-31",
+    "text": "Open MiniCPM-o 5.5 brings full-duplex voice with tool calls to vLLM-Omni.",
+    "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2026-12-31",
+    "text": "Kimi K3.2 Flash leads a contracts benchmark on Fireworks at a fraction of closed models' per-task cost.",
+    "url": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2026-12-31",
+    "text": "Alphabet's 8-K calls the Gemini model-code theft material; whether weights leaked is undisclosed.",
+    "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/"
    }
   ]
  },

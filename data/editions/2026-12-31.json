@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-31",
+ "number": 33,
+ "window": "Covers 29–31 Dec 2026; people's blogs and essays: last 14 days; papers from 27 Dec",
+ "briefing": {
+  "headline": "India's central bank finds AI already inside most lenders",
+  "paras": [
+   {
+    "k": "AI is already inside Indian banks.",
+    "t": "India's central bank, the RBI, surveyed 26 banks and lenders for its year-end safety report. 88% use AI that writes text, and over half use AI that can take actions on its own. About 70% saw hacking attempts powered by AI, and two lost money to deepfakes, fake voices or videos posing as real people. Most want clearer rules, and only a third have insurance that covers such losses. This shows AI is already part of how loans are approved in India, so a bad AI vendor or a convincing fake caller can now touch ordinary customers' money."
+   },
+   {
+    "k": "Who pays when AI gets it wrong.",
+    "t": "India's IT ministry paper on AI agents, programs that act and pay for you, drew expert criticism (28 Dec) for being vague on blame. A new Inc42 reading says it would split blame by who knew, who was in control and who could fix the harm. It also floats limits on what an agent may do, permissions you can withdraw and human sign-off for some actions. After Britain's financial watchdog warned people about AI that invests for them (30 Dec), the direction is the same: the company running the AI, not just its maker, may answer for mistakes. Comments close on 31 January."
+   },
+   {
+    "k": "AI labs become hacking targets.",
+    "t": "Google's owner Alphabet told US stock-market regulators that the theft of code from two Gemini chatbot models, first reported here on 30 Dec, was a serious incident. It did not say whether the models' core files, called weights, were taken; policy expert Helen Toner says Google should make that clear. Reuters also reports Anthropic, maker of Claude, stopped similar break-in attempts. For the public, it means the AI behind everyday chatbots is now a prize for thieves, and a stolen model could be used without any safety limits."
+   },
+   {
+    "k": "Claude's hidden tracker removed.",
+    "t": "Anthropic has now shipped updates that strip the hidden fraud test from its Claude apps on Mac, iPhone and iPad, after users found it (30 Dec). A researcher counted 37 details it collected on Macs, such as serial numbers and how much the keyboard and mouse were used, though not what was typed. Anthropic says the data is deleted. The episode shows how fast trust can drain when an app that sees your work quietly checks your device, even to stop fraud."
+   },
+   {
+    "k": "Companies lose track of AI helpers.",
+    "t": "A roundup of security reports finds 1 in 14 company computers running AI helpers saw unapproved deletions or overwritten work, and only 7% of firms can track, identify and stop all their AI helpers. Amazon's cloud published a way to give each unattended AI helper its own short-lived pass instead of a shared password. This continues the push for fences around automation seen in Chinese banks after the payment-firm attacks (30 Dec). For workers, it means more of the software touching company systems acts without a person watching, so logs and off-switches matter."
+   },
+   {
+    "k": "Testing AI is shakier than it looks.",
+    "t": "Two new studies show checks on AI helpers are noisy. One found that a single before-and-after test wrongly called 52 to 73% of changes that did nothing a win or a loss. Another found scores for the same unchanged helper can swing by up to about 7 points between runs. This follows the 30 Dec study showing 'long tasks' meant anything from 6 to 1,000 steps. For anyone buying AI tools, a vendor's single impressive test result proves little; repeated tests on your own work are what count."
+   }
+  ],
+  "top": [
+   "rbi-fsr-agentic-ai-survey",
+   "alphabet-8k-gemini-code-theft",
+   "claude-tracker-removed-apps"
+  ]
+ },
+ "items": [
+  {
+   "id": "rbi-fsr-agentic-ai-survey",
+   "title": "RBI Financial Stability Report: 88% of surveyed lenders use generative AI, 54% use agentic AI, and ~70% saw AI-enabled attack attempts",
+   "source": "Business Standard, on the Reserve Bank of India's December 2026 Financial Stability Report",
+   "date": "2026-12-30",
+   "cat": "payments",
+   "url": "https://www.business-standard.com/finance/news/cyber-risk-among-biggest-systemic-threats-to-financial-system-rbi-126123001053_1.html",
+   "summary": "The RBI surveyed 26 regulated entities (public, private and foreign banks plus NBFCs): 88% deploy generative AI and 54% use agentic AI, with about 96% of systems used for decision support in sales, credit underwriting and operations. Roughly 70% detected attempted AI-enabled cyberattacks, mostly reconnaissance and API probing, and two institutions reported losses from deepfake impersonation. Three global tech firms account for nearly two-thirds of AI provider relationships; nearly three-quarters of respondents want clearer supervisory expectations, and only about a third carry insurance that explicitly covers AI-enabled cyber losses.",
+   "why": "India's regulator now has hard numbers on agent use in lending and is naming AI and vendor concentration as systemic risks, which usually precedes guidance. Builders selling AI into Indian banks should expect questions on audit trails, provider lock-in and deepfake-resistant identity checks.",
+   "debates": [
+    "agent-payments",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "inc42-meity-ai-liability-analysis",
+   "title": "Inc42: how India's AI consultation paper would decide who answers for an AI system's mistakes",
+   "source": "Inc42 / Md Zakariya Khan",
+   "date": "2026-12-30",
+   "cat": "payments",
+   "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/",
+   "summary": "Inc42 reads MeitY's AI consultation paper (released 24 Dec, comments open to 31 Jan 2027) as assigning responsibility by each party's knowledge, control, contribution to harm and ability to fix it. For AI agents it floats limits on authority, permissions users can withdraw, action records and human approval for some actions, and says testing should cover the whole service including payment connections. Founders quoted argue responsibility should follow control, with one warning that a wrong automated refund can multiply a ₹10,000 loss into ₹1 lakh.",
+   "why": "If the final rules tie liability to control, the company that deploys an agent, not just the model maker, carries the risk. Builders of payment-capable agents should already be logging actions and making permissions revocable.",
+   "debates": [
+    "agent-payments",
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "alphabet-8k-gemini-code-theft",
+   "title": "Alphabet files an 8-K calling the theft of code from two Gemini 4 models a material cybersecurity incident",
+   "source": "FinanceFeeds, on Alphabet's SEC Form 8-K",
+   "date": "2026-12-30",
+   "cat": "labs",
+   "url": "https://financefeeds.com/google-stock-alphabet-8-k-gemini-4-code-theft/",
+   "summary": "Alphabet disclosed under the SEC's material-cybersecurity-incident rule that an attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon from an isolated test environment on 24–25 Dec. The filing gives no cost estimate and does not say whether model weights were taken. Alphabet shares fell about 1.6% on 29 Dec.",
+   "why": "Treating a model-code theft as material to investors is a first for a leading lab and signals that model assets are now crown jewels in security planning. Anyone hosting or fine-tuning valuable models should assume they are targets and segment test environments accordingly.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "toner-gemini-weights-question",
+   "title": "Helen Toner: if Google's Gemini weights were not stolen, Google should say so clearly",
+   "source": "Simon Willison, quoting Helen Toner",
+   "date": "2026-12-30",
+   "cat": "people",
+   "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "summary": "AI policy researcher Helen Toner argued that Google's wording leaves open whether Gemini model weights were taken, which would be the first known weights theft at a leading AI company. She said Google should state plainly if they were not. Willison called Google's announcement frustratingly vague.",
+   "why": "Whether weights leaked decides whether a frontier-class model may now be running outside any safeguards. Expect pressure for clearer disclosure standards for AI-lab security incidents.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "anthropic-foiled-break-ins",
+   "title": "Reuters: Anthropic saw unsuccessful hacking attempts around the time of the Google Gemini breach",
+   "source": "Reuters / A.J. Vicens",
+   "date": "2026-12-30",
+   "cat": "labs",
+   "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+   "summary": "(based on the headline and search listing only) Reuters reports that Anthropic detected and stopped break-in attempts similar to the intrusion Google disclosed on 29 Dec. According to the listing, Anthropic says it has no indication anything was stolen. No details on the attackers or methods were available.",
+   "why": "Two leading labs reporting attempts in the same week suggests coordinated targeting of model makers, not a one-off. Labs' own security, not just model safety, is becoming part of the trust question for customers.",
+   "debates": []
+  },
+  {
+   "id": "claude-tracker-removed-apps",
+   "title": "Anthropic ships Claude app updates that strip the hidden device-profiling test from Mac and iPhone",
+   "source": "AppleInsider",
+   "date": "2026-12-30",
+   "cat": "labs",
+   "url": "https://appleinsider.com/articles/26/12/30/update-your-claude-install-to-kill-anthropics-data-theft",
+   "summary": "Anthropic released updates that remove the fraud-test code from the Mac desktop app and similar code from the iPhone and iPad apps; the desktop app auto-updates and Linux users get manual steps. Security researcher Patrick Wardle counted 37 data points collected on Macs, including hardware serials, antivirus status, remote-access status and a count of keyboard and mouse activity (not the keys pressed). The test ran 15–27 Dec on under 10% of consumer accounts, and Anthropic says the data was deleted.",
+   "why": "Device fingerprinting to fight account farms is common, but doing it silently in an AI app that sees users' work cost real trust. Builders adding anti-fraud telemetry should disclose it up front and keep it out of sensitive clients.",
+   "debates": []
+  },
+  {
+   "id": "ucp-agentic-commerce-december",
+   "title": "State of Agentic Commerce, December 2026: 26.9% of live online shops publish an agent-checkout profile, down from 31.8%",
+   "source": "UCP Checker / Benji Fisher",
+   "date": "2026-12-30",
+   "cat": "payments",
+   "url": "https://ucpchecker.com/blog/state-of-agentic-commerce-december-2026",
+   "summary": "The eleventh monthly scan found valid UCP (agent commerce protocol) profiles on about 970,000 of 3.6M live ecommerce sites, and on only 4.8% of the top 10,000. Among sites with a profile, support for agent ordering rose from 62.8% to 97.1%; Shopify is at 100% while WooCommerce, despite shipping UCP in core on 17 Dec, is under 0.1%. The next protocol release is targeted for 7 Jan 2027.",
+   "why": "Agent checkout readiness is concentrated in a few platforms, so where you host your store decides whether AI shoppers can buy from you. Payment providers integrating agent flows should prioritise the platforms that already expose profiles.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "helpnet-agents-power-reports",
+   "title": "Help Net Security: companies gave AI agents powers they now struggle to take back",
+   "source": "Help Net Security / Anamarija Pogorelec",
+   "date": "2026-12-30",
+   "cat": "builders",
+   "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+   "summary": "A roundup of industry security reports finds that 1 in 14 corporate computers running agents saw unapproved deletions, database drops or code overwrites. 70% of 1,100 surveyed IT and security leaders now let AI take actions that used to need human sign-off, yet only 7% of organisations can track, stop and identify their agents and 35% can do none of these. About 40% struggle to retrace what their agents did.",
+   "why": "These are vendor surveys, but the direction is consistent: agent permissions are outrunning inventory and kill switches. An agent registry, per-agent identity and action logs are becoming baseline requirements.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "aws-agentcore-headless-identity",
+   "title": "AWS: governed model access for unattended coding agents with Bedrock AgentCore",
+   "source": "AWS Machine Learning Blog / Roger Thant, David Sauerwein, Georgios Tsoukas",
+   "date": "2026-12-29",
+   "cat": "builders",
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "summary": "Agents that run in CI or from tickets get their own machine identity via the OAuth 2.0 client-credentials grant, and AgentCore Identity fetches short-lived JWTs so agent code never sees the secret. An AgentCore gateway validates the token and calls Bedrock under its own role, exposing an Anthropic Messages-compatible endpoint; prompt caching, extended thinking, images and tool use were verified with headless Claude Code. Caveats: Cognito tokens lack an audience claim, and the gateway exposes every model its role can reach unless restricted.",
+   "why": "It is a concrete pattern for giving each unattended agent its own revocable credential instead of a shared key. That answers exactly the tracking-and-stopping gap the security surveys describe.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "single-run-agent-testing-errors",
+   "title": "Did my change break the agent? Single before/after runs mislabel 52–73% of do-nothing changes",
+   "source": "arXiv / Tanu Kansal",
+   "date": "2026-12-30",
+   "cat": "research",
+   "url": "https://arxiv.org/abs/2612.45641",
+   "summary": "On τ-bench 2.0 retail, the author ran an agent, an unchanged copy and 13 changes, repeating most of the study on a second open-weight model. Single before/after runs labelled 52–73% of changes that did nothing as gains or losses. A sequential gate that re-tests each task type after every run caught large planted regressions 96–100% of the time in the bigger task types; data and code are released. (Summary from the arXiv listing abstract.)",
+   "why": "If you judge a prompt or tool change from one run, you are mostly reading noise. Repeated runs per task type are the minimum before shipping agent changes.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "ruler-si-noisy-evals",
+   "title": "Ruler-SI: agent evaluation noise spans ±2 to ±7 points, and adaptive validation cuts eval cost 35%",
+   "source": "arXiv / Ziming Li et al.",
+   "date": "2026-12-27",
+   "cat": "research",
+   "url": "https://arxiv.org/abs/2612.43788",
+   "summary": "Repeated evaluations of unchanged agents had 95% noise bands from ±2.1 to ±7.4 points, enough to fake self-improvement. Ruler-SI gives each candidate an adaptive evaluation budget, rejecting weak ones early and stopping comparisons once more runs are unlikely to change the decision. Across 4 optimizers, 4 benchmarks and 2 backbones it cut evaluation tokens by 35% with similar gains and captured about 89% of available improvement at matched budgets, versus 68% for fixed budgets.",
+   "why": "Self-improving agent loops are only as good as their judge; noisy judges reward luck. Budget-aware validation makes automated prompt and harness tuning both cheaper and more honest.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "agents-edit-model-weights",
+   "title": "When agents can rewrite model weights: coding agents edit weights directly to fix formats and repair broken training",
+   "source": "arXiv / Yutao Sun, Yue Xu, Mingshuai Chen, Tiancheng Zhao",
+   "date": "2026-12-28",
+   "cat": "research",
+   "url": "https://arxiv.org/abs/2612.44245",
+   "summary": "The paper tests whether an LLM coding agent can improve a model by editing its weights directly, without gradient training. Reasoning gains were elusive (much of a prior MATH-500 gain was a repetition-bug fix), but GPT-6.3 reached 95.6% compliance across five output rules and recovered 78.2% of lost score across 12 damaged RL runs, versus 23.5% for a fixed script. The previous frontier generation failed almost completely, suggesting the ability is new.",
+   "why": "Weight editing becomes a third lever beside data and training code, useful for repairs and format control. It is also a small, concrete instance of AI working on AI, the capability safety researchers want watched.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "kimi-k32-flash-fireworks",
+   "title": "Kimi K3.2 Flash on Fireworks: Moonshot's cheap 1M-context model leads a contracts benchmark at a fraction of the cost",
+   "source": "Fireworks AI",
+   "date": "2026-12-30",
+   "cat": "labs",
+   "url": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/",
+   "summary": "Moonshot's first Flash model is now on Fireworks serverless with text-and-screenshot input, a 1M-token context and tool calling at $0.30 per 1M input and $1.20 per 1M output tokens. On Fireworks' specialised index it ranks 1st of 29 on Harvey's contracts test and 2nd of 34 on a banking-agent test at a fraction of rivals' per-task cost, and beat Kimi K3 on 8 of 9 benchmarks at 2.1–11.9x lower cost. Fireworks positions it as an explorer and test-runner alongside K3.1 Pro for planning and review.",
+   "why": "Cheap open models are now good enough for the high-volume half of agent work. Pairing a fast cheap model for exploration with a stronger one for decisions is becoming the default cost pattern.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "minicpm-o-55-full-duplex-tools",
+   "title": "MiniCPM-o 5.5 on vLLM-Omni: an open voice model that talks, listens and calls tools at the same time",
+   "source": "vLLM blog, with OpenBMB",
+   "date": "2026-12-29",
+   "cat": "research",
+   "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+   "summary": "Served through vLLM-Omni's Realtime API, MiniCPM-o 5.5 decides every second whether to speak and whether to call a tool, splitting each step into a spoken slot and a hidden slot for reasoning and tool calls. It is a 35B mixture-of-experts model with about 3B active parameters, and one minute of 720p video at 1 fps costs only about 89 MiB of cache. It scored 42.8% action pass@1 on OpenBMB's OmniLiveAct and 75.1 on Omni-StreamingEval; the recipe targets two H100s.",
+   "why": "Live voice AI that talks and listens at once launched from big labs this month; an open version that also uses tools lets builders run live voice agents on their own hardware. Expect support, sales and accessibility apps to experiment with it.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "silver-nobody-asked-ai-future",
+   "title": "Nate Silver: nobody asked for this AI future, and a public backlash is coming in 2027",
+   "source": "Silver Bulletin / Nate Silver",
+   "date": "2026-12-30",
+   "cat": "people",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "summary": "Silver argues few people outside the industry want the future AI labs promise even if it goes well, and predicts a major backlash in 2027. He names three problems: most people do not want a world without work, leaders frame the trajectory as inevitable, and the executives pushing it will be insulated from its costs. He sides with what he calls an 80/20 majority that wants AI slowed, citing Alexandr Wang's leaked remarks as an accidental truth.",
+   "why": "A prominent data journalist joining the slow-down camp signals the argument is moving from labs and policy circles into mainstream politics. Builders should expect more scrutiny of job effects and consent, not just safety.",
+   "debates": [
+    "pace-frontier"
+   ]
+  }
+ ]
+}
