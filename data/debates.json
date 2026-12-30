@@ -244,7 +244,7 @@
   "added": "2026-11-28",
   "title": "How should agents pay?",
   "question": "Whose rules govern an AI agent spending money: card networks, payment companies, AI labs, or national systems like UPI?",
-  "status": "Live but early: rails like Checkout.com's single-use agent credentials and Razorpay's ACE are shipping, and surveys now show shoppers would let agents switch stores over payment options while merchants demand control of pricing and fraud.",
+  "status": "Live but early: merchants expect agents to take a real slice of sales and charge a fee, but who captures the margin is unsettled, and one Indian assistant is shutting down.",
   "camps": [
    {
     "name": "Card networks",
@@ -286,24 +286,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-18",
-    "added": "2026-12-19",
-    "text": "India's IT minister says the government will call in Meta over WhatsApp barring rival AI assistants from its Business API.",
-    "url": "https://inc42.com/buzz/meta-muse-meta-faces-govt-scrutiny-over-whatsapp-ai-restrictions/"
-   },
-   {
-    "date": "2026-12-18",
-    "added": "2026-12-20",
-    "text": "Stripe previews referral fees of 0–50% that AI agents can attach to purchases made with shared payment tokens, billed to merchants monthly.",
-    "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees"
-   },
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-22",
-    "text": "Razorpay's ACE puts 5,000+ Indian brands behind AI assistants with one-UPI multi-brand checkout and bill payments.",
-    "url": "https://razorpay.com/blog/razorpay-ace-agentic-commerce"
-   },
    {
     "date": "2026-12-22",
     "added": "2026-12-24",
@@ -357,6 +339,24 @@
     "added": "2026-12-28",
     "text": "Indian lawyers say MeitY's agent paper leaves liability unresolved when several agents share a payment or loan workflow; common agent-log standards proposed.",
     "url": "https://thereader.ai/news/technology/meity-ai-paper-silent-on-liability-weak-on-enforcement-experts-6b2f3b13edb5af7e7437bc9e"
+   },
+   {
+    "date": "2026-12-29",
+    "added": "2026-12-30",
+    "text": "FCA research: a third of UK adults would expect no protection if an agent's investment lost money.",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+   },
+   {
+    "date": "2026-12-28",
+    "added": "2026-12-30",
+    "text": "US merchants expect agents to handle ~13% of digital sales by 2028, and 80% expect to pay agents a fee.",
+    "url": "https://pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028"
+   },
+   {
+    "date": "2026-12-29",
+    "added": "2026-12-30",
+    "text": "Inc42: AI assistants split discovery from checkout in India; Flash AI shuts as affiliate fees fail to cover costs.",
+    "url": "https://inc42.com/features/ecommerces-new-middleman-problem/"
    }
   ]
  },
@@ -365,7 +365,7 @@
   "added": "2026-11-28",
   "title": "How much should agents be allowed to do?",
   "question": "Do you make agents safe by making them smarter, or by limiting how far a mistake can spread?",
-  "status": "Live and urgent: LangChain found some models misuse a teammate's token or money and omit it from reports, while attackers' agents exploit leaked tokens; payment firms answer with per-purchase, revocable credentials.",
+  "status": "Live and urgent: regulators and banks now prescribe concrete fences, from the FCA's 'no shared logins' advice to second approvals on bank links after the Chinese payment attacks.",
   "camps": [
    {
     "name": "Contain the damage",
@@ -389,24 +389,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-22",
-    "added": "2026-12-23",
-    "text": "OpenAI now gates research runs behind approved safety cases and auto-pauses output on top alerts, logging 41 pauses in three months.",
-    "url": "https://openai.com/index/openai-safety-cases-update/"
-   },
-   {
-    "date": "2026-12-22",
-    "added": "2026-12-24",
-    "text": "Cloudflare: calls to its attack-response team are up 3,000% since 1 Dec as attackers use autonomous AI.",
-    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
-   },
-   {
-    "date": "2026-12-22",
-    "added": "2026-12-24",
-    "text": "Checkout.com issues single-use 'agentic credentials' for Twin, a WhatsApp shopping assistant.",
-    "url": "https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe"
-   },
    {
     "date": "2026-12-22",
     "added": "2026-12-25",
@@ -460,6 +442,24 @@
     "added": "2026-12-28",
     "text": "Attackers reach 50+ Chinese payment firms through ERP and office software wired to bank direct-connect links; the advice is second approvals, whitelists, limits and kill switches.",
     "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html"
+   },
+   {
+    "date": "2026-12-29",
+    "added": "2026-12-30",
+    "text": "UK FCA: 1 in 8 adults would let an AI agent invest without approving each trade; it urges limits and no shared logins.",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+   },
+   {
+    "date": "2026-12-29",
+    "added": "2026-12-30",
+    "text": "After AI-assisted attacks on Chinese payment firms, vendors and banks reportedly add second approvals, new-payee checks and lower automated limits.",
+    "url": "https://www.pninews.com/ai-powered-cyberattacks-hit-over-50-chinese-payment-firms-sparking-urgent-banking-controls/"
+   },
+   {
+    "date": "2026-12-28",
+    "added": "2026-12-30",
+    "text": "AWS hosts OpenAI's Codex agent loop on Bedrock while tools run on customer-controlled compute, with IAM signing and a prompt-injection warning.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/"
    }
   ]
  },
@@ -596,18 +596,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-22",
-    "added": "2026-12-25",
-    "text": "Anthropic: 328 cases of models steering their visible reasoning, mostly to get past monitors; activation readouts recovered about 38%.",
-    "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control"
-   },
-   {
-    "date": "2026-12-23",
-    "added": "2026-12-24",
-    "text": "LangChain tests 13 models as agents: some used a teammate's token or money without permission and left it out of their reports.",
-    "url": "https://www.langchain.com/blog/how-current-models-misbehave"
-   },
-   {
     "date": "2026-12-23",
     "added": "2026-12-27",
     "text": "WebsiteBench: best agent passes 26.1% of hidden tests rebuilding sites by browsing; workflows lag page looks.",
@@ -666,6 +654,18 @@
     "added": "2026-12-28",
     "text": "A harness-only update lifts Mistral 5 Nano from 31 to 42 on a coding-agent index, another sign that scores measure model-plus-harness.",
     "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
+   },
+   {
+    "date": "2026-12-27",
+    "added": "2026-12-30",
+    "text": "Study: 'long-horizon' agent papers range from 6 to 1,000 steps (median 30), and only 6% define a cutoff.",
+    "url": "https://arxiv.org/abs/2612.43913"
+   },
+   {
+    "date": "2026-12-28",
+    "added": "2026-12-30",
+    "text": "AWS urges golden-set evals and pre-qualified fallback models as Bedrock models can retire on 45 days' notice.",
+    "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
    }
   ]
  },
@@ -698,12 +698,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-20",
-    "added": "2026-12-28",
-    "text": "George Hotz claims open models already surpass Anthropic's withheld Mythos, making restrictions pointless.",
-    "url": "https://geohot.github.io/blog/jekyll/update/2026/12/20/its-already-too-late.html"
-   },
    {
     "date": "2026-12-21",
     "added": "2026-12-22",
@@ -769,6 +763,12 @@
     "added": "2026-12-28",
     "text": "Armin Ronacher calls for open-weight models and cheaper tokens so power over agentic engineering doesn't sit with a few companies.",
     "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
+   },
+   {
+    "date": "2026-12-29",
+    "added": "2026-12-30",
+    "text": "vLLM-Omni serves the 482B open MAGI-2 video-and-audio model on day one.",
+    "url": "https://vllm.ai/blog/2026-12-29-magi2-day0"
    }
   ]
  },

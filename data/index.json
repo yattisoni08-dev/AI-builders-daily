@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-28T05:34:04+05:30",
+ "updated": "2026-12-30T05:30:14+05:30",
  "editions": [
+  {
+   "date": "2026-12-30",
+   "number": 32,
+   "headline": "Hacker copies code from Google's Gemini AI models",
+   "count": 15
+  },
   {
    "date": "2026-12-28",
    "number": 31,

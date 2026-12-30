@@ -1,0 +1,223 @@
+{
+ "date": "2026-12-30",
+ "number": 32,
+ "window": "Covers 28–30 Dec 2026; people's blogs and essays: last 14 days; papers from 27 Dec",
+ "briefing": {
+  "headline": "Hacker copies code from Google's Gemini AI models",
+  "paras": [
+   {
+    "k": "AI labs become burglary targets.",
+    "t": "Google says an attacker used a weakness tied to an employee's login to copy code from two public versions of its Gemini chatbot models on 24–25 Dec. It says no customer data was touched and nothing was changed. Days ago Google tightened Gemini so it won't help crack the codes that protect bank logins (28 Dec). Now the models themselves are the loot. For everyone who uses AI at work or home, the safety of these systems depends on how well companies guard their own back rooms, not just on the AI's manners."
+   },
+   {
+    "k": "Anthropic pulls a hidden tracker.",
+    "t": "Anthropic, maker of the Claude chatbot, removed a fraud test from its Claude computer app after users found it. From 15 to 27 Dec it collected device details, such as hardware IDs and security settings, from under 10% of personal accounts, though not chats or files. Axios reports people cancelling subscriptions. It comes a few days after complaints that Claude had grown too cautious (27 Dec). Trust in an AI helper now includes what its app quietly does on your computer."
+   },
+   {
+    "k": "UK regulator warns on robo-investing.",
+    "t": "Britain's financial watchdog, the FCA, found 1 in 8 adults would let an AI assistant invest money for them without approving each trade. It told people to set limits, know what the assistant can reach, and never hand over bank passwords. Many did not know what protection they would have if the AI lost money. The FCA first set out good and bad practice for such money assistants on 1 Dec, and India's draft rules on paying assistants drew criticism on 28 Dec. Rules for AI that handles money are being written now."
+   },
+   {
+    "k": "Banks add brakes after attacks.",
+    "t": "Following the attacks on more than 50 Chinese payment companies reported on 28 Dec, a new report says banks and business-software makers are adding brakes. They are cutting automatic transfer limits, blocking overnight transfers and asking for a second human approval before paying a new recipient. Investigators have not yet confirmed how much AI was involved. The lesson for anyone whose business moves money automatically is simple: a second check and a spending cap catch what clever software misses."
+   },
+   {
+    "k": "Shops prepare for AI buyers.",
+    "t": "A survey of US online sellers found they expect AI shopping assistants to make about 13% of their online sales within two years, and most expect to pay a fee on those sales. In India, Inc42 reports that assistants are pulling shoppers away from marketplaces, and one assistant start-up is closing because its commissions were too small. This builds on 26 Dec findings that sellers want to keep control of prices and customers. For shoppers, the question is who that assistant really works for."
+   },
+   {
+    "k": "Building with AI gets simpler.",
+    "t": "Amazon's cloud now runs OpenAI's coding assistant as a ready-made service, so companies keep their data at home and rent the AI's work loop. OpenAI's Codex can now show a live preview of an iPhone app as you describe it. FastAPI, a popular tool for building websites, added a one-line way to let AI assistants use a service. Amazon had already added outside safety checks for such assistants (27 Dec). Making software is shifting from writing code to describing it and checking the result."
+   }
+  ],
+  "top": [
+   "google-gemini-test-env-exfiltration",
+   "anthropic-fraud-test-removed",
+   "fca-ai-agents-invest-consumers"
+  ]
+ },
+ "items": [
+  {
+   "id": "google-gemini-test-env-exfiltration",
+   "title": "Google: an attacker copied code from two public Gemini models out of a testing environment",
+   "source": "Google (Heather Adkins, Chris Betz)",
+   "date": "2026-12-29",
+   "cat": "labs",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "summary": "Google says that on 24–25 Dec an attacker exploited a weakness involving an employee credential to get into a standalone cloud testing environment that hosts Gemini models, and took copies of code from versions of two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it found no model tampering, no insider involvement, no access to customer, user or training data, and no sign of access to unreleased models. It has blocked the access, is working with law enforcement, and points to automated detection, anti-distillation sampling and its Secure AI Framework as its defences.",
+   "why": "Model code and weights are now prize targets, and test environments are a weak spot: treat staging infrastructure, service credentials and model artifacts with production-grade controls. If you build on hosted models, this is a reminder to ask providers how they isolate and monitor model-serving environments.",
+   "debates": []
+  },
+  {
+   "id": "anthropic-fraud-test-removed",
+   "title": "Anthropic removes a device-profiling fraud test from the Claude desktop app and deletes the data",
+   "source": "Anthropic (Claude Help Center)",
+   "date": "2026-12-29",
+   "cat": "labs",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "summary": "Anthropic says it ran a fraud-prevention test in Claude Desktop from 15 to 27 Dec on fewer than 10% of Free, Pro, Max and Ultra accounts, aimed at bulk-created fake accounts resold to banned users or people in unsupported regions. The test gathered hashed machine and hardware identifiers, hardware and OS details, encryption and antivirus status, VPN or proxy use, and whether the machine was remotely accessed or managed by an employer or school, but not chats, documents or typed text. Anthropic says the code was broader than the test needed; it is now off for everyone, removed in current desktop builds, a similar mobile test is off, and the data is being deleted except where law requires keeping it.",
+   "why": "Anti-abuse telemetry in AI clients is a trust decision, not just a security one: anything collected silently will be found and judged. If you ship desktop or agent clients, disclose fingerprinting, scope it narrowly and give users a way to see or opt out.",
+   "debates": []
+  },
+  {
+   "id": "axios-claude-tracker-backlash",
+   "title": "Axios: Claude users cancel subscriptions over the hidden 'Umber Finch' tracking module",
+   "source": "Axios (Sam Sabin, Andrew Kay)",
+   "date": "2026-12-29",
+   "cat": "labs",
+   "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+   "summary": "Axios reports a module called Umber Finch in Claude's Mac and Windows apps that could read machine IDs, screen-lock, disk-encryption and antivirus settings and measure keystroke counts and mouse activity inside Claude in five-second windows, with no opt-out. Anthropic told Axios it was the account-farm fraud test that ran 15–27 Dec on under 10% of consumer desktop accounts, not Team or Enterprise. Axios says it is the second undisclosed tracker Anthropic has pulled this year and reports users cancelling and public criticism from security executives.",
+   "why": "Developer trust moves fast: a week of reverse-engineering threads turned a fraud control into a reputational problem. Builders choosing an AI vendor now weigh its client software's behaviour, not just model quality.",
+   "debates": []
+  },
+  {
+   "id": "fca-ai-agents-invest-consumers",
+   "title": "UK FCA: 1 in 8 adults would let an AI agent invest for them without approving each trade",
+   "source": "UK Financial Conduct Authority",
+   "date": "2026-12-29",
+   "cat": "payments",
+   "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+   "summary": "FCA-commissioned research found 12% of UK adults would let a personal AI agent invest a hypothetical £100 for them without approving each trade. The FCA tells consumers to understand which accounts, data and actions they hand an agent, to set limits, and never to share banking passwords or logins with one. 32% of those surveyed would expect no protection if an agent's investment lost money, and 18% did not know what protection would apply.",
+   "why": "Regulators are now speaking to consumers directly about agents, which shapes what users will expect from your product: scoped permissions, spending limits and no credential sharing. Agent builders in finance should design for delegated, revocable access rather than screen-scraping with user passwords.",
+   "debates": [
+    "agent-permissions",
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "china-banks-tighten-after-ai-attacks",
+   "title": "After AI-assisted attacks on 50+ Chinese payment firms, software vendors and banks add second checks and transfer limits",
+   "source": "Press Network of India (PNI News)",
+   "date": "2026-12-29",
+   "cat": "payments",
+   "url": "https://www.pninews.com/ai-powered-cyberattacks-hit-over-50-chinese-payment-firms-sparking-urgent-banking-controls/",
+   "summary": "The report says hackers using AI tools reached corporate settlement accounts linked to more than 50 third-party payment firms, peaking on 24 Dec, by abusing ERP and office systems such as Kingdee and Yonyou to send unauthorised instructions through automated bank links. It says that after warnings from the People's Bank of China, Kingdee told clients to suspend direct bank-linked payments without a second check, and banks restricted overnight transfers, cut automated limits and required separate approval for new payees. The central-bank detail comes only from this secondary report, and other outlets say investigators have not yet established AI's exact role.",
+   "why": "The fix being rolled out is old-fashioned: second approvals, payee allow-lists and lower automated limits on machine-to-bank links. Any agent or automation that can move money should have the same checks built in from the start.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "pymnts-merchants-agents-13pct",
+   "title": "PYMNTS survey: US merchants expect AI agents to handle about 13% of digital sales by 2028",
+   "source": "PYMNTS Intelligence",
+   "date": "2026-12-28",
+   "cat": "payments",
+   "url": "https://pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028",
+   "summary": "A survey of 60 US eCommerce decision-makers found they expect AI shopping agents to account for about 13% of digital sales within two years; 82% expect more volume but only 42% expect better margins. 80% expect to pay a fee or commission when an agent completes a purchase. Merchants plan caution: 62% would hold back high-value items, and fewer than 17% have defined which products agents may buy.",
+   "why": "Agent-driven checkout is being priced in as a new sales channel with its own take rate. Payment and commerce builders should expect merchants to ask for per-product agent rules, spend caps and clear fee attribution.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "inc42-ecommerce-middleman",
+   "title": "Inc42: AI shopping assistants split discovery from checkout, squeezing marketplaces and brands",
+   "source": "Inc42",
+   "date": "2026-12-29",
+   "cat": "payments",
+   "url": "https://inc42.com/features/ecommerces-new-middleman-problem/",
+   "summary": "Inc42 argues AI shopping assistants are separating product discovery from purchase in India, weakening marketplaces' grip on discovery and the ad revenue tied to it. It reports that Flash AI said it would shut down despite better conversion from AI-referred shoppers, because affiliate commissions did not cover its costs. D2C brands face new commissions on AI-driven sales, while Flipkart, Meesho and Myntra build their own agent features.",
+   "why": "The economics of agentic commerce are unsettled: whoever owns the assistant captures the margin, and thin affiliate fees can sink independent agents. Builders should model who pays for discovery before betting on an agent shopping product.",
+   "debates": [
+    "agent-payments"
+   ]
+  },
+  {
+   "id": "aws-bedrock-managed-agents-openai",
+   "title": "AWS previews Bedrock Managed Agents for OpenAI, running the Codex agent loop as a managed service",
+   "source": "AWS Machine Learning Blog",
+   "date": "2026-12-28",
+   "cat": "builders",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "summary": "The preview runs OpenAI's Codex agent loop on Bedrock with durable sessions, context compaction, optional subagents, SKILL.md skills and mid-turn steering, while tools execute on customer-controlled compute or AgentCore runtime. It exposes an OpenAI-style Agents API on a Bedrock endpoint, signed with IAM credentials instead of API keys, and accepts MCP tools from local servers or an AgentCore gateway. There is no separate charge in preview beyond model and AgentCore usage; AWS flags prompt-injection risk and limits it to unnamed regions.",
+   "why": "The agent loop itself is becoming a hosted cloud primitive, separate from where tools run. Teams can keep data and tool execution inside their own accounts while renting the orchestration, which changes build-versus-buy decisions for internal agents.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "aws-bedrock-model-end-of-life",
+   "title": "AWS: how to design apps for Bedrock models reaching end-of-life",
+   "source": "AWS Machine Learning Blog",
+   "date": "2026-12-28",
+   "cat": "builders",
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "summary": "AWS lays out Bedrock's Active, Legacy and End-of-Life states, exposed via a modelLifecycle field, with models launched from 7 Sept 2026 getting a Legacy notice of 6 months or 45 days and an optional paid extended-access phase. Legacy workloads can lose access after 15 days of inactivity, and new provisioned throughput and fine-tuning are restricted. It recommends a per-region model inventory, model IDs in runtime config, golden-set evaluations and pre-qualified fallback models kept warm with synthetic traffic.",
+   "why": "Model churn is now an operational risk with deadlines as short as 45 days. Treat model choice as configuration backed by an evaluation suite so you can swap quickly when a model is retired.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "codex-cloud-iphone-previews",
+   "title": "OpenAI's Codex Cloud adds live iPhone and iPad app previews in the browser",
+   "source": "9to5Mac (Zac Hall)",
+   "date": "2026-12-28",
+   "cat": "builders",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+   "summary": "Codex Cloud now shows a live preview of an iPhone or iPad app beside the chat, so users can describe an app in ChatGPT, see it and ask for changes, including from a phone. The preview runs in a browser and supports a subset of SwiftUI, while building, signing and installing still require a Mac with Xcode. It is available to ChatGPT Plus, Pro and Business users with Codex Cloud access.",
+   "why": "Instant previews shorten the describe-see-fix loop that makes AI app building feel usable for non-specialists. The Mac and Xcode requirement still marks where hobby prototypes end and shippable apps begin.",
+   "debates": []
+  },
+  {
+   "id": "fastapi-native-mcp",
+   "title": "FastAPI 0.169 adds native MCP: one decorator turns an endpoint into an AI tool",
+   "source": "FastAPI (Sebastián Ramírez)",
+   "date": "2026-12-27",
+   "cat": "builders",
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+   "summary": "With fastapi[standard,mcp] installed, app.mcp() mounts a FastMCP server at /mcp over Streamable HTTP, and @mcp.tool exposes a function as a tool using its docstring and type hints. Stacking @mcp.tool on a route lets one function serve both a REST endpoint and an MCP tool. FastAPI dependencies do not apply to MCP tools and tools are open by default, so the docs recommend app.mcp(auth=...) and offer MCPDepends for shared dependencies.",
+   "why": "One of Python's most-used web frameworks now treats AI-agent access as a built-in feature, so many existing APIs can be offered to agents with little work. Mind the default: tools are unauthenticated unless you add auth.",
+   "debates": []
+  },
+  {
+   "id": "vllm-omni-magi-2",
+   "title": "vLLM-Omni adds day-0 serving for MAGI-2, a 482B open mixture-of-experts model that makes video and audio together",
+   "source": "vLLM blog (Inferact, vLLM-Omni team)",
+   "date": "2026-12-29",
+   "cat": "research",
+   "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+   "summary": "Sand.ai's MAGI-2 is a 482B-parameter mixture-of-experts diffusion transformer that generates video with stereo audio, with 40 layers and 256 experts per layer. On 8x B300, NVFP4 experts cut peak memory 48.4% versus BF16 at similar runtime, and sparse attention gave a 1.53x end-to-end speedup on RTX PRO 6000 but was slower on H100-class GPUs. Serving uses /v1/videos endpoints for 540p and 720p clips up to 30 seconds; the benchmarks used pre-release weights.",
+   "why": "Open video-and-sound generation at this scale can now be self-hosted with mainstream serving software on day one. The hardware-specific speedups are a reminder to benchmark on the GPUs you actually have.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "long-horizon-label-study",
+   "title": "Study: 'long-horizon' agent papers mean anything from 6 to 1,000 steps, with a median of 30",
+   "source": "Zihan Chen, Di Mu (arXiv)",
+   "date": "2026-12-27",
+   "cat": "research",
+   "url": "https://arxiv.org/abs/2612.43913",
+   "summary": "The authors read 1,295 papers, including 915 from 2025–26 with 'long-horizon' in the title, and found that of 369 with a usable step count the median task is 30 steps, and only 6% give any numeric cutoff, ranging from 6 to 1,000 steps. Labelled papers do have longer tasks than unlabelled ones in 76% of pairings, and the strongest baseline does worse on the longest tasks in 29 of 32 papers. They conclude the label ranks a paper's tasks but does not measure them.",
+   "why": "When a vendor or paper claims 'long-horizon' agent performance, ask how many steps. Reporting task length explicitly makes agent results comparable and closer to the multi-hour work people actually want delegated.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "willison-advent-retrospective",
+   "title": "Simon Willison: AI coding agents edited most of his 25-day video advent calendar",
+   "source": "Simon Willison",
+   "date": "2026-12-29",
+   "cat": "people",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "summary": "Willison reviews 25 daily December videos demoing a year of Datasette features, ten of them major launches. The videos were recorded in Descript and largely edited by Claude Code and Codex working from MP4 files and subtitles, and Claude turned transcripts into annotated pages and recovered a recording Descript lost. The series drew about 20,000 views, and he says he won't repeat the format because spreading launches out diluted them and over two hours of video is too much.",
+   "why": "Coding agents are being used well beyond code, on media files and publishing chores, by people who direct and check the work. It is also an honest note that AI making production cheap doesn't make audience attention any larger.",
+   "debates": []
+  },
+  {
+   "id": "latent-space-ai-media-2026",
+   "title": "Latent Space: 2026 was the year AI media became an entertainment business",
+   "source": "Latent Space (Meg Tanaka)",
+   "date": "2026-12-28",
+   "cat": "people",
+   "url": "https://latent.space/p/ai-media-2026/",
+   "summary": "The essay argues generative media turned commercial in 2026, citing viral AI music and short microdramas, where it says AI-made titles became most new releases after Seedance 2.0. It says competition between image and video models moved from photorealism to control, editing and consistency, with video reaching roughly 45-second multi-shot sequences with sound. It also covers interactive world models and video models being used as backbones for robot control.",
+   "why": "For builders, the edge in media AI is now control and consistency rather than raw realism. Products that let creators direct and revise scenes are where the money is moving.",
+   "debates": []
+  }
+ ]
+}
