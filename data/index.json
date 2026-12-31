@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-31T05:27:39+05:30",
+ "updated": "2027-01-01T05:28:51+05:30",
  "editions": [
+  {
+   "date": "2027-01-01",
+   "number": 34,
+   "headline": "Claude and ChatGPT apps sent private data, researchers find",
+   "count": 15
+  },
   {
    "date": "2026-12-31",
    "number": 33,
