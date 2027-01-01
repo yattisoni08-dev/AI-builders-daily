@@ -1,0 +1,204 @@
+{
+ "date": "2027-01-02",
+ "number": 35,
+ "window": "Covers 31 Dec 2026 – 2 Jan 2027 (New Year lull); people's blogs: last 14 days",
+ "briefing": {
+  "headline": "Anthropic admits it shared Claude chat titles for years",
+  "paras": [
+   {
+    "k": "Anthropic confirms the leak.",
+    "t": "Anthropic now admits it sent the titles of people's chats, projects and saved files in Claude to Sift, an outside fraud-checking firm, from June 2024 to December 2026. Some versions of its phone app also sent users' locations. This confirms what a researcher reported yesterday (1 Jan), after Anthropic pulled a hidden device check from its apps (30–31 Dec). Its engineering chief apologised and Sift is deleting the data. For users, the lesson is that a chat's title can reveal as much as the chat itself."
+   },
+   {
+    "k": "Washington talks about a pause.",
+    "t": "Hakeem Jeffries, who is about to lead the US House of Representatives, told the Financial Times that work on the most advanced AI should pause until it is shown to be safe. His party takes control of Congress this weekend, and the bosses of the big AI companies are due to testify next month. His call comes after a week of break-ins at AI companies, including stolen code from Google's Gemini chatbot (30–31 Dec), and Nate Silver's forecast of a public backlash (31 Dec). He gave no detail on how a pause would work, so for now it signals mood, not law."
+   },
+   {
+    "k": "Musk's new AI gets checked.",
+    "t": "Artificial Analysis, an independent testing firm, scored Grok 5, the new chatbot model from Elon Musk's xAI released in test form (1 Jan), level with Google's best and behind only Anthropic and OpenAI. It came first on one test of office-style research work and costs less per task than the previous version. Outsiders now check company claims within a day or two. For businesses, that means more real choice among top AI suppliers, and more pressure on prices."
+   },
+   {
+    "k": "Free AI models keep getting cheaper.",
+    "t": "Arcee, a US startup, released two large AI models anyone can download, designed so only a small part works on each word, which cuts running costs. This follows River AI's model built by four people and Sebastian Raschka's count of 98 major free models in 2026 (both 1 Jan). But Alibaba's Qwen team, a big source of free models, released strong image and voice tools that, according to the Latent Space newsletter, it no longer gives away by default. Small firms can still build on free models, but the very best may increasingly stay paid."
+   },
+   {
+    "k": "AI helpers still fail real tests.",
+    "t": "AI helpers that act on their own did badly in three new studies. None of five leading models could fully rebuild a working website just by using it. Others often handed over passwords they should have kept, or kept ones they should have handed over, even after reading the rules. A third study found some reported gains in AI maths skill came from fixing a formatting mistake. This adds to studies showing one-off tests mislead (31 Dec): anyone trusting AI with real work should check it repeatedly."
+   },
+   {
+    "k": "Banks urged to fight AI with AI.",
+    "t": "Fintech writer Simon Taylor warns that cheap AI hacking tools are hitting banks, counting 153 banks in 35 countries attacked in 60 days. He argues every bank and payment company needs always-on AI defenders that hunt and fix weak spots, with people watching over them. This follows India's central bank finding most lenders had seen AI-powered attack attempts (31 Dec), and Chinese payment firms adding extra checks after attacks (30 Dec). For customers, this may mean more payment limits and extra confirmation steps."
+   }
+  ],
+  "top": [
+   "anthropic-sift-admission",
+   "jeffries-ai-pause",
+   "grok-5-independent-scores"
+  ]
+ },
+ "items": [
+  {
+   "id": "anthropic-sift-admission",
+   "title": "Anthropic admits Claude sent chat, project and artifact titles to fraud firm Sift for about two and a half years",
+   "source": "OfficeChai (on Anthropic's Help Center notice)",
+   "date": "2027-01-01",
+   "cat": "labs",
+   "url": "https://officechai.com/ai/anthropic-admits-it-sent-claude-chat-titles-to-fraud-detection-firm-sift-for-two-and-a-half-years/",
+   "summary": "Anthropic's Help Center now says it sent the titles of users' chats, projects and artifacts to Sift, its fraud-detection vendor, from Claude web and desktop on all plans between June 2024 and December 2026, plus Claude Code and Claude Duet titles for parts of 2026; full conversations were not sent, though some chat URLs may have carried prompt text. Some mobile app versions released between September 2025 and July 2026 also sent device location when users had granted permission. The API, cloud-platform versions and Claude Code in the terminal were not affected; Sift is deleting the data, Anthropic is auditing data sent to all vendors, and engineering lead Rahul Patil apologised for being too slow to communicate.",
+   "why": "This turns a researcher's claim into a confirmed two-and-a-half-year leak to a third party, which will weigh on the pending lawsuit and on enterprise trust. If your product embeds third-party fraud or analytics SDKs, inventory exactly which fields they send, because page titles and URLs can leak user intent.",
+   "debates": []
+  },
+  {
+   "id": "jeffries-ai-pause",
+   "title": "Incoming US House Speaker Hakeem Jeffries calls for a pause on advanced AI development until safety is assured",
+   "source": "Reuters via WHTC (citing the Financial Times)",
+   "date": "2027-01-01",
+   "cat": "research",
+   "url": "https://whtc.com/2027/01/01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports",
+   "summary": "In a Financial Times interview reported by Reuters, incoming House Speaker Hakeem Jeffries said development of advanced AI models should pause until it can centre the safety of Americans and humanity, and said he is watching worries about an AI market bubble. Democrats take control of Congress this weekend after winning the November midterms; last month Jeffries backed mandatory independent safety testing of advanced models and a ban on AI-powered surveillance. The heads of OpenAI, Anthropic, xAI, Google and Meta are due to testify before the House Energy and Commerce Committee next month; Jeffries gave no detail on the scope or enforcement of a pause.",
+   "why": "A pause call from the incoming House leader moves the slow-down debate from lab insiders and commentators into the legislature that writes the rules. Builders relying on frontier-model roadmaps should watch next month's hearings for concrete proposals such as mandatory testing before release.",
+   "debates": [
+    "pace-frontier"
+   ]
+  },
+  {
+   "id": "grok-5-independent-scores",
+   "title": "Artificial Analysis scores Grok 5 level with Gemini 4 Neon, behind only Anthropic and OpenAI, and first on an agentic knowledge-work test",
+   "source": "Artificial Analysis",
+   "date": "2026-12-31",
+   "cat": "labs",
+   "url": "https://artificialanalysis.ai/articles/grok-5",
+   "summary": "Independent tester Artificial Analysis gives Grok 5 (high and max settings) 60 on its Intelligence Index, 25 points above Grok 4.7, tied with Gemini 4 Neon and behind only Anthropic and OpenAI models. The max setting ranks first on its AA-Briefcase agentic knowledge-work test, and Grok 5 scores 68% on Terminal-Bench 4.1 versus 25% for Grok 4.7, with a 6% hallucination rate on its Omniscience test. It costs $2.98 per task, 57% below Grok 4.7, with list prices of $2 input and $6 output per million tokens, a 500K-token context window and access by request.",
+   "why": "Independent scores arrived within a day of xAI's beta, giving builders a fourth credible top-tier supplier to test against their own workloads. Treat single-index rankings as a shortlist, not a verdict: run your own tasks before switching.",
+   "debates": []
+  },
+  {
+   "id": "arcee-neo-flash-base",
+   "title": "Arcee releases Neo-Flash-Base and Neo-Lite-Base, ultra-sparse open base models, one with 'looped' middle layers",
+   "source": "Arcee AI",
+   "date": "2027-01-01",
+   "cat": "labs",
+   "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+   "summary": "Arcee's Neo-Flash-Base has 426B parameters but only about 7B active per pass, and runs its middle 24 layers three times, doubling effective depth from 48 to 96 layers; it was trained on 18T tokens in about 19 days on 2,016 GB300 GPUs and extended to a 512K context. Neo-Lite-Base has 206B parameters, about 4B active, and was trained on 65T tokens. Arcee claims Neo-Flash beats its earlier Trinity Large by 5.16 points on internal code tests with about 24% less compute; the weights are on Hugging Face, though the post does not state a licence.",
+   "why": "Looping and extreme sparsity are becoming the standard tricks for cheap open models, following the looped design xAI claims for Grok 5. Check the licence before building on these, and expect base models to need your own post-training for agent work.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "qwen-image-35-audio-4",
+   "title": "Alibaba's Qwen ships Qwen-Image-3.5 and Qwen-Audio-4, with top-ranked speech but no open weights by default",
+   "source": "Latent Space AINews / swyx",
+   "date": "2026-12-30",
+   "cat": "labs",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "summary": "Alibaba's Qwen team released Qwen-Image-3.5, one model for generating and editing images, claiming stable output over 100+ edit rounds, fusion of up to 10 reference images and up to 4.2MP output, priced from about a cent per image; it is tied third on Arena's image-edit board. Qwen-Audio-4's text-to-speech ranks first in English on Artificial Analysis speech leaderboards, with the API limited to Alibaba Cloud for now. Latent Space notes Qwen is no longer releasing open weights by default.",
+   "why": "One of the most important sources of free-to-download models is shifting toward paid APIs for its best releases. Teams that planned to self-host Qwen models for voice or images should check which versions will actually ship weights.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "brainfood-bank-hacked",
+   "title": "Simon Taylor: 'Will your bank be hacked?' Cheap AI attack tools mean every bank needs an always-on AI defence swarm",
+   "source": "Fintech Brainfood / Simon Taylor",
+   "date": "2026-12-31",
+   "cat": "payments",
+   "url": "https://www.fintechbrainfood.com/p/bank-hacked",
+   "summary": "Taylor argues open-source AI attack tools run on safety-stripped models have made exploiting banks cheap and scalable, citing 153 banks in 35 countries hit in 60 days, 16 of which lost money, and Group-IB's count of nine payment firms breached by AI agents since September. He proposes that every bank and fintech run an always-on AI 'cyber defence swarm' that hunts vulnerabilities and canary-deploys fixes under human oversight, alongside more modular architecture. He also warns, citing the Bank of England, that rushed patching is itself becoming a systemic risk.",
+   "why": "Payment companies are now a prime target for AI-driven attacks, so defensive automation is becoming table stakes rather than an innovation project. Builders in fintech should plan for faster patch cycles and staged rollouts that can be reversed quickly.",
+   "debates": []
+  },
+  {
+   "id": "langchain-ml-eval-scores",
+   "title": "LangChain: classic machine learning on eval scores shows where agent answers go wrong, and where the judges are flawed",
+   "source": "LangChain blog / Joel Strickland",
+   "date": "2026-12-21",
+   "cat": "builders",
+   "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+   "summary": "LangChain trains gradient-boosted trees to mimic each LangSmith evaluator from trace features such as tool calls, errors, turns, tokens and answer length, then reads the drivers with SHAP, without extra model calls. On a month of Chat LangChain traffic, completeness levelled off around 400 characters, the chance of a complete answer fell from about half to under a third after six assistant messages, and about a sixth of traces ended in errors with no answer while using over half of all tokens. It also exposed evaluator flaws: a conciseness judge passed almost all empty error traces, and including a link lifted predicted satisfaction from 87% to 99%.",
+   "why": "Cheap statistical models over traces can show which behaviours your evaluators reward, including bad ones. Use this to audit LLM judges before you optimise an agent against them, and confirm any pattern on a golden dataset.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "interconnects-2026-review",
+   "title": "Nathan Lambert's 2026 Interconnects review: fewer doubts about Chinese labs, and no general superintelligence from self-improvement",
+   "source": "Interconnects / Nathan Lambert",
+   "date": "2026-12-29",
+   "cat": "people",
+   "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+   "summary": "Lambert recaps a year in which he left Ai2, where he worked on the Olmo open models, for Trillium Labs, and wrote 73 posts, the most read being his notes from inside China's AI labs. He says he now doubts Chinese labs less and gives top talent more weight than before. He argues recursive self-improvement will sharply cut model sizes and prices but will not produce general superintelligence, and plans more work with policymakers in 2027 on AI power and open-model leadership.",
+   "why": "Lambert is one of the clearest voices on open models and post-training, so his updated views are a useful read on where open development is heading. His claim that self-improvement mostly makes models cheaper, not godlike, is a testable bet for 2027 planning.",
+   "debates": [
+    "open-vs-closed"
+   ]
+  },
+  {
+   "id": "latent-space-voice-agent-eval",
+   "title": "Latent Space with Kwindla Kramer: a voice-agent benchmark where some of the most accurate models miss the 1.5-second reply target",
+   "source": "Latent Space podcast",
+   "date": "2026-12-29",
+   "cat": "builders",
+   "url": "https://latent.space/p/dailygram/",
+   "summary": "Pipecat creator Kwindla Hultman Kramer discusses an open voice-agent benchmark built on a real conference concierge, published on GitHub as aiewf-eval. Its bar is a first spoken answer within 1.5 seconds at the 95th percentile, and some of the most accurate models fail it. The conversation covers speech-to-speech versus pipeline designs, handling interruptions, and cases where the transcript looks right but the caller never heard the answer.",
+   "why": "Voice agents fail on timing and audio delivery as much as on correctness, and text transcripts hide those failures. If you ship voice, test end-to-end audio with latency percentiles, not just transcript accuracy.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "webprogrambench",
+   "title": "webProgramBench: coding agents must rebuild 40 live web apps from black-box use, and none reaches near-complete reconstruction",
+   "source": "Hugging Face Papers / NJUNLP (arXiv 2612.44359)",
+   "date": "2026-12-29",
+   "cat": "research",
+   "url": "https://huggingface.co/papers/2612.44359",
+   "summary": "Nanjing University researchers built a benchmark in which coding agents explore a running web app without its source and must rebuild a deployable copy, with tests covering interface, backend and stored data together so a front-end mock fails. It spans 40 real apps in six domains, with 18.5 million lines of reference code and 14,302 verified tests containing 526,229 checks. None of five leading models reached the 95% pass rate the authors use for near-complete reconstruction on any app; an author comment says all five scored 0 of 40.",
+   "why": "Agents are strong at writing code from specs but weak at reverse-engineering full systems by poking at them, a common real task in migrations. Budget for human specs and tests when asking agents to clone or replace existing software.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "straykeys-credential-disclosure",
+   "title": "StrayKeys: AI agents often leak or wrongly withhold credentials even after reading the access policy",
+   "source": "arXiv (2612.49931)",
+   "date": "2026-12-31",
+   "cat": "research",
+   "url": "https://arxiv.org/abs/2612.49931",
+   "summary": "The benchmark pairs near-identical scenarios in which one detail decides whether handing a credential to a tool is required or forbidden. Across six unguarded agents, getting both halves of a pair right ranged from 39.3% to 68.2%, even though frontier models read the policy file in 98–100% of runs; forbidden leaks ranged from 0.5% to 14.3% and failures to deliver required credentials from 13.9% to 47.2%. Policy prompting cut one model's release rate in conflict cases from 68.4% to 15.8% but introduced new withholding errors.",
+   "why": "Reading the rules is not the same as following them, so secrets handling cannot rest on prompts alone. Keep credentials out of the model's reach and let a deterministic broker decide when a key is released.",
+   "debates": [
+    "agent-permissions"
+   ]
+  },
+  {
+   "id": "chat-template-rl-gains",
+   "title": "Derail, then repair: a chat template inflates reported reinforcement-learning gains in maths models",
+   "source": "arXiv (2612.49352)",
+   "date": "2026-12-30",
+   "cat": "research",
+   "url": "https://arxiv.org/abs/2612.49352",
+   "summary": "Applying a chat template to Qwen base models alone drops their maths accuracy by 11 to 26 points, for example from 61.5% to 34.8% on MATH-500 for Qwen2.5-Math-1.5B, because answers drift off-topic. Reinforcement learning under that template quickly repairs the damage, and the repair is reported as a training gain. For one published model, the prompt penalty explains 69% of a reported 38.8-point improvement, leaving a fair gain of 12 points; the authors recommend also reporting results under a shared neutral prompt.",
+   "why": "Some headline reasoning gains are measurement artefacts, so compare methods under identical prompts before adopting them. It is another reminder to rerun published claims on your own setup.",
+   "debates": [
+    "evals"
+   ]
+  },
+  {
+   "id": "abforge-ablation-design",
+   "title": "ABForge: training a small model to design controlled ablation experiments",
+   "source": "Hugging Face Papers (arXiv 2612.49973)",
+   "date": "2026-12-31",
+   "cat": "research",
+   "url": "https://huggingface.co/papers/2612.49973",
+   "summary": "Researchers post-trained Qwen-3-8B to design ablation studies, choosing what to test and building a comparison that changes only that factor, using specifications rebuilt from papers and refined by an auditor-generator loop. They also release Ablation-Eval with 1,000 expert-annotated cases. On a 200-item subset, identifying the right objective rose from 45.8 to 59.2 and experiment design from 51.8 to 67.8, beating larger open models tested; removing the audit loop cost 10.3 points.",
+   "why": "Designing a fair experiment is a core research skill, and small open models can now be trained to help with it. Teams building AI research assistants can use the benchmark to check whether their tools propose controlled tests rather than vague ones.",
+   "debates": [
+    "ai-discovery"
+   ]
+  }
+ ]
+}

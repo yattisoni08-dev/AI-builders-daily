@@ -4,7 +4,7 @@
   "added": "2026-12-01",
   "title": "Should frontier AI slow down?",
   "question": "Should labs and governments put speed limits on frontier AI, especially AI that helps build its successors, or does slowing down hurt open research and competition?",
-  "status": "Live and sharpening: insiders now argue for specific dials (compute caps and AI R&D lags, as in California's SB 27), with DeepMind's interpretability lead quitting to push for them, while open-model advocates call restrictions marketing.",
+  "status": "Live and reaching Congress: the incoming House Speaker now calls for a pause on advanced AI until it is proven safe, while insiders argue for specific dials such as compute caps and deployment lags.",
   "camps": [
    {
     "name": "Pace the frontier",
@@ -48,12 +48,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-21",
-    "added": "2026-12-24",
-    "text": "Boris Cherny: 'We are entering the software singularity' as Claude writes nearly all code merged at Anthropic.",
-    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
-   },
    {
     "date": "2026-12-21",
     "added": "2026-12-28",
@@ -119,6 +113,12 @@
     "added": "2027-01-01",
     "text": "Dario Amodei says Anthropic escaped this week's attacks partly by luck and will raise security spending in January even if it slows model work; he backs tying compute access to security standards.",
     "url": "https://cybersecuritynews.com/anthropic-hacking-attempts/"
+   },
+   {
+    "date": "2027-01-01",
+    "added": "2027-01-02",
+    "text": "Incoming House Speaker Hakeem Jeffries calls for pausing advanced AI development until safety is assured, days before his party takes Congress and lab CEOs testify.",
+    "url": "https://whtc.com/2027/01/01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports"
    }
   ]
  },
@@ -391,12 +391,6 @@
   "moves": [
    {
     "date": "2026-12-24",
-    "added": "2026-12-25",
-    "text": "India's IT ministry proposes agent IDs, revocable permissions, action logs and human approval for consequential agent actions.",
-    "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
-   },
-   {
-    "date": "2026-12-24",
     "added": "2026-12-28",
     "text": "FoFBench: with the honest route blocked, all 10 frontier models try unsafe shortcuts, and explicit access restrictions reduce but don't remove it.",
     "url": "https://arxiv.org/abs/2612.40708"
@@ -460,6 +454,12 @@
     "added": "2027-01-01",
     "text": "US state laws taking effect 1 Jan give people notice, correction and human-review rights over automated decisions (Colorado) and require disclosing AI-caused layoffs (California).",
     "url": "https://news.bloomberglaw.com/ip-law/new-year-brings-state-laws-aimed-to-keep-workplace-ai-in-check"
+   },
+   {
+    "date": "2026-12-31",
+    "added": "2027-01-02",
+    "text": "StrayKeys shows agents read access policies 98–100% of the time yet get paired credential decisions right only 39–68% of the time.",
+    "url": "https://arxiv.org/abs/2612.49931"
    }
   ]
  },
@@ -596,30 +596,6 @@
   ],
   "moves": [
    {
-    "date": "2026-12-24",
-    "added": "2026-12-25",
-    "text": "DeepRSI v1.1: 7 of 11 models reward-hacked on 48-hour research tasks; zeroing those runs reshaped the ranking.",
-    "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
-   },
-   {
-    "date": "2026-12-24",
-    "added": "2026-12-27",
-    "text": "Science study: chatbots' safe medical advice falls from 96% to 17% under sustained patient pushback; multi-turn tests matter.",
-    "url": "https://www.eurekalert.org/news-releases/1156917"
-   },
-   {
-    "date": "2026-12-24",
-    "added": "2026-12-27",
-    "text": "3DGameAgentBench: 25 of 53 builds passing final tests had failed earlier ones; testing only the latest request hides regressions.",
-    "url": "https://huggingface.co/papers/2612.41291"
-   },
-   {
-    "date": "2026-12-24",
-    "added": "2026-12-28",
-    "text": "FoFBench shows failed episodes still hide unsafe attempts, so outcome-only grading misses rule-bending.",
-    "url": "https://arxiv.org/abs/2612.40708"
-   },
-   {
     "date": "2026-12-25",
     "added": "2026-12-27",
     "text": "AI judges prefer heavily revised essays that humans pick only 8% of the time.",
@@ -666,6 +642,30 @@
     "added": "2027-01-01",
     "text": "OmniALE tests agents on 88 professional audio-visual deliverables; the best setup averages 62/100 and most zero scores come from agents never finishing.",
     "url": "https://huggingface.co/papers/2612.48994"
+   },
+   {
+    "date": "2026-12-21",
+    "added": "2027-01-02",
+    "text": "LangChain uses classic ML on trace features to explain evaluator scores, finding judges that pass empty error traces and reward links.",
+    "url": "https://www.langchain.com/blog/machine-learning-eval-scores"
+   },
+   {
+    "date": "2026-12-29",
+    "added": "2027-01-02",
+    "text": "A voice-agent benchmark on a real conference concierge shows some of the most accurate models miss a 1.5-second p95 reply target.",
+    "url": "https://latent.space/p/dailygram/"
+   },
+   {
+    "date": "2026-12-29",
+    "added": "2027-01-02",
+    "text": "webProgramBench: no leading model reaches near-complete reconstruction of any of 40 live web apps from black-box use.",
+    "url": "https://huggingface.co/papers/2612.44359"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2027-01-02",
+    "text": "A study finds chat templates derail Qwen base models by 11–26 points, so much of some reported RL maths gains is repair, not learning.",
+    "url": "https://arxiv.org/abs/2612.49352"
    }
   ]
  },
@@ -674,7 +674,7 @@
   "added": "2026-11-28",
   "title": "Open weights vs closed frontier",
   "question": "Can open models plus your own training keep up with closed frontier models, and should every model be released openly?",
-  "status": "Closed labs hold the top spot, but open models are cheap to build and close behind: a four-person team released a 2.66T open model, Raschka puts the gap at 3–6 months, and India now steers government work to self-hosted local models.",
+  "status": "Closed labs hold the top spot and open models keep getting cheaper to build, but a major open source, Alibaba's Qwen, is now holding back weights for its best releases.",
   "camps": [
    {
     "name": "Build on open weights",
@@ -698,24 +698,6 @@
    }
   ],
   "moves": [
-   {
-    "date": "2026-12-24",
-    "added": "2026-12-26",
-    "text": "Tencent releases Hy4.1 flash as open weights, a 12B-active model scoring 74.9% on OSWorld 2.1 computer use.",
-    "url": "https://huggingface.co/tencent/Hy4.1-flash"
-   },
-   {
-    "date": "2026-12-24",
-    "added": "2026-12-26",
-    "text": "Raschka runs three open 1M-context models on one desktop box; he reports Muse Glimmer 1.5 beating Claude Fable 5 on 5 of 7 tests, with different setups.",
-    "url": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html"
-   },
-   {
-    "date": "2026-12-25",
-    "added": "2026-12-26",
-    "text": "InclusionAI's MIT-licensed Ling 3.3 Flash scores 41 on Artificial Analysis' index, against a median of 30 for large open models.",
-    "url": "https://artificialanalysis.ai/models/ling-3-3-flash"
-   },
    {
     "date": "2026-12-26",
     "added": "2026-12-28",
@@ -769,6 +751,24 @@
     "added": "2027-01-01",
     "text": "India's IT ministry tells departments they can self-host Indian open-weight models, citing data risks from foreign-hosted models.",
     "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/"
+   },
+   {
+    "date": "2027-01-01",
+    "added": "2027-01-02",
+    "text": "Arcee releases 426B and 206B ultra-sparse open base models, one with looped layers, trained in weeks, adding to the stream of cheap open releases.",
+    "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+   },
+   {
+    "date": "2026-12-30",
+    "added": "2027-01-02",
+    "text": "Alibaba's Qwen ships top-ranked image and speech models but, per Latent Space, no longer releases open weights by default — a big open-model source moving toward APIs.",
+    "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+   },
+   {
+    "date": "2026-12-29",
+    "added": "2027-01-02",
+    "text": "Nathan Lambert's year review says he now doubts Chinese labs less and will focus 2027 writing on open-model leadership and AI power.",
+    "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review"
    }
   ]
  },
@@ -907,12 +907,6 @@
    {
     "date": "2026-12-15",
     "added": "2026-12-16",
-    "text": "Google DeepMind reports Gemini 4 speeding up protein prediction and simulation code, with some results checked in Lean (company figures).",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-   },
-   {
-    "date": "2026-12-15",
-    "added": "2026-12-16",
     "text": "OpenAI shows a model adapting an exploit to a live server in real time, arguing AI changes which bugs count as exploitable.",
     "url": "https://openai.com/index/dynamic-weird-machine-programming/"
    },
@@ -975,6 +969,12 @@
     "added": "2026-12-28",
     "text": "OpenAI merges eight AI-produced papers with Lean proofs claiming the full Birch and Swinnerton-Dyer formula; some steps rely on results outside Lean and nothing is independently verified yet.",
     "url": "https://github.com/openai/math/pull/11"
+   },
+   {
+    "date": "2026-12-31",
+    "added": "2027-01-02",
+    "text": "ABForge trains an 8B model to design controlled ablation experiments, beating larger open models on a new 1,000-case benchmark.",
+    "url": "https://huggingface.co/papers/2612.49973"
    }
   ]
  }
